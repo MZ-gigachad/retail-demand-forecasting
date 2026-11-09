@@ -1,9 +1,9 @@
-﻿# Data Sources & Strategy â€” Retail Demand Forecasting Platform
+# Data Sources & Strategy — Retail Demand Forecasting Platform
 
-**Project:** Retail Demand Forecasting & Inventory Optimization Platform
-**Phase:** Week 1 â€” Data Engineering & Foundation (Day 3 Complete)
-**Author:** Md Hussain
-**Date:** October 2026
+**Project:** Retail Demand Forecasting & Inventory Optimization Platform  
+**Phase:** Week 1 — Data Engineering & Foundation (Day 3 Complete)  
+**Author:** Mohammad Mozammil Hussain
+**Date:** October 2026  
 **Status:** Raw dataset assembly, domain adaptations, and inventory simulations completed
 
 ---
@@ -14,13 +14,13 @@ To maintain absolute credibility and engineering honesty, the table below docume
 
 | Column Group | Feature / Column Names | Engineering Status | Methodology & Source |
 |---|---|---|---|
-| **Demand Baseline** | `Units_Sold_Original`, `Date`, item key roots | **Real (Benchmark)** | Authentic store-SKU time series from Kaggle M5 Forecasting (Walmart, 2011â€“2016). Captures empirical retail intermittency (68% zeros) and day-of-week seasonality. |
-| **Merchandise Hierarchy** | `Product_ID`, `Store_ID`, `Store_Name`, `Category`, `Department` | **Re-labelled** | M5 US stores and IDs mapped deterministically to 10 Indian retail stores (`STORE_001`â€“`STORE_010`) and Indian department hierarchies (`Grocery & Food`, etc.). |
-| **Shelf Pricing** | `Price` (â‚¹), `Base_Price`, `Unit_Cost` | **Scaled from Benchmark** | Original USD sell prices scaled to â‚¹ using category-specific multipliers (`FOODS: 30`, `HOUSEHOLD: 35`, `HOBBIES: 40`) with Â±10% seeded item jitter. COGS derived via category margins. |
+| **Demand Baseline** | `Units_Sold_Original`, `Date`, item key roots | **Real (Benchmark)** | Authentic store-SKU time series from Kaggle M5 Forecasting (Walmart, 2011–2016). Captures empirical retail intermittency (68% zeros) and day-of-week seasonality. |
+| **Merchandise Hierarchy** | `Product_ID`, `Store_ID`, `Store_Name`, `Category`, `Department` | **Re-labelled** | M5 US stores and IDs mapped deterministically to 10 Indian retail stores (`STORE_001`–`STORE_010`) and Indian department hierarchies (`Grocery & Food`, etc.). |
+| **Shelf Pricing** | `Price` (₹), `Base_Price`, `Unit_Cost` | **Scaled from Benchmark** | Original USD sell prices scaled to ₹ using category-specific multipliers (`FOODS: 30`, `HOUSEHOLD: 35`, `HOBBIES: 40`) with ±10% seeded item jitter. COGS derived via category margins. |
 | **Promotions & Discounts** | `Promotion`, `Discount_Pct`, `Regular_Price` | **Derived from Prices** | Rolling 13-week prior median price represents `Regular_Price`. `Promotion = 1` when `Discount_Pct >= 5%`. *Disclosure: Approximates a real promo calendar without lookahead leakage.* |
 | **Holidays & Calendars** | `Holiday`, `Holiday_Name`, `Festival_Window` | **Real Indian Calendar** | Python `holidays.India` combined with custom lunar calendar table (`data/external/holidays_india.csv`) covering Diwali, Holi, Eid, Dussehra, Pongal, etc. |
 | **Festival Demand Uplift** | `Units_Sold` (Final target) | **Documented Simulation** | Transparent, switchable demand uplift applied strictly during 7-day pre-festival windows (`+25%` Grocery, `+20%` Home, `+15%` Toys) using stochastic integer rounding. |
-| **Environmental Telemetry** | `Temperature`, `Rainfall_mm` | **Real Historical Telemetry** | Historical daily 2m temperature and precipitation from Open-Meteo Archive API for each of the 9 Indian store cities (2011â€“2016), with disk caching and seasonal fallback. |
+| **Environmental Telemetry** | `Temperature`, `Rainfall_mm` | **Real Historical Telemetry** | Historical daily 2m temperature and precipitation from Open-Meteo Archive API for each of the 9 Indian store cities (2011–2016), with disk caching and seasonal fallback. |
 | **Inventory Dynamics** | `Inventory`, `Stockout_Flag`, `Shortfall` | **Simulated Supply Chain** | Simulated using a periodic review $(R=7, S)$ order-up-to inventory policy with rolling demand estimation, item lead times ($L \in [2, 7]$), and batch MOQs. |
 
 ---
@@ -38,7 +38,7 @@ The assembled raw dataset merges the interim benchmark data with all domain feat
 | **Total Rows** | $1,080 \times 1,941 = 2,096,280$ | **2,096,280 rows** (zero missing days, zero duplicates) |
 | **Total Columns** | 11 Core + 10 Supporting | **21 columns** |
 | **Total Units Sold** | ~2.0M units | **2,042,408 units** (Original: 1,937,034; Uplift: +5.44%) |
-| **Total Projected Revenue** | Scaled in â‚¹ | **â‚¹340,320,443.51** |
+| **Total Projected Revenue** | Scaled in ₹ | **₹340,320,443.51** |
 | **Promotion Flag Rate** | 1% to 20% | **1.04%** of store-item-weeks |
 | **Stockout Rate (Closing = 0)** | 1% to 8% | **1.32%** of active inventory days |
 | **Shortfall Rate** | < 2% | **0.72%** of active inventory days |

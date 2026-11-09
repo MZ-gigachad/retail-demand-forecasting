@@ -15,7 +15,7 @@ Collect ──► Clean ──► Engineer Features ──► Forecast Demand �
 ## Project Status
 
 - **Status:** In Progress (4-Week Implementation Plan)
-- **Current Milestone:** **Day 3 Complete** (Domain Adaptation, Indian Retail Mapping, Holiday/Festival Calendars, Weather Integration, Inventory Simulation & Dataset Assembly)
+- **Current Milestone:** **Day 4 Complete** (Reusable Data Cleaning Pipeline, Launch/Delisting Rules, Past-Only Seasonal Imputation, Winsorized Outliers, and Quality Validation)
 - **Author:** Md Hussain
 
 ---
@@ -116,17 +116,23 @@ python -m src.data.assemble
 python -m src.data.validate_raw
 ```
 
-### 4. Verify Environment & Tests
+### 4. Run Day 4 Data Cleaning & Preprocessing Pipeline
+```bash
+# Execute reusable cleaning pipeline, quarantine ledger, and data quality report
+python -m src.preprocessing.cleaning
+```
+
+### 5. Verify Environment & Tests
 
 ```bash
 # Run environment smoke test
 python scripts/verify_env.py
 
-# Run test suite
+# Run full test suite
 pytest
 ```
 
-### 5. Launch Dashboard & API
+### 6. Launch Dashboard & API
 
 ```bash
 # Run Streamlit dashboard
@@ -163,9 +169,11 @@ The platform implements **Option D: Hybrid Strategy** using the Kaggle **M5 Fore
 - [Technical Specification](docs/tech_spec.md)
 - [Data Sources & Strategy](docs/data_sources.md)
 - [Data Dictionary](docs/data_dictionary.md)
+- [Cleaning Principles & Decisions Log](docs/cleaning_decisions.md)
 - [Business & Forecast KPIs](docs/kpis.md)
 - [Day 2 Implementation Guide](docs/day2_data_collection.md)
 - [Day 3 Implementation Guide](docs/day3_data_collection_and_adaptation.md)
+- [Day 4 Implementation Guide](docs/day4_data_cleaning.md)
 
 ---
 
