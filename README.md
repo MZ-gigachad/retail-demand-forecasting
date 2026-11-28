@@ -15,7 +15,7 @@ Collect ──► Clean ──► Engineer Features ──► Forecast Demand �
 ## Project Status
 
 - **Status:** In Progress (4-Week Implementation Plan)
-- **Current Milestone:** **Day 4 Complete** (Reusable Data Cleaning Pipeline, Launch/Delisting Rules, Past-Only Seasonal Imputation, Winsorized Outliers, and Quality Validation)
+- **Current Milestone:** **Day 5 Complete** (Exploratory Data Analysis, Demand Profiling, Dual Baselines [Seasonal-Naive & Trailing 28-Day Mean], Multiplicative Revenue Decomposition, and Interactive Reports)
 - **Author:** Md Hussain
 
 ---
@@ -23,10 +23,11 @@ Collect ──► Clean ──► Engineer Features ──► Forecast Demand �
 ## Key Features
 
 - **Multi-Model Forecasting Benchmark:**
-  - *Seasonal Naive Baseline:* Benchmark lower bound.
-  - *Facebook Prophet:* Additive time-series decomposition for seasonality and holiday trends.
-  - *Deep Learning (LSTM):* Sequential temporal pattern learning.
-  - *CatBoost Regressor:* Feature-rich gradient boosted tabular model handling complex interactions.
+  - *Seasonal Naive Baseline (Lag-7):* Evaluates weekly cyclical persistence on held-out window (WMAPE: 109.52%).
+  - *Trailing 28-Day Mean Baseline:* Moving-window expectation without look-ahead leakage (WMAPE: 86.19%, providing the stronger benchmark).
+  - *Facebook Prophet (Planned):* Additive time-series decomposition for seasonality and holiday trends.
+  - *Deep Learning (LSTM) (Planned):* Sequential temporal pattern learning.
+  - *CatBoost Regressor (Planned):* Feature-rich gradient boosted tabular model handling complex interactions.
 - **Inventory & Supply Chain Optimization:**
   - Dynamic Safety Stock ($SS$) computation based on forecast uncertainty.
   - Automatic Reorder Point ($ROP$) calculation.
@@ -122,7 +123,16 @@ python -m src.data.validate_raw
 python -m src.preprocessing.cleaning
 ```
 
-### 5. Verify Environment & Tests
+### 5. Run Day 5 Exploratory Data Analysis & Baseline Benchmarks
+```bash
+# Execute full EDA pipeline, generate figures, and compile summary datasets
+python -m scripts.run_eda
+
+# Inspect interactive Jupyter analysis notebook
+jupyter notebook notebooks/01_data_analysis.ipynb
+```
+
+### 6. Verify Environment & Tests
 
 ```bash
 # Run environment smoke test
@@ -132,7 +142,7 @@ python scripts/verify_env.py
 pytest
 ```
 
-### 6. Launch Dashboard & API
+### 7. Launch Dashboard & API
 
 ```bash
 # Run Streamlit dashboard
@@ -171,6 +181,7 @@ The platform implements **Option D: Hybrid Strategy** using the Kaggle **M5 Fore
 - [Data Dictionary](docs/data_dictionary.md)
 - [Cleaning Principles & Decisions Log](docs/cleaning_decisions.md)
 - [Business & Forecast KPIs](docs/kpis.md)
+- [EDA Insights & Baseline Report](docs/eda_insights.md)
 - [Day 2 Implementation Guide](docs/day2_data_collection.md)
 - [Day 3 Implementation Guide](docs/day3_data_collection_and_adaptation.md)
 - [Day 4 Implementation Guide](docs/day4_data_cleaning.md)
