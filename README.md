@@ -192,3 +192,39 @@ The platform implements **Option D: Hybrid Strategy** using the Kaggle **M5 Fore
 
 This project is licensed under the [MIT License](LICENSE).
 
+## Forecasting Features
+
+The feature engineering pipeline implements 79 registered
+forecasting features.
+
+| Feature group | Count |
+|---|---:|
+| Time and calendar | 20 |
+| Holiday and festival | 11 |
+| Historical lags | 7 |
+| Rolling and momentum | 13 |
+| Price and promotion | 11 |
+| Inventory-derived | 4 |
+| Static attributes | 9 |
+| External weather | 4 |
+| **Total** | **79** |
+
+### Leakage prevention
+
+- Horizon-dependent shifting of historical observations.
+- Explicit forbidden-column checks.
+- Training-only fitted price references and weather normals.
+- Planned features excluded from default model feature sets.
+- Real-data perturbation tests at horizons 1 and 30.
+- Future historical observations masked before feature generation.
+- Automated feature registry and dataset consistency checks.
+
+The default model feature sets contain 67 CatBoost full
+features, 25 CatBoost lean features, 69 LSTM covariates
+and 31 Prophet regressors.
+
+See [Feature Catalog](docs/feature_catalog.md) for the
+complete generated inventory.
+
+Inventory is simulated, and recorded sales should not
+be interpreted as unconstrained demand.

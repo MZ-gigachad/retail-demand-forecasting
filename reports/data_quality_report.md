@@ -1,6 +1,6 @@
 # Data Quality & Cleaning Validation Report
 
-**Generated:** 2026-11-09 21:46:40  
+**Generated:** 2026-12-01 00:19:08  
 **Source Dataset:** `data/raw/retail_demand_raw.parquet`  
 **Processed Target:** `data/processed/clean_sales.parquet`  
 **Status:** VALIDATED (All cleaning assertions and row ledger checks passed)
@@ -80,7 +80,7 @@ Metadata flags track all algorithmic interventions without polluting model featu
 | `Promotion_Recomputed` | 0 | 0.00% | Promotion binary indicator recomputed from `Discount_Pct >= 5%`. |
 | `Inventory_Imputed` | 0 | 0.00% | Missing closing inventory forward-filled up to 3 days. |
 | `Temp_Imputed` | 0 | 0.00% | Missing temperatures filled via training-only climatological month medians. |
-| `Possible_Censored` | 9,157 | 0.55% | True demand potentially censored (0 sales occurring with 0 prior inventory). |
+| `Possible_Censored` | 9,796 | 0.59% | True demand potentially censored (0 sales occurring with 0 prior inventory). |
 | `Dormant_Flag` | 87,101 | 5.22% | Extended inactive runs (>= 90 consecutive zero days) after launch. |
 
 ---
@@ -117,9 +117,9 @@ Extreme upper demand spikes capped at $\text{cap} = \text{med}_{28} + z \times \
 ## 7. Operational & Supply Chain Diagnostics
 
 - **Zero-Sales Rate:** 62.15% of active store-SKU days exhibit zero sales (reflects empirical retail intermittency).
-- **Censored Demand Incidents:** 9,157 days (0.55%) exhibit potential stockout-induced demand truncation.
+- **Censored Demand Incidents:** 9,796 days (0.59%) exhibit potential stockout-induced demand truncation.
 - **Dormant SKU Lifespans:** 609 SKUs exhibit at least one $\ge 90$-day lull in sales.
-- **Stockout Incidents:** 21,998 store-days closed with zero stock.
+- **Stockout Incidents:** 24,425 store-days closed with zero stock.
 
 ---
 

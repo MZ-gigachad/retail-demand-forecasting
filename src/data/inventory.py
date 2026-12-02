@@ -46,8 +46,10 @@ def simulate_series(
     """
     n = len(sales)
     s = pd.Series(sales, dtype="float64")
-    early = max(float(s.iloc[:14].mean()), 0.5)
-    mu = s.shift(1).rolling(window, min_periods=7).mean().fillna(early).to_numpy()
+    # Fixed cold-start prior independent of future demand.
+    early = 0.5
+    # Estimate demand using only observations before day t.
+    mu = s.shift(1).rolling(window, min_periods=1).mean().fillna(early).to_numpy()
     sd = s.shift(1).rolling(window, min_periods=7).std().fillna(0.0).to_numpy()
 
     rng = np.random.default_rng(seed)

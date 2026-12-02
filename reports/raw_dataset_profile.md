@@ -1,6 +1,6 @@
-﻿# Assembled Raw Dataset Profile Report
+# Assembled Raw Dataset Profile Report
 
-**Generated:** 2026-10-20 20:51:48
+**Generated:** 2026-12-01 00:26:34
 **Source File:** `raw\retail_demand_raw.parquet`
 **Status:** VALIDATED (All integrity assertions passed)
 
@@ -28,8 +28,8 @@
 | **Promotion Flag Rate** | 1.04% | 1.0% â€“ 20.0% | Normal |
 | **National Holiday Rate** | 6.23% | 2.0% â€“ 10.0% | Normal |
 | **Festival Window Rate** | 19.11% | 10.0% â€“ 25.0% | Normal |
-| **Stockout Rate (Zero Inventory)** | 1.32% | 1.0% â€“ 8.0% | Healthy |
-| **Shortfall Incident Rate** | 0.72% | < 2.0% | Healthy |
+| **Stockout Rate (Zero Inventory)** | 1.46% | 1.0% â€“ 8.0% | Healthy |
+| **Shortfall Incident Rate** | 0.84% | < 2.0% | Healthy |
 | **Average Days of Cover (DoC)** | 21.3 days | 7 â€“ 25 days | Optimal |
 
 ---

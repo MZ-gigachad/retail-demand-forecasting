@@ -51,13 +51,14 @@ This platform delivers an end-to-end machine learning system that transforms raw
 ## 3. Data Architecture
 
 ### 3.1 Data Sources & Licensing
-- Primary dataset based on *Corporación Favorita Grocery Sales Forecasting* (open benchmark dataset) covering multi-store, multi-product daily sales.
-- External calendar and public holiday information via Python `holidays`.
-- Historical temperature telemetry via Open-Meteo API.
+- Primary dataset: M5 Forecasting benchmark, adapted to an Indian retail scenario.
+- Store and product attributes are adapted benchmark attributes.
+- Festival uplift is injected, promotions are derived from prices, and inventory is simulated.
+- Weather uses cached Open-Meteo data or synthetic fallback.
 
 ### 3.2 Granularity & Time Horizons
 - **Granularity:** Daily aggregated demand per Store-Product pair (`Date` $\times$ `Store_ID` $\times$ `Product_ID`).
-- **History Length:** 2 to 3 years of continuous daily history.
+- **History Length:** 2011-01-29 to 2016-05-22, with series-specific launch dates.
 - **Target Variable:** `Units_Sold` (integer or continuous quantity sold).
 
 ---
@@ -65,21 +66,46 @@ This platform delivers an end-to-end machine learning system that transforms raw
 ## 4. Forecasting Definition & Feature Strategy
 
 ### 4.1 Forecasting Configuration
-- **Prediction Target:** `Units_Sold`.
-- **Forecast Horizons:** 7-day, 14-day, and 30-day forward horizons.
-- **Multi-step Strategy:** Direct forecasting strategy for tabular models (separate specialized models or horizon-indexed features) to eliminate error compounding inherent in recursive rollouts.
-- **Data Split:** Strict time-based train/validation/test split:
-  - *Train Set:* Historical period prior to validation window.
-  - *Validation Set:* 30 days immediately preceding the test window.
-  - *Test Set:* Final held-out 60 days (zero lookahead leakage).
 
-### 4.2 Feature Engineering Groups
-1. **Calendar Features:** Day of week, day of month, week of year, month, quarter, weekend indicator.
-2. **Holiday & Festival Flags:** Pre-holiday ramp up flags, holiday day-of, post-holiday indicators.
-3. **Price & Promotions:** Discount percentage, promotional campaign flags, relative price vs category median.
-4. **Lag Features:** Lagged demand at $t-1, t-7, t-14, t-28, t-365$.
-5. **Rolling Aggregations:** 7-day, 14-day, and 28-day rolling mean, standard deviation, min, and max.
-6. **External Features:** Mean daily temperature and rainfall.
+- Prediction target: Units_Sold.
+- Forecast horizons: 7, 14 and 30 days.
+- Strategy B: Direct forecasting with horizon buckets.
+- Horizon 7 model: forecast days 1-7.
+- Horizon 14 model: forecast days 8-14.
+- Horizon 30 model: forecast days 15-30.
+- Offset = horizon - 1.
+- Historical features at date t may only use observations through t-horizon.
+- This avoids recursive error accumulation but sacrifices some recent information for early days within each bucket.
+
+### 4.2 EDA Justification
+
+- Intermittent and lumpy demand accounts for 93.15% of series.
+- Seasonal naive baseline WMAPE: 109.52%.
+- Trailing 28-day mean baseline WMAPE: 86.19%.
+- Rolling statistics and intermittency features are therefore important candidates.
+- Both baselines must be retained for future evaluation.
+
+### 4.3 Feature Engineering Groups
+
+1. Time and cyclical calendar features.
+2. Holiday and festival features.
+3. Horizon-shifted demand lags.
+4. Past-only rolling and momentum statistics.
+5. Planned price and promotion features.
+6. Lagged inventory and stockout features.
+7. Static store and product attributes.
+8. Training-fitted weather climatology and lagged anomalies.
+
+### 4.4 Leakage Prevention
+
+- K: Known-future features.
+- P: Planned features requiring an explicit forecast scenario.
+- H: History-only features shifted by the forecast horizon.
+- S: Static attributes known at forecast time.
+- Learned statistics and transformations must be fitted on training data only.
+- Same-day target-derived columns and cleaning flags are forbidden.
+- Final temporal split dates will be confirmed on Day 7.
+- Final model selection must use validation results, not test results.
 
 ---
 
@@ -99,7 +125,7 @@ This platform delivers an end-to-end machine learning system that transforms raw
 Models are evaluated on the held-out 60-day test window:
 - **Primary Metric:** WMAPE (Weighted Mean Absolute Percentage Error) — robust to intermittent zero-demand periods.
 - **Secondary Metrics:** MAE, RMSE, Forecast Bias.
-- **Selection Criteria:** Champion model selected based on lowest test WMAPE combined with inference latency under 200ms per batch.
+- **Selection Criteria:** Champion model selected using validation WMAPE and inference latency. The held-out test set is reserved for final unbiased evaluation.
 
 ---
 
@@ -176,3 +202,69 @@ retail-demand-forecasting/
 | **Week 2** | M2: Model Development | Prophet, LSTM, CatBoost trained and benchmarked |
 | **Week 3** | M3: Productization | Inventory optimization module, FastAPI backend, Streamlit dashboard |
 | **Week 4** | M4: Final Hardening & Polish | End-to-end testing, Docker validation, final documentation |
+
+## Day 6 Feature Engineering Handover
+
+### Forecasting strategy
+
+Strategy B uses direct horizon buckets:
+
+| Model horizon | Forecast days |
+|---|---|
+| 7 | 1-7 |
+| 14 | 8-14 |
+| 30 | 15-30 |
+
+Historical features use observations through t-h.
+For lag_k, the offset is h-1.
+
+### Feature availability
+
+- K: Known calendar information or training-fitted normals.
+- P: Planned or conditional future business information.
+- H: Horizon-shifted historical observations.
+- S: Static metadata or training-fitted references.
+
+The default model feature sets exclude P-class features.
+
+### Future-frame requirements
+
+- Each series must reach the forecast origin.
+- Future target, inventory, stockout and actual weather
+  observations must remain missing.
+- Future business plans must have valid keys and values.
+- Without a supplied plan, use the last regular price
+  and a no-promotion scenario.
+- Plan availability at the forecast origin must be
+  verified before enabling planned features.
+- Forward-looking promotion features require additional
+  plan coverage.
+- Fitted references must use data no later than the
+  applicable training cutoff and forecast origin.
+
+### EDA and feature cross-check
+
+| EDA finding | Feature response |
+|---|---|
+| Weekly sales patterns | Calendar cycles and weekly lags |
+| Intermittent and lumpy sales | Nonzero share and days since last sale |
+| Changing sales levels | Rolling means and exponentially weighted means |
+| Festival and calendar effects | Festival windows and special-day features |
+| Price and promotion associations | Conditional business features |
+| Simulated inventory patterns | Horizon-shifted inventory features |
+| Weather associations | Training-fitted normals and lagged weather |
+
+These relationships are descriptive rather than causal.
+Feature usefulness must be evaluated during model development.
+
+### Day 7 TODO
+
+- Finalise forecast horizons and bucket boundaries.
+- Finalise chronological train, validation and test splits.
+- Handle forward-looking feature coverage.
+- Define model-specific warm-up and missing-value policies.
+- Fit and save training-only scalers, encoders and climatology.
+- Build the Prophet, LSTM and CatBoost model-ready datasets.
+- Save model feature lists and preprocessing artifacts.
+- Run final dataset leakage and consistency checks.
+- Tag v0.1-week1 after successful completion.

@@ -93,7 +93,7 @@ Maps the 10 retail outlets across Indian commercial centers.
 | `Region` | string | Geographic quadrant | South, West, North, East |
 | `Latitude` | float64 | Geographic latitude coordinate | e.g., $12.9716$ |
 | `Longitude` | float64 | Geographic longitude coordinate | e.g., $77.5946$ |
-| `Store_Type` | string | Operational retail format | `Hypermarket`, `Supermarket`, `Express` (derived from sales volume) |
+| `Store_Type` | string | Operational retail format | `Hypermarket`, `Supermarket`, `Express` (fixed synthetic catalogue, independent of sales) |
 | `Size_Sqft` | int64 | Gross store floor area in square feet | Hypermarket: 40kâ€“70k, Supermarket: 10kâ€“25k, Express: 2kâ€“6k |
 | `Opening_Date` | datetime64[ns] | Store inaugural operating date | Fixed at `2010-01-01` (fully active prior to historical window) |
 
@@ -123,7 +123,7 @@ Daily calendar covering national public holidays and major Hindu, Islamic, and C
                                    â”œâ”€â”€ Complete Product Master (Base_Price, Unit_Cost)
                                    â”œâ”€â”€ Derive Regular Price & Promotion Flags (Rolling 13-week median)
                                    â”‚
-                                   â”œâ”€â”€ Join Store Master (City, Lat, Lon, Store_Type)
+                                   â”œâ”€â”€ Join Store Master (City)
                                    â”œâ”€â”€ Join Holiday Calendar (Gazetted Holidays & Festival Windows)
                                    â”œâ”€â”€ Join Open-Meteo Weather (Temperature, Rainfall_mm by City)
                                    â”‚
@@ -145,5 +145,5 @@ Daily calendar covering national public holidays and major Hindu, Islamic, and C
 4. **Target Bounds**: `Units_Sold >= 0` with no negative returns.
 5. **No Lookahead Leakage**:
    - `Regular_Price` is computed using only historical weeks ($t-1$ and earlier).
-   - Inventory ordering decisions use strictly lagged demand expectations.
-   - External weather and calendar attributes match empirical historical observations for the stated dates.
+   - Inventory ordering uses strictly lagged demand expectations and a fixed cold-start prior of 0.5 units per day.
+   - Calendar attributes follow the configured calendar; weather may originate from historical archives or synthetic fallback.

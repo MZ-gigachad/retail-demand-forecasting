@@ -69,13 +69,21 @@ def build_store_master(long_df: pd.DataFrame) -> pd.DataFrame:
     if not mapping_path.exists():
         raise FileNotFoundError(f"Store mapping not found at {mapping_path}")
     mapping = pd.read_csv(mapping_path)
-    totals = (
-        long_df.groupby("store_id", observed=True)["Units_Sold"]
-        .sum()
-        .rename("total_units")
-    )
-    sm = mapping.merge(totals, left_on="Source_Store_ID", right_index=True, how="inner")
-    sm = sm.sort_values("total_units", ascending=False).reset_index(drop=True)
+    # Store attributes are synthetic and independent of sales.
+    # Use the fixed store catalogue for stable assignments.
+    sm = mapping.sort_values("Store_ID").reset_index(drop=True).copy()
+
+    if sm["Store_ID"].isna().any() or sm["Store_ID"].duplicated().any():
+        raise ValueError("Invalid Store_ID mapping")
+
+    if sm["Source_Store_ID"].isna().any() or sm["Source_Store_ID"].duplicated().any():
+        raise ValueError("Invalid Source_Store_ID mapping")
+
+    observed_stores = set(long_df["store_id"].dropna().unique())
+    mapped_stores = set(sm["Source_Store_ID"])
+
+    if not observed_stores.issubset(mapped_stores):
+        raise ValueError("Unmapped source stores")
     n = len(sm)
     sm["Store_Type"] = (
         ["Hypermarket"] * (n // 3)
@@ -91,4 +99,4 @@ def build_store_master(long_df: pd.DataFrame) -> pd.DataFrame:
     sm["Size_Sqft"] = [int(rng.integers(*size_ranges[t])) for t in sm["Store_Type"]]
     sm["Opening_Date"] = pd.Timestamp("2010-01-01")
     logger.info("Built store master with %d stores.", len(sm))
-    return sm.drop(columns="total_units").sort_values("Store_ID").reset_index(drop=True)
+    return sm.sort_values("Store_ID").reset_index(drop=True)

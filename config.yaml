@@ -31,9 +31,35 @@ forecast:
   strategy: direct
 
 features:
-  lags: [1, 7, 14, 28]
+  horizon: 1
+  lags: [1, 7, 14, 21, 28]
   rolling_windows: [7, 14, 28]
-  target_encoding_cols: ["Store_ID", "Category"]
+  rolling_std_windows: [7, 28]
+  rolling_extra:
+    max_window: 28
+    nonzero_window: 28
+  ewm_alphas: [0.1, 0.3]
+  rolling_min_periods: full
+  festival_window_days: 7
+  holiday_distance_cap: 60
+  promo_lookahead_days: 7
+  calendar_future_days: 90
+  cyclical: true
+  special_days:
+    - Christmas
+    - Diwali
+    - Holi
+    - Eid
+    - New Year
+    - Independence Day
+    - Republic Day
+  weather_mode: climatology_plus_lagged_anomaly
+  use_economic_indicators: false
+  price_tier_quantiles: 4
+  dtype_policy:
+    float: float32
+    int: int16
+    flag: int8
 
 models:
   prophet:
