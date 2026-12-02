@@ -1,15 +1,17 @@
 
-from pathlib import Path
+"""Feature catalog and generated dataset consistency tests."""
+
 import json
 import re
 
+import pytest
 import pyarrow.parquet as pq
 
 from src.config import ROOT, PROCESSED_DIR
 from src.features.base import check_no_forbidden
 
 
-def test_catalog_matches_saved_feature_frames():
+def _catalog_names():
 
     text = (ROOT / "docs/feature_catalog.md").read_text(
         encoding="utf-8"
@@ -21,27 +23,43 @@ def test_catalog_matches_saved_feature_frames():
         "## 6. Default model feature sets", 1
     )[0]
 
-    names = re.findall(
+    return re.findall(
         r"^\| `([^`]+)` \|",
         section,
         flags=re.MULTILINE,
     )
+
+
+def test_catalog_feature_inventory():
+    """Validate catalog even without generated datasets."""
+
+    names = _catalog_names()
 
     assert len(names) == 79
     assert len(set(names)) == 79
 
     check_no_forbidden(names)
 
-    for horizon in [1, 7]:
 
-        schema = pq.read_schema(
-            PROCESSED_DIR / f"features_h{horizon}.parquet"
+@pytest.mark.parametrize("horizon", [1, 7])
+def test_catalog_matches_saved_feature_frames(horizon):
+    """Validate generated datasets when available."""
+
+    path = PROCESSED_DIR / f"features_h{horizon}.parquet"
+
+    if not path.is_file():
+        pytest.skip(
+            f"Generated horizon {horizon} dataset not available"
         )
 
-        attrs = json.loads(
-            schema.metadata[b"PANDAS_ATTRS"]
-        )
+    names = _catalog_names()
 
-        assert attrs["horizon"] == horizon
-        assert set(names) == set(attrs["feature_names"])
-        assert set(names).issubset(schema.names)
+    schema = pq.read_schema(path)
+
+    attrs = json.loads(
+        schema.metadata[b"PANDAS_ATTRS"]
+    )
+
+    assert attrs["horizon"] == horizon
+    assert set(names) == set(attrs["feature_names"])
+    assert set(names).issubset(schema.names)
