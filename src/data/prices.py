@@ -1,8 +1,10 @@
 """Price conversion to INR and promotion derivation modules."""
 import logging
 from typing import Optional
+
 import numpy as np
 import pandas as pd
+
 from src.config import CFG
 from src.data.build_masters import MARGIN
 

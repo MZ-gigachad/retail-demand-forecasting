@@ -1,8 +1,7 @@
 """Model-specific feature selection and preprocessing policies."""
 
-from src.features.registry import REGISTRY
 from src.features.base import check_no_forbidden
-
+from src.features.registry import REGISTRY
 
 CATEGORICAL_FEATURES = (
     "store_id",

@@ -1,6 +1,8 @@
 """LSTM deep learning model wrapper for sequential pattern forecasting."""
-from typing import Tuple, Optional
+from typing import Any, Optional, Tuple
+
 import numpy as np
+
 from src.utils import get_logger
 
 logger = get_logger(__name__)

@@ -5,21 +5,17 @@ import pandas as pd
 import pytest
 
 from src.config import CFG
-
 from src.features.base import (
-    prepare,
     check_no_forbidden,
+    prepare,
 )
-
+from src.features.lag_features import add_lag_features
 from src.features.registry import (
     REGISTRY,
     clear_registry,
 )
-
-from src.features.time_features import add_time_features
-from src.features.lag_features import add_lag_features
 from src.features.rolling_features import add_rolling_features
-
+from src.features.time_features import add_time_features
 
 CFG_FEATURES = CFG["features"]
 
@@ -350,22 +346,19 @@ def test_target_preserved(sales, horizon):
     )
 
 
+from src.features.build_features import make_future_frame
+from src.features.business_features import (
+    add_inventory_features,
+    add_price_promo_features,
+)
+from src.features.external_features import (
+    add_weather_features,
+    fit_climatology,
+)
 from src.features.holiday_features import (
     days_since_last,
     days_to_next,
 )
-
-from src.features.business_features import (
-    add_price_promo_features,
-    add_inventory_features,
-)
-
-from src.features.external_features import (
-    fit_climatology,
-    add_weather_features,
-)
-
-from src.features.build_features import make_future_frame
 
 
 @pytest.fixture

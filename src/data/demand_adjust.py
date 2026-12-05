@@ -1,7 +1,9 @@
 """Documented festival demand uplift adjustment for Indian retail seasonality."""
 import logging
+
 import numpy as np
 import pandas as pd
+
 from src.config import CFG
 
 logger = logging.getLogger(__name__)

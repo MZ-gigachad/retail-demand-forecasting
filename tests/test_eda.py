@@ -6,7 +6,6 @@ import pytest
 from src.eda.aggregate import decompose_revenue, seasonal_naive, trailing_mean_baseline
 from src.eda.load import KEY, SERIES
 
-
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------

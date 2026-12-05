@@ -1,7 +1,9 @@
 """End-to-end dataset assembly pipeline for retail demand forecasting."""
 import logging
 from pathlib import Path
+
 import pandas as pd
+
 from src.config import CFG, EXTERNAL_DIR, INTERIM_DIR, RAW_DIR
 from src.data.build_masters import build_product_master, build_store_master
 from src.data.calendar_india import build_holiday_calendar

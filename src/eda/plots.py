@@ -1,6 +1,7 @@
 """High-resolution visualization generators for retail exploratory data analysis."""
 from pathlib import Path
 from typing import Optional
+
 import numpy as np
 import pandas as pd
 import plotly.express as px
@@ -9,8 +10,10 @@ from plotly.subplots import make_subplots
 from statsmodels.tsa.seasonal import STL
 from statsmodels.tsa.stattools import acf
 
-from src.eda.aggregate import agg_by, demand_class, event_window, pareto, compute_abc_xyz
+from src.eda.aggregate import agg_by, compute_abc_xyz, demand_class, event_window, pareto
 from src.eda.style import PALETTE, save_fig
+
+
 def plot_daily_sales_trend(df: pd.DataFrame, name: str = "daily_sales_trend") -> go.Figure:
     """Plot aggregate daily units demanded and revenue with 7d and 28d rolling averages."""
     daily = agg_by(df, freq="D", trim_incomplete=False)

@@ -1,8 +1,10 @@
 """Product and Store Master builders for retail demand forecasting adaptation."""
-from pathlib import Path
 import logging
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+
 from src.config import CFG, EXTERNAL_DIR, INTERIM_DIR
 
 logger = logging.getLogger(__name__)

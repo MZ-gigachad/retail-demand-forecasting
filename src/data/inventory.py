@@ -1,8 +1,10 @@
 """Inventory simulation module implementing periodic review (R, S) order-up-to policy."""
 import logging
 from typing import Tuple
+
 import numpy as np
 import pandas as pd
+
 from src.config import CFG
 
 logger = logging.getLogger(__name__)

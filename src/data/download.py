@@ -6,8 +6,8 @@ import zipfile
 from pathlib import Path
 from typing import Optional
 
-import pandas as pd
 import numpy as np
+import pandas as pd
 
 from src.config import RAW_DIR, SEED
 from src.utils import get_logger

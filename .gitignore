@@ -71,3 +71,8 @@ wandb/
 !data/raw/m5_original/
 data/raw/m5_original/*
 !data/raw/m5_original/MANIFEST.md
+
+# Track lightweight provenance, not model binaries.
+!models/
+models/*
+!models/manifest.json

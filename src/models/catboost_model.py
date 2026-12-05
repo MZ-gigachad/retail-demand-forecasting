@@ -1,6 +1,8 @@
 """CatBoost gradient boosted decision tree model wrapper."""
 from typing import Any, Dict, List, Optional
+
 import pandas as pd
+
 from src.utils import get_logger
 
 logger = get_logger(__name__)

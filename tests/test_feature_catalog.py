@@ -4,10 +4,10 @@
 import json
 import re
 
-import pytest
 import pyarrow.parquet as pq
+import pytest
 
-from src.config import ROOT, PROCESSED_DIR
+from src.config import PROCESSED_DIR, ROOT
 from src.features.base import check_no_forbidden
 
 

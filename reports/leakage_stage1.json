@@ -1,0 +1,56 @@
+{
+  "stage": "dataset_integrity",
+  "checks": [
+    {
+      "check": "Chronological split separation",
+      "status": "PASS",
+      "detail": "Chronological boundaries and unique keys verified",
+      "seconds": 0.08
+    },
+    {
+      "check": "CatBoost split and origin separation",
+      "status": "PASS",
+      "detail": "9 CatBoost datasets verified",
+      "seconds": 2.15
+    },
+    {
+      "check": "LSTM target-window separation",
+      "status": "PASS",
+      "detail": "495,053 windows verified",
+      "seconds": 0.14
+    },
+    {
+      "check": "Prophet split separation",
+      "status": "PASS",
+      "detail": "151,676 Prophet rows verified",
+      "seconds": 0.07
+    },
+    {
+      "check": "Target integrity",
+      "status": "PASS",
+      "detail": "Valid raw targets; no repaired evaluation rows",
+      "seconds": 1.17
+    },
+    {
+      "check": "Common evaluation index",
+      "status": "PASS",
+      "detail": "276,130 shared keys verified",
+      "seconds": 2.77
+    },
+    {
+      "check": "Forbidden feature and fit-cutoff audit",
+      "status": "PASS",
+      "detail": "576 feature-list entries checked",
+      "seconds": 0.0
+    },
+    {
+      "check": "Baseline prediction integrity",
+      "status": "PASS",
+      "detail": "All baseline predictions finite and nonnegative",
+      "seconds": 1.42
+    }
+  ],
+  "passed": 8,
+  "failed": 0,
+  "seconds": 8.09
+}
