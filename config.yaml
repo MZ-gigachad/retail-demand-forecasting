@@ -1,6 +1,6 @@
 project:
   name: retail-demand-forecasting
-  author: Md Hussain
+  author: Mohammad Mozammil Hussain
   version: 0.1.0
   seed: 42
 
@@ -21,9 +21,17 @@ data:
   frequency: D
 
 split:
-  train_end: null
-  val_end: null
-  test_days: 60
+  train_end: "2015-05-21"
+  val_start: "2015-05-22"
+  val_end: "2015-09-18"
+  test_start: "2015-09-19"
+  test_end: "2016-05-15"
+  val_days: 120
+  test_days: 240
+  lookahead_trim_days: 7
+  min_history_for_eval: 90
+  cv_folds: 3
+  cv_fold_days: 60
 
 forecast:
   horizons: [7, 14, 30]
@@ -31,9 +39,35 @@ forecast:
   strategy: direct
 
 features:
-  lags: [1, 7, 14, 28]
+  horizon: 1
+  lags: [1, 7, 14, 21, 28]
   rolling_windows: [7, 14, 28]
-  target_encoding_cols: ["Store_ID", "Category"]
+  rolling_std_windows: [7, 28]
+  rolling_extra:
+    max_window: 28
+    nonzero_window: 28
+  ewm_alphas: [0.1, 0.3]
+  rolling_min_periods: full
+  festival_window_days: 7
+  holiday_distance_cap: 60
+  promo_lookahead_days: 7
+  calendar_future_days: 90
+  cyclical: true
+  special_days:
+    - Christmas
+    - Diwali
+    - Holi
+    - Eid
+    - New Year
+    - Independence Day
+    - Republic Day
+  weather_mode: climatology_plus_lagged_anomaly
+  use_economic_indicators: false
+  price_tier_quantiles: 4
+  dtype_policy:
+    float: float32
+    int: int16
+    flag: int8
 
 models:
   prophet:
@@ -42,7 +76,8 @@ models:
     weekly_seasonality: true
     daily_seasonality: false
   lstm:
-    lookback_window: 30
+    lookback_window: 56
+    output_window: 30
     batch_size: 64
     epochs: 50
     learning_rate: 0.001
@@ -57,3 +92,60 @@ inventory:
   lead_time_days: 7
   holding_cost_rate: 0.20
   stockout_penalty_multiplier: 1.5
+
+adaptation:
+  seed: 42
+  price_scale:
+    FOODS: 30
+    HOUSEHOLD: 35
+    HOBBIES: 40
+  price_jitter: 0.10
+  promo:
+    window_weeks: 13
+    min_periods: 4
+    min_discount: 0.05
+  festival_uplift:
+    enabled: true
+    window_days: 7
+    by_category:
+      Grocery & Food: 0.25
+      Home & Household: 0.20
+      Toys & Hobbies: 0.15
+  inventory:
+    review_days: 7
+    service_z: 1.65
+    window: 28
+    initial_cover_days: 14
+  weather:
+    enabled: true
+    use_fallback_if_api_fails: true
+
+
+cleaning:
+  required_columns: [Date, Store_ID, Product_ID, Category, Price, Promotion, Holiday,
+                     Temperature, Inventory, Units_Sold, Revenue]
+  id_patterns:
+    store: {prefix: STORE, width: 3}
+    product: {prefix: PROD, width: 4}
+  launch:
+    rule: first_valid_price          # series starts at the first date with a valid price
+    delist_gap_days: 28              # trailing run without price longer than this = delisted
+    min_history_days: 180            # shorter series are dropped (listed in report)
+  missing:
+    price_ffill_limit_days: 90
+    inventory_ffill_limit_days: 3
+    weather_ffill_limit_days: 3
+    units_seasonal_lags: [7, 14, 21, 28]
+    units_impute_max_gap_days: 7     # longer gaps are flagged, still imputed, but reported
+  outliers:
+    window: 28
+    min_periods: 14
+    z_threshold: 5.0
+    min_excess_units: 5
+    protected_hard_multiplier: 3.0   # promo/holiday/festival days need 3x the threshold
+  dormant:
+    zero_run_days: 90
+  tolerance:
+    revenue_abs: 0.01
+  fit_cutoff_date: "2015-05-21"
+

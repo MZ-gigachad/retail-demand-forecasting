@@ -1,6 +1,7 @@
 """Configuration module for retail-demand-forecasting."""
 from pathlib import Path
 from typing import Any, Dict
+
 import yaml
 
 # Resolve project repository root (two levels up from this file)

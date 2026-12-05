@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -27,6 +27,9 @@ data/external/*
 !data/**/.gitkeep
 !data/**/MANIFEST.md
 !data/sample/*
+!data/external/category_mapping.csv
+!data/external/store_mapping.csv
+!data/external/holidays_india.csv
 
 # Models and artefacts
 models/*
@@ -39,9 +42,15 @@ models/*
 *.pt
 *.pth
 
-# Reports (optionally keep selected figures)
+# Reports (keep EDA PNG figures; ignore HTML and other generated assets)
 reports/figures/*
 !reports/figures/.gitkeep
+!reports/figures/eda/
+reports/figures/eda/*
+!reports/figures/eda/*.png
+
+# Generated notebook execution outputs
+reports/*_executed.ipynb
 
 # IDE / OS
 .vscode/*
@@ -62,3 +71,8 @@ wandb/
 !data/raw/m5_original/
 data/raw/m5_original/*
 !data/raw/m5_original/MANIFEST.md
+
+# Track lightweight provenance, not model binaries.
+!models/
+models/*
+!models/manifest.json

@@ -1,0 +1,6482 @@
+{
+  "created": "2026-12-05T19:58:28.667266+00:00",
+  "status": "development_datasets",
+  "git_commit": "986f27a735ac6dd113fde390c88371d5e7f21a2f",
+  "git_worktree_dirty": true,
+  "config_hash": "b3db7f380199c1d4f21c7f0105a1d131ec4be8877e8481156d4c42e64f6f014a",
+  "data": {
+    "clean_sales_sha256": "e025eda68bb5af8f6aa7e16a449060e11b3ba6b6b91cb9b0fbbe4199e9f28ec6",
+    "rows": 1669875,
+    "series": 1080,
+    "date_min": "2011-01-29",
+    "date_max": "2016-05-22"
+  },
+  "split": {
+    "train_end": "2015-05-21",
+    "val_start": "2015-05-22",
+    "val_end": "2015-09-18",
+    "test_start": "2015-09-19",
+    "test_end": "2016-05-15",
+    "val_days": 120,
+    "test_days": 240,
+    "lookahead_trim_days": 7,
+    "min_history_for_eval": 90,
+    "cv_folds": 3,
+    "cv_fold_days": 60
+  },
+  "split_statistics": {
+    "train": {
+      "start": "2011-01-29",
+      "end": "2015-05-21",
+      "days": 1574,
+      "rows": 1273575,
+      "series": 1076,
+      "holiday_dates": 98,
+      "holiday_names": [
+        "Bakrid",
+        "Buddha Purnima",
+        "Christmas",
+        "Diwali",
+        "Dr. B. R. Ambedkar's Jayanti",
+        "Dussehra",
+        "Eid",
+        "Ganesh Chaturthi",
+        "Good Friday",
+        "Guru Nanak's Jayanti",
+        "Holi",
+        "Id-ul-Fitr",
+        "Id-ul-Zuha (Bakrid)",
+        "Independence Day",
+        "Janmashtami (Vaishnava)",
+        "Maha Shivaratri",
+        "Mahatma Gandhi's Jayanti",
+        "Mahavir Jayanti",
+        "Milad-un-Nabi",
+        "Muharram",
+        "New Year",
+        "Onam",
+        "Pongal",
+        "Ram Navami",
+        "Republic Day"
+      ]
+    },
+    "val": {
+      "start": "2015-05-22",
+      "end": "2015-09-18",
+      "days": 120,
+      "rows": 129540,
+      "series": 1080,
+      "holiday_dates": 5,
+      "holiday_names": [
+        "Eid",
+        "Ganesh Chaturthi",
+        "Independence Day",
+        "Janmashtami (Vaishnava)",
+        "Onam"
+      ]
+    },
+    "test": {
+      "start": "2015-09-19",
+      "end": "2016-05-15",
+      "days": 240,
+      "rows": 259200,
+      "series": 1080,
+      "holiday_dates": 17,
+      "holiday_names": [
+        "Bakrid",
+        "Christmas",
+        "Diwali",
+        "Dr. B. R. Ambedkar's Jayanti",
+        "Dussehra",
+        "Good Friday",
+        "Guru Nanak's Jayanti",
+        "Holi",
+        "Id-ul-Zuha (Bakrid)",
+        "Mahatma Gandhi's Jayanti",
+        "Mahavir Jayanti",
+        "Milad-un-Nabi",
+        "Muharram",
+        "New Year",
+        "Pongal",
+        "Ram Navami",
+        "Republic Day"
+      ]
+    },
+    "excluded": {
+      "start": "2016-05-16",
+      "end": "2016-05-22",
+      "days": 7,
+      "rows": 7560,
+      "series": 1080,
+      "holiday_dates": 1,
+      "holiday_names": [
+        "Buddha Purnima"
+      ]
+    }
+  },
+  "horizons": [
+    7,
+    14,
+    30
+  ],
+  "datasets": {
+    "catboost": {
+      "file_count": 20,
+      "total_bytes": 151428844,
+      "files": [
+        {
+          "path": "data/processed/catboost/cat_features.json",
+          "bytes": 137,
+          "sha256": "02ba19bd4edcc6d288a383b89214b6737b17be20682469ff7d7dcf29f067ab71"
+        },
+        {
+          "path": "data/processed/catboost/features_catboost_full.json",
+          "bytes": 1278,
+          "sha256": "f0a4d1925d62fda6fca7990ac4d2c98799d0077cf92b47a93060941444440213"
+        },
+        {
+          "path": "data/processed/catboost/features_catboost_full_no_trend.json",
+          "bytes": 1278,
+          "sha256": "f0a4d1925d62fda6fca7990ac4d2c98799d0077cf92b47a93060941444440213"
+        },
+        {
+          "path": "data/processed/catboost/features_catboost_full_with_trend.json",
+          "bytes": 1307,
+          "sha256": "2dd44eb47e752575d42a845d009311e3641ff71dc0301193948c38ec06ab947f"
+        },
+        {
+          "path": "data/processed/catboost/features_catboost_lean.json",
+          "bytes": 460,
+          "sha256": "16fa899024bc630abb377301b9cef3352ce3ee0c31744b467047c57d7cd3c55c"
+        },
+        {
+          "path": "data/processed/catboost/features_catboost_lean_no_trend.json",
+          "bytes": 460,
+          "sha256": "16fa899024bc630abb377301b9cef3352ce3ee0c31744b467047c57d7cd3c55c"
+        },
+        {
+          "path": "data/processed/catboost/features_catboost_lean_with_trend.json",
+          "bytes": 489,
+          "sha256": "e595ddcdbf631a38df327b569e05c9cee9756f48c13e4f0da11cbb8692735731"
+        },
+        {
+          "path": "data/processed/catboost/h14/test.parquet",
+          "bytes": 7775532,
+          "sha256": "9f2a5d6043a5110a58bee0459d9993d43f35e74bad27b39e89878648d564fa50",
+          "rows": 259187,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h14/train.parquet",
+          "bytes": 36426470,
+          "sha256": "2daf306933378fe5c0fdd5a790ac34d12504b8edc83954411f3e89a6e14a190f",
+          "rows": 1229459,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h14/val.parquet",
+          "bytes": 2968011,
+          "sha256": "c7af3763657374d087cc3022b958de3c376bb0ecadfc9918ab51399dc22de814",
+          "rows": 97905,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h14/val_all.parquet",
+          "bytes": 3514656,
+          "sha256": "f03de81c3572f35867fa256f7ae39b1cfc4d10bf86ce1084c9f32c160228e9e9",
+          "rows": 115388,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h30/test.parquet",
+          "bytes": 7777809,
+          "sha256": "8b2793a21b883229fa77e0b28f7f3a49a42c60a96b4ce30d0046c289fe3da581",
+          "rows": 259187,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h30/train.parquet",
+          "bytes": 36020955,
+          "sha256": "b77ee5df6acd61ea65b4dde7859b82d4b0a1866d05056b364fd1e7fce1b649b0",
+          "rows": 1212299,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h30/val.parquet",
+          "bytes": 2973960,
+          "sha256": "eadebf68d39ebe837ee9afbf28b78f3ed59b7ce3f7e4a3b33740a31da341ec9f",
+          "rows": 97905,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h30/val_all.parquet",
+          "bytes": 2978957,
+          "sha256": "336ed4a116c773737a89dcb10e8f8bae96688eb171f29f3bc9fd1275395c2ba0",
+          "rows": 98108,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h7/test.parquet",
+          "bytes": 7779876,
+          "sha256": "d822ae267c98b295b23241c8fd381cbc7e8fe23017d047a6ebac13b7fe524038",
+          "rows": 259187,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h7/train.parquet",
+          "bytes": 36515605,
+          "sha256": "429958ff949c1cd8a1329cc8325c0b92253f3b70f201e965d5aa0ae1ab03a608",
+          "rows": 1236991,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h7/val.parquet",
+          "bytes": 2978644,
+          "sha256": "9d6bf5abfb3ae5b618689d9cecb7e2865bb0654e84963854ea6922b19ccb5626",
+          "rows": 97905,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/h7/val_all.parquet",
+          "bytes": 3708503,
+          "sha256": "7b734aa876ca1da642486199c0e4e2527071dcdb00b13d6ecd4ed417c45dbab0",
+          "rows": 122948,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Product_ID",
+              "type": "dictionary<values=string, indices=int8, ordered=0>"
+            },
+            {
+              "name": "Units_Sold",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            },
+            {
+              "name": "horizon",
+              "type": "int16"
+            },
+            {
+              "name": "day",
+              "type": "int8"
+            },
+            {
+              "name": "week",
+              "type": "int8"
+            },
+            {
+              "name": "month",
+              "type": "int8"
+            },
+            {
+              "name": "quarter",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_week",
+              "type": "int8"
+            },
+            {
+              "name": "day_of_year",
+              "type": "int16"
+            },
+            {
+              "name": "week_of_month",
+              "type": "int8"
+            },
+            {
+              "name": "is_weekend",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_start",
+              "type": "int8"
+            },
+            {
+              "name": "is_month_end",
+              "type": "int8"
+            },
+            {
+              "name": "days_in_month",
+              "type": "int8"
+            },
+            {
+              "name": "dow_sin",
+              "type": "float"
+            },
+            {
+              "name": "dow_cos",
+              "type": "float"
+            },
+            {
+              "name": "month_sin",
+              "type": "float"
+            },
+            {
+              "name": "month_cos",
+              "type": "float"
+            },
+            {
+              "name": "doy_sin",
+              "type": "float"
+            },
+            {
+              "name": "doy_cos",
+              "type": "float"
+            },
+            {
+              "name": "series_age_days",
+              "type": "int32"
+            },
+            {
+              "name": "holiday",
+              "type": "int8"
+            },
+            {
+              "name": "festival_window",
+              "type": "int8"
+            },
+            {
+              "name": "special_day",
+              "type": "string"
+            },
+            {
+              "name": "festival_name_grp",
+              "type": "string"
+            },
+            {
+              "name": "days_to_next_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_holiday",
+              "type": "int16"
+            },
+            {
+              "name": "days_to_next_festival",
+              "type": "int16"
+            },
+            {
+              "name": "days_since_last_festival",
+              "type": "int16"
+            },
+            {
+              "name": "holiday_in_next_7",
+              "type": "int8"
+            },
+            {
+              "name": "holiday_in_prev_7",
+              "type": "int8"
+            },
+            {
+              "name": "is_christmas_day",
+              "type": "int8"
+            },
+            {
+              "name": "lag_1",
+              "type": "float"
+            },
+            {
+              "name": "lag_7",
+              "type": "float"
+            },
+            {
+              "name": "lag_14",
+              "type": "float"
+            },
+            {
+              "name": "lag_21",
+              "type": "float"
+            },
+            {
+              "name": "lag_28",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "float"
+            },
+            {
+              "name": "same_dow_nonzero_4w",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_14",
+              "type": "float"
+            },
+            {
+              "name": "rolling_mean_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_7",
+              "type": "float"
+            },
+            {
+              "name": "rolling_std_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_max_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_nonzero_share_28",
+              "type": "float"
+            },
+            {
+              "name": "rolling_cv_28",
+              "type": "float"
+            },
+            {
+              "name": "mean_ratio_7_28",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_1",
+              "type": "float"
+            },
+            {
+              "name": "ewm_0_3",
+              "type": "float"
+            },
+            {
+              "name": "series_mean_to_date",
+              "type": "float"
+            },
+            {
+              "name": "days_since_last_sale",
+              "type": "float"
+            },
+            {
+              "name": "promo_share_28",
+              "type": "float"
+            },
+            {
+              "name": "inv_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "stockout_lag_1",
+              "type": "float"
+            },
+            {
+              "name": "days_of_cover_lag",
+              "type": "float"
+            },
+            {
+              "name": "stockout_rate_28",
+              "type": "float"
+            },
+            {
+              "name": "store_id",
+              "type": "string"
+            },
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "category",
+              "type": "string"
+            },
+            {
+              "name": "department",
+              "type": "string"
+            },
+            {
+              "name": "city",
+              "type": "string"
+            },
+            {
+              "name": "store_type",
+              "type": "string"
+            },
+            {
+              "name": "size_sqft",
+              "type": "int32"
+            },
+            {
+              "name": "base_price",
+              "type": "float"
+            },
+            {
+              "name": "price_tier",
+              "type": "int8"
+            },
+            {
+              "name": "temp_normal",
+              "type": "float"
+            },
+            {
+              "name": "rain_normal_7d",
+              "type": "float"
+            },
+            {
+              "name": "temp_anomaly_lag",
+              "type": "float"
+            },
+            {
+              "name": "rain_7d_lag",
+              "type": "float"
+            },
+            {
+              "name": "year",
+              "type": "int16"
+            },
+            {
+              "name": "trend_index",
+              "type": "int32"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/catboost/manifest.json",
+          "bytes": 4457,
+          "sha256": "fb3324f10d20ff4f4a7fcb54452f5a10d39ca8d4ff87654e0dc04ec59d755a05"
+        }
+      ],
+      "metadata": {
+        "status": "development_datasets",
+        "evaluation_index": "eval_index.parquet",
+        "evaluation_index_finalized": false,
+        "training_target": "Units_Sold",
+        "evaluation_target": "y_raw",
+        "pipelines": [
+          {
+            "horizon": 7,
+            "fit_end": "2015-05-21",
+            "full_features": 67,
+            "lean_features": 25,
+            "categorical_features": [
+              "store_id",
+              "product_id",
+              "category",
+              "department",
+              "city",
+              "store_type",
+              "special_day",
+              "festival_name_grp"
+            ],
+            "datasets": {
+              "train": {
+                "rows": 1236991,
+                "columns": 77,
+                "date_min": "2011-03-04",
+                "date_max": "2015-05-21",
+                "zero_target_pct": 61.9464,
+                "size_mb": 34.824
+              },
+              "val": {
+                "rows": 97905,
+                "columns": 77,
+                "date_min": "2015-06-20",
+                "date_max": "2015-09-18",
+                "zero_target_pct": 65.0886,
+                "size_mb": 2.841
+              },
+              "test": {
+                "rows": 259187,
+                "columns": 77,
+                "date_min": "2015-09-19",
+                "date_max": "2016-05-15",
+                "zero_target_pct": 62.5093,
+                "size_mb": 7.419
+              },
+              "val_all": {
+                "rows": 122948,
+                "columns": 77,
+                "date_min": "2015-05-28",
+                "date_max": "2015-09-18",
+                "zero_target_pct": 64.7461,
+                "size_mb": 3.537
+              }
+            },
+            "planned_features_included": false,
+            "resampling": false,
+            "weighting": false,
+            "seconds": 25.87
+          },
+          {
+            "horizon": 14,
+            "fit_end": "2015-05-21",
+            "full_features": 67,
+            "lean_features": 25,
+            "categorical_features": [
+              "store_id",
+              "product_id",
+              "category",
+              "department",
+              "city",
+              "store_type",
+              "special_day",
+              "festival_name_grp"
+            ],
+            "datasets": {
+              "train": {
+                "rows": 1229459,
+                "columns": 77,
+                "date_min": "2011-03-11",
+                "date_max": "2015-05-21",
+                "zero_target_pct": 61.9625,
+                "size_mb": 34.739
+              },
+              "val": {
+                "rows": 97905,
+                "columns": 77,
+                "date_min": "2015-06-20",
+                "date_max": "2015-09-18",
+                "zero_target_pct": 65.0886,
+                "size_mb": 2.831
+              },
+              "test": {
+                "rows": 259187,
+                "columns": 77,
+                "date_min": "2015-09-19",
+                "date_max": "2016-05-15",
+                "zero_target_pct": 62.5093,
+                "size_mb": 7.415
+              },
+              "val_all": {
+                "rows": 115388,
+                "columns": 77,
+                "date_min": "2015-06-04",
+                "date_max": "2015-09-18",
+                "zero_target_pct": 64.8681,
+                "size_mb": 3.352
+              }
+            },
+            "planned_features_included": false,
+            "resampling": false,
+            "weighting": false,
+            "seconds": 24.88
+          },
+          {
+            "horizon": 30,
+            "fit_end": "2015-05-21",
+            "full_features": 67,
+            "lean_features": 25,
+            "categorical_features": [
+              "store_id",
+              "product_id",
+              "category",
+              "department",
+              "city",
+              "store_type",
+              "special_day",
+              "festival_name_grp"
+            ],
+            "datasets": {
+              "train": {
+                "rows": 1212299,
+                "columns": 77,
+                "date_min": "2011-03-27",
+                "date_max": "2015-05-21",
+                "zero_target_pct": 62.0081,
+                "size_mb": 34.352
+              },
+              "val": {
+                "rows": 97905,
+                "columns": 77,
+                "date_min": "2015-06-20",
+                "date_max": "2015-09-18",
+                "zero_target_pct": 65.0886,
+                "size_mb": 2.836
+              },
+              "test": {
+                "rows": 259187,
+                "columns": 77,
+                "date_min": "2015-09-19",
+                "date_max": "2016-05-15",
+                "zero_target_pct": 62.5093,
+                "size_mb": 7.417
+              },
+              "val_all": {
+                "rows": 98108,
+                "columns": 77,
+                "date_min": "2015-06-20",
+                "date_max": "2015-09-18",
+                "zero_target_pct": 65.0406,
+                "size_mb": 2.841
+              }
+            },
+            "planned_features_included": false,
+            "resampling": false,
+            "weighting": false,
+            "seconds": 25.01
+          }
+        ],
+        "total_seconds": 76.51
+      }
+    },
+    "prophet": {
+      "file_count": 7,
+      "total_bytes": 559076,
+      "files": [
+        {
+          "path": "data/processed/prophet/eval_index_selected.parquet",
+          "bytes": 6079,
+          "sha256": "1a239fd04696b2960552ba1a65e3540aeb1705689e811af12c58d6e58841e090",
+          "rows": 10240,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/prophet/holidays.parquet",
+          "bytes": 4505,
+          "sha256": "6d4c2de7606a16ee7419661aeb73c00784e2ffe26f04e789cf34bd4d97ca4775",
+          "rows": 135,
+          "columns": [
+            {
+              "name": "ds",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "holiday",
+              "type": "string"
+            },
+            {
+              "name": "lower_window",
+              "type": "int64"
+            },
+            {
+              "name": "upper_window",
+              "type": "int64"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/prophet/levels.parquet",
+          "bytes": 346855,
+          "sha256": "d17fd84d79b1aee60c3f362aa372600fe8ce87ac6996828932b6e3f461f68ff8",
+          "rows": 85404,
+          "columns": [
+            {
+              "name": "unique_id",
+              "type": "string"
+            },
+            {
+              "name": "level",
+              "type": "string"
+            },
+            {
+              "name": "ds",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "y",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "promotion",
+              "type": "double"
+            },
+            {
+              "name": "price_ratio",
+              "type": "float"
+            },
+            {
+              "name": "n_active",
+              "type": "int64"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/prophet/manifest.json",
+          "bytes": 557,
+          "sha256": "c447130fa2fc3efc29a43abb997085ac8d1d33b5668275781bbceff69691d145"
+        },
+        {
+          "path": "data/processed/prophet/selected_series_metadata.parquet",
+          "bytes": 9601,
+          "sha256": "2003ffab60a90120504bc46a4184fa93042a4cf7c9a284943b55bf54eec41c98",
+          "rows": 40,
+          "columns": [
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "Category",
+              "type": "string"
+            },
+            {
+              "name": "n_train",
+              "type": "int64"
+            },
+            {
+              "name": "nonzero_days",
+              "type": "int64"
+            },
+            {
+              "name": "revenue",
+              "type": "float"
+            },
+            {
+              "name": "mean_positive",
+              "type": "double"
+            },
+            {
+              "name": "std_positive",
+              "type": "double"
+            },
+            {
+              "name": "ADI",
+              "type": "double"
+            },
+            {
+              "name": "CV2",
+              "type": "double"
+            },
+            {
+              "name": "demand_class",
+              "type": "string"
+            },
+            {
+              "name": "abc_class",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/prophet/series_selected.parquet",
+          "bytes": 136039,
+          "sha256": "00caf2d74d547c61d0abbe5df12d136b96f86ca5a1913beba8ff91eba7e39f4c",
+          "rows": 66272,
+          "columns": [
+            {
+              "name": "unique_id",
+              "type": "string"
+            },
+            {
+              "name": "level",
+              "type": "string"
+            },
+            {
+              "name": "ds",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "Category",
+              "type": "string"
+            },
+            {
+              "name": "y",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "promotion",
+              "type": "int8"
+            },
+            {
+              "name": "price_ratio",
+              "type": "float"
+            },
+            {
+              "name": "n_active",
+              "type": "int64"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "in_eval",
+              "type": "bool"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/prophet/training_series_classes.parquet",
+          "bytes": 55440,
+          "sha256": "5e6660905b5639aec1c85d1aa6d107aa283ca2d4091fceecc005c9912446866c",
+          "rows": 1076,
+          "columns": [
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "Category",
+              "type": "string"
+            },
+            {
+              "name": "n_train",
+              "type": "int64"
+            },
+            {
+              "name": "nonzero_days",
+              "type": "int64"
+            },
+            {
+              "name": "revenue",
+              "type": "float"
+            },
+            {
+              "name": "mean_positive",
+              "type": "double"
+            },
+            {
+              "name": "std_positive",
+              "type": "double"
+            },
+            {
+              "name": "ADI",
+              "type": "double"
+            },
+            {
+              "name": "CV2",
+              "type": "double"
+            },
+            {
+              "name": "demand_class",
+              "type": "string"
+            },
+            {
+              "name": "abc_class",
+              "type": "string"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "fit_end": "2015-05-21",
+        "selection_seed": 42,
+        "selection_training_only": true,
+        "aggregate_series": 44,
+        "selected_series": 40,
+        "aggregate_rows": 85404,
+        "selected_rows": 66272,
+        "holiday_events": 135,
+        "selected_eval_rows": {
+          "test": 9600,
+          "val": 3640
+        },
+        "default_external_regressors": [],
+        "native_holidays": true,
+        "conditional_regressors": [
+          "promotion",
+          "price_ratio",
+          "n_active"
+        ],
+        "conditional_regressors_verified": false,
+        "evaluation_index_finalized": false,
+        "seconds": 2.75
+      }
+    },
+    "lstm": {
+      "file_count": 12,
+      "total_bytes": 53787703,
+      "files": [
+        {
+          "path": "data/processed/lstm/covariate_names.json",
+          "bytes": 99,
+          "sha256": "f7908dba6846a435a675a724152274d8a1964ec762ed6f0a3d851f35817139c3"
+        },
+        {
+          "path": "data/processed/lstm/dates.npy",
+          "bytes": 6679628,
+          "sha256": "916515898a5bac95cef3af4ea31ac9f079b2cc466ffd8cc7845b935448975e25"
+        },
+        {
+          "path": "data/processed/lstm/eval_index_h14.parquet",
+          "bytes": 16792,
+          "sha256": "9adeb12dcba28d6663ec13ead7a22250fdfa984c0997d4dc1ce01ad6fdf1bfed",
+          "rows": 308521,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/lstm/eval_index_h30.parquet",
+          "bytes": 18340,
+          "sha256": "93bc751dce6bd970feba79910017ed796545f9d83a1defd65757ed4eddbbb70b",
+          "rows": 325785,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/lstm/eval_index_h7.parquet",
+          "bytes": 16685,
+          "sha256": "f63253b50ad01daf10281a3ca293026e90ce3bf38a624a42209cea0b8c2a29c0",
+          "rows": 300963,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/lstm/evaluation_coverage.json",
+          "bytes": 456,
+          "sha256": "7573178d2cdcbcd43a7efc1cf0f29c59372c438b5d40f153268b82f1c99c9cba"
+        },
+        {
+          "path": "data/processed/lstm/manifest.json",
+          "bytes": 930,
+          "sha256": "eb7411042cfefb7332f6b18d898fbd1f6dbc83d9f0d773101540c0f12b78b82e"
+        },
+        {
+          "path": "data/processed/lstm/samples_test.parquet",
+          "bytes": 165777,
+          "sha256": "0c4df2c1bbccbb9daf099f6e6d441a67993bed07c8a3f62357014d745ed5d9b8",
+          "rows": 227880,
+          "columns": [
+            {
+              "name": "series_idx",
+              "type": "int32"
+            },
+            {
+              "name": "origin_pos",
+              "type": "int32"
+            },
+            {
+              "name": "origin_date",
+              "type": "timestamp[ns]"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/lstm/samples_train.parquet",
+          "bytes": 25865,
+          "sha256": "edacf2030bd188a4c9857ca5b92bc1f1d20f1c193c69beb3aec277256a6113e5",
+          "rows": 169218,
+          "columns": [
+            {
+              "name": "series_idx",
+              "type": "int32"
+            },
+            {
+              "name": "origin_pos",
+              "type": "int32"
+            },
+            {
+              "name": "origin_date",
+              "type": "timestamp[ns]"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/lstm/samples_val.parquet",
+          "bytes": 69653,
+          "sha256": "2a2838f96af59cdb82a83d14dc0d9d2298b228857881fcf701e0017f0cc1581d",
+          "rows": 97955,
+          "columns": [
+            {
+              "name": "series_idx",
+              "type": "int32"
+            },
+            {
+              "name": "origin_pos",
+              "type": "int32"
+            },
+            {
+              "name": "origin_date",
+              "type": "timestamp[ns]"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/lstm/series_index.parquet",
+          "bytes": 36850,
+          "sha256": "413d71342550166b4a243abceb4e35c42897f6b3f5b5e2f09341f7db136ec515",
+          "rows": 1080,
+          "columns": [
+            {
+              "name": "series_idx",
+              "type": "int64"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "Category",
+              "type": "string"
+            },
+            {
+              "name": "start_pos",
+              "type": "int64"
+            },
+            {
+              "name": "length",
+              "type": "int64"
+            },
+            {
+              "name": "mu",
+              "type": "double"
+            },
+            {
+              "name": "sigma",
+              "type": "double"
+            },
+            {
+              "name": "scaler_source",
+              "type": "string"
+            },
+            {
+              "name": "store_code",
+              "type": "int64"
+            },
+            {
+              "name": "product_code",
+              "type": "int64"
+            },
+            {
+              "name": "category_code",
+              "type": "int64"
+            },
+            {
+              "name": "department_code",
+              "type": "int64"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/lstm/series_values.npy",
+          "bytes": 46756628,
+          "sha256": "8e6f7c75ee1c4025b69f18af6245ec11e2f77f9dda626b25d843b4dcaf323318"
+        }
+      ],
+      "metadata": {
+        "fit_end": "2015-05-21",
+        "global_start": "2011-01-29",
+        "series": 1080,
+        "stored_rows": 1669875,
+        "seq_len": 56,
+        "out_len": 30,
+        "history_features": [
+          "scaled_target",
+          "dow_sin",
+          "dow_cos",
+          "month_sin",
+          "month_cos",
+          "holiday",
+          "festival_window"
+        ],
+        "future_features": [
+          "dow_sin",
+          "dow_cos",
+          "month_sin",
+          "month_cos",
+          "holiday",
+          "festival_window"
+        ],
+        "static_features": [
+          "store_code",
+          "product_code",
+          "category_code",
+          "department_code"
+        ],
+        "train_stride": 7,
+        "eval_stride": 1,
+        "sample_counts": {
+          "train": 169218,
+          "val": 97955,
+          "test": 227880
+        },
+        "planned_features_included": false,
+        "full_target_window_inside_split": true,
+        "evaluation_index_finalized": true,
+        "seconds": 22.28,
+        "streaming_generator_verified": true,
+        "comparison_index": "eval_index_all_models.parquet"
+      }
+    },
+    "baselines": {
+      "file_count": 5,
+      "total_bytes": 2381776,
+      "files": [
+        {
+          "path": "data/processed/baselines/h14.parquet",
+          "bytes": 760507,
+          "sha256": "a247064f8ccb67dcab8e3d4bd8e2203a60cc921f7663eadd16d8a3f190a87e9c",
+          "rows": 276130,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "horizon",
+              "type": "int64"
+            },
+            {
+              "name": "forecast_origin",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "y_clean",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "Category",
+              "type": "string"
+            },
+            {
+              "name": "demand_class",
+              "type": "string"
+            },
+            {
+              "name": "Price",
+              "type": "float"
+            },
+            {
+              "name": "seasonal_naive",
+              "type": "double"
+            },
+            {
+              "name": "trailing_mean_28",
+              "type": "double"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "double"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/baselines/h30.parquet",
+          "bytes": 773336,
+          "sha256": "e46ba9fc98ebdff815d989a1b0d88f00c93217b3aa519c205bde0ca3f672b369",
+          "rows": 276130,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "horizon",
+              "type": "int64"
+            },
+            {
+              "name": "forecast_origin",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "y_clean",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "Category",
+              "type": "string"
+            },
+            {
+              "name": "demand_class",
+              "type": "string"
+            },
+            {
+              "name": "Price",
+              "type": "float"
+            },
+            {
+              "name": "seasonal_naive",
+              "type": "double"
+            },
+            {
+              "name": "trailing_mean_28",
+              "type": "double"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "double"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/baselines/h7.parquet",
+          "bytes": 763870,
+          "sha256": "ba0675a2e9ae802668fd72b26dd9247ef97787668d41de256e53c95dfc0095eb",
+          "rows": 276130,
+          "columns": [
+            {
+              "name": "Date",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "Store_ID",
+              "type": "string"
+            },
+            {
+              "name": "Product_ID",
+              "type": "string"
+            },
+            {
+              "name": "split",
+              "type": "string"
+            },
+            {
+              "name": "horizon",
+              "type": "int64"
+            },
+            {
+              "name": "forecast_origin",
+              "type": "timestamp[ns]"
+            },
+            {
+              "name": "y_clean",
+              "type": "int32"
+            },
+            {
+              "name": "y_raw",
+              "type": "int32"
+            },
+            {
+              "name": "Category",
+              "type": "string"
+            },
+            {
+              "name": "demand_class",
+              "type": "string"
+            },
+            {
+              "name": "Price",
+              "type": "float"
+            },
+            {
+              "name": "seasonal_naive",
+              "type": "double"
+            },
+            {
+              "name": "trailing_mean_28",
+              "type": "double"
+            },
+            {
+              "name": "same_dow_mean_4w",
+              "type": "double"
+            }
+          ]
+        },
+        {
+          "path": "data/processed/baselines/manifest.json",
+          "bytes": 1348,
+          "sha256": "cd34408c326a5613736ed8eee1ab4ab9d4564a16c6fd36407e653dc2b2740693"
+        },
+        {
+          "path": "data/processed/baselines/metrics.csv",
+          "bytes": 82715,
+          "sha256": "a17345b44871a020ff44557208e1da3c3fde46518003c12530a66ce56f54c561"
+        }
+      ],
+      "metadata": {
+        "status": "baseline_generation_complete",
+        "horizons": [
+          7,
+          14,
+          30
+        ],
+        "baseline_names": [
+          "seasonal_naive",
+          "trailing_mean_28",
+          "same_dow_mean_4w"
+        ],
+        "evaluation_index": "eval_index_all_models.parquet",
+        "evaluation_target": "y_raw",
+        "historical_target": "y_clean",
+        "evaluation_rows_per_horizon": 276130,
+        "split_counts": {
+          "test": 203040,
+          "val": 73090
+        },
+        "metric_rows": 342,
+        "overall_metric_rows": 18,
+        "wmape_unit": "fraction",
+        "mape_unit": "percentage",
+        "bias_unit": "sales_units",
+        "demand_classes_training_only": true,
+        "test_used_for_tuning": false,
+        "datasets": [
+          {
+            "horizon": 7,
+            "rows": 276130,
+            "split_counts": {
+              "test": 203040,
+              "val": 73090
+            },
+            "file": "h7.parquet",
+            "size_mb": 0.728,
+            "seconds": 5.35
+          },
+          {
+            "horizon": 14,
+            "rows": 276130,
+            "split_counts": {
+              "test": 203040,
+              "val": 73090
+            },
+            "file": "h14.parquet",
+            "size_mb": 0.725,
+            "seconds": 5.41
+          },
+          {
+            "horizon": 30,
+            "rows": 276130,
+            "split_counts": {
+              "test": 203040,
+              "val": 73090
+            },
+            "file": "h30.parquet",
+            "size_mb": 0.738,
+            "seconds": 5.41
+          }
+        ],
+        "seconds": 17.12
+      }
+    }
+  },
+  "artefacts": {
+    "pipeline_dev": {
+      "h7": {
+        "fit_end": "2015-05-21",
+        "fit_rows": 1273575,
+        "feature_count": 79,
+        "feature_sets": {
+          "catboost_full": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "holiday",
+            "festival_window",
+            "special_day",
+            "festival_name_grp",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_21",
+            "lag_28",
+            "same_dow_mean_4w",
+            "same_dow_nonzero_4w",
+            "rolling_mean_7",
+            "rolling_mean_14",
+            "rolling_mean_28",
+            "rolling_std_7",
+            "rolling_std_28",
+            "rolling_max_28",
+            "rolling_nonzero_share_28",
+            "rolling_cv_28",
+            "mean_ratio_7_28",
+            "ewm_0_1",
+            "ewm_0_3",
+            "series_mean_to_date",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_lag_1",
+            "days_of_cover_lag",
+            "stockout_rate_28",
+            "store_id",
+            "product_id",
+            "category",
+            "department",
+            "city",
+            "store_type",
+            "size_sqft",
+            "base_price",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d",
+            "temp_anomaly_lag",
+            "rain_7d_lag"
+          ],
+          "catboost_lean": [
+            "store_id",
+            "product_id",
+            "category",
+            "store_type",
+            "day_of_week",
+            "month",
+            "is_weekend",
+            "holiday",
+            "festival_window",
+            "series_age_days",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_28",
+            "rolling_mean_7",
+            "rolling_mean_28",
+            "rolling_std_28",
+            "rolling_nonzero_share_28",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_rate_28",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d"
+          ],
+          "lstm_covariates": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "year",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "trend_index",
+            "holiday",
+            "festival_window",
+            "special_day",
+            "festival_name_grp",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_21",
+            "lag_28",
+            "same_dow_mean_4w",
+            "same_dow_nonzero_4w",
+            "rolling_mean_7",
+            "rolling_mean_14",
+            "rolling_mean_28",
+            "rolling_std_7",
+            "rolling_std_28",
+            "rolling_max_28",
+            "rolling_nonzero_share_28",
+            "rolling_cv_28",
+            "mean_ratio_7_28",
+            "ewm_0_1",
+            "ewm_0_3",
+            "series_mean_to_date",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_lag_1",
+            "days_of_cover_lag",
+            "stockout_rate_28",
+            "store_id",
+            "product_id",
+            "category",
+            "department",
+            "city",
+            "store_type",
+            "size_sqft",
+            "base_price",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d",
+            "temp_anomaly_lag",
+            "rain_7d_lag"
+          ],
+          "prophet_regressors": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "year",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "trend_index",
+            "holiday",
+            "festival_window",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "temp_normal",
+            "rain_normal_7d"
+          ]
+        },
+        "categorical_features": [
+          "category",
+          "city",
+          "department",
+          "festival_name_grp",
+          "product_id",
+          "special_day",
+          "store_id",
+          "store_type"
+        ],
+        "series_with_fallback_scaler": 7,
+        "files": [
+          {
+            "path": "models/pipeline_dev/h7/cat_levels.json",
+            "bytes": 3133,
+            "sha256": "f5098901d58a01caa7da48263a113803d9643bd9f8aafd58f4a225af359824f0"
+          },
+          {
+            "path": "models/pipeline_dev/h7/climatology.parquet",
+            "bytes": 36745,
+            "sha256": "66153169304fb2e367fac134fa42fd83679f5b147c346cad6bac513bca47d063",
+            "rows": 3294,
+            "columns": [
+              {
+                "name": "City",
+                "type": "string"
+              },
+              {
+                "name": "seasonal_day",
+                "type": "int64"
+              },
+              {
+                "name": "temp_normal",
+                "type": "float"
+              },
+              {
+                "name": "rain_normal_daily",
+                "type": "float"
+              },
+              {
+                "name": "fit_end",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h7/launch_dates.parquet",
+            "bytes": 5789,
+            "sha256": "058269089d94516ff6f6c47a5b9fb23d215d2bf904e87fa60f27e18f55808302",
+            "rows": 1076,
+            "columns": [
+              {
+                "name": "Store_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Product_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "launch_date",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h7/manifest.json",
+            "bytes": 11431,
+            "sha256": "88862293608b39cd74306ae7e2e9b36442a02825d6ebb524a0e934fafb1b19a4"
+          },
+          {
+            "path": "models/pipeline_dev/h7/price_reference.parquet",
+            "bytes": 4747,
+            "sha256": "52f35bf936c5e17f8233b448ede024794ee777a8537482bdf3decd9b7b664ee3",
+            "rows": 108,
+            "columns": [
+              {
+                "name": "Product_ID",
+                "type": "string"
+              },
+              {
+                "name": "Category",
+                "type": "string"
+              },
+              {
+                "name": "base_price",
+                "type": "float"
+              },
+              {
+                "name": "price_tier",
+                "type": "int8"
+              },
+              {
+                "name": "fit_end",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h7/product_master.parquet",
+            "bytes": 12121,
+            "sha256": "f50280f4c6a1ffa392270236fdbe9bc61dc42a9df68151338f319ee6c4230847",
+            "rows": 108,
+            "columns": [
+              {
+                "name": "Source_Item_ID",
+                "type": "string"
+              },
+              {
+                "name": "Product_ID",
+                "type": "string"
+              },
+              {
+                "name": "Category",
+                "type": "string"
+              },
+              {
+                "name": "Department",
+                "type": "string"
+              },
+              {
+                "name": "Product_Name",
+                "type": "string"
+              },
+              {
+                "name": "Price_Factor",
+                "type": "double"
+              },
+              {
+                "name": "Lead_Time_Days",
+                "type": "int64"
+              },
+              {
+                "name": "Min_Order_Qty",
+                "type": "int64"
+              },
+              {
+                "name": "Shelf_Life_Days",
+                "type": "double"
+              },
+              {
+                "name": "Base_Price",
+                "type": "double"
+              },
+              {
+                "name": "Unit_Cost",
+                "type": "double"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h7/series_scalers.parquet",
+            "bytes": 30088,
+            "sha256": "c67f88ced869f8881ca4acd6db81f81611a9b55868111b827a6202f80d975661",
+            "rows": 1076,
+            "columns": [
+              {
+                "name": "Store_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Product_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Category",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "mu",
+                "type": "double"
+              },
+              {
+                "name": "sigma",
+                "type": "double"
+              },
+              {
+                "name": "n_train",
+                "type": "int64"
+              },
+              {
+                "name": "fallback_used",
+                "type": "int8"
+              },
+              {
+                "name": "cat_mu",
+                "type": "double"
+              },
+              {
+                "name": "cat_sigma",
+                "type": "double"
+              },
+              {
+                "name": "global_mu",
+                "type": "double"
+              },
+              {
+                "name": "global_sigma",
+                "type": "double"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h7/store_master.parquet",
+            "bytes": 7390,
+            "sha256": "605363396d45f81f3ff201c4b640d8f8b8e1d66cb35d902e73c552964ccbcd90",
+            "rows": 10,
+            "columns": [
+              {
+                "name": "Source_Store_ID",
+                "type": "string"
+              },
+              {
+                "name": "Store_ID",
+                "type": "string"
+              },
+              {
+                "name": "Store_Name",
+                "type": "string"
+              },
+              {
+                "name": "City",
+                "type": "string"
+              },
+              {
+                "name": "State",
+                "type": "string"
+              },
+              {
+                "name": "Region",
+                "type": "string"
+              },
+              {
+                "name": "Latitude",
+                "type": "double"
+              },
+              {
+                "name": "Longitude",
+                "type": "double"
+              },
+              {
+                "name": "Store_Type",
+                "type": "string"
+              },
+              {
+                "name": "Size_Sqft",
+                "type": "int64"
+              },
+              {
+                "name": "Opening_Date",
+                "type": "timestamp[ns]"
+              }
+            ]
+          }
+        ]
+      },
+      "h14": {
+        "fit_end": "2015-05-21",
+        "fit_rows": 1273575,
+        "feature_count": 79,
+        "feature_sets": {
+          "catboost_full": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "holiday",
+            "festival_window",
+            "special_day",
+            "festival_name_grp",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_21",
+            "lag_28",
+            "same_dow_mean_4w",
+            "same_dow_nonzero_4w",
+            "rolling_mean_7",
+            "rolling_mean_14",
+            "rolling_mean_28",
+            "rolling_std_7",
+            "rolling_std_28",
+            "rolling_max_28",
+            "rolling_nonzero_share_28",
+            "rolling_cv_28",
+            "mean_ratio_7_28",
+            "ewm_0_1",
+            "ewm_0_3",
+            "series_mean_to_date",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_lag_1",
+            "days_of_cover_lag",
+            "stockout_rate_28",
+            "store_id",
+            "product_id",
+            "category",
+            "department",
+            "city",
+            "store_type",
+            "size_sqft",
+            "base_price",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d",
+            "temp_anomaly_lag",
+            "rain_7d_lag"
+          ],
+          "catboost_lean": [
+            "store_id",
+            "product_id",
+            "category",
+            "store_type",
+            "day_of_week",
+            "month",
+            "is_weekend",
+            "holiday",
+            "festival_window",
+            "series_age_days",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_28",
+            "rolling_mean_7",
+            "rolling_mean_28",
+            "rolling_std_28",
+            "rolling_nonzero_share_28",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_rate_28",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d"
+          ],
+          "lstm_covariates": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "year",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "trend_index",
+            "holiday",
+            "festival_window",
+            "special_day",
+            "festival_name_grp",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_21",
+            "lag_28",
+            "same_dow_mean_4w",
+            "same_dow_nonzero_4w",
+            "rolling_mean_7",
+            "rolling_mean_14",
+            "rolling_mean_28",
+            "rolling_std_7",
+            "rolling_std_28",
+            "rolling_max_28",
+            "rolling_nonzero_share_28",
+            "rolling_cv_28",
+            "mean_ratio_7_28",
+            "ewm_0_1",
+            "ewm_0_3",
+            "series_mean_to_date",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_lag_1",
+            "days_of_cover_lag",
+            "stockout_rate_28",
+            "store_id",
+            "product_id",
+            "category",
+            "department",
+            "city",
+            "store_type",
+            "size_sqft",
+            "base_price",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d",
+            "temp_anomaly_lag",
+            "rain_7d_lag"
+          ],
+          "prophet_regressors": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "year",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "trend_index",
+            "holiday",
+            "festival_window",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "temp_normal",
+            "rain_normal_7d"
+          ]
+        },
+        "categorical_features": [
+          "category",
+          "city",
+          "department",
+          "festival_name_grp",
+          "product_id",
+          "special_day",
+          "store_id",
+          "store_type"
+        ],
+        "series_with_fallback_scaler": 7,
+        "files": [
+          {
+            "path": "models/pipeline_dev/h14/cat_levels.json",
+            "bytes": 3133,
+            "sha256": "f5098901d58a01caa7da48263a113803d9643bd9f8aafd58f4a225af359824f0"
+          },
+          {
+            "path": "models/pipeline_dev/h14/climatology.parquet",
+            "bytes": 36745,
+            "sha256": "66153169304fb2e367fac134fa42fd83679f5b147c346cad6bac513bca47d063",
+            "rows": 3294,
+            "columns": [
+              {
+                "name": "City",
+                "type": "string"
+              },
+              {
+                "name": "seasonal_day",
+                "type": "int64"
+              },
+              {
+                "name": "temp_normal",
+                "type": "float"
+              },
+              {
+                "name": "rain_normal_daily",
+                "type": "float"
+              },
+              {
+                "name": "fit_end",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h14/launch_dates.parquet",
+            "bytes": 5789,
+            "sha256": "058269089d94516ff6f6c47a5b9fb23d215d2bf904e87fa60f27e18f55808302",
+            "rows": 1076,
+            "columns": [
+              {
+                "name": "Store_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Product_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "launch_date",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h14/manifest.json",
+            "bytes": 11432,
+            "sha256": "c0b3c1fda4de96927aaf36a082e5f5d8ac04c05e1fb42a65e55e5049a80ba4c9"
+          },
+          {
+            "path": "models/pipeline_dev/h14/price_reference.parquet",
+            "bytes": 4747,
+            "sha256": "52f35bf936c5e17f8233b448ede024794ee777a8537482bdf3decd9b7b664ee3",
+            "rows": 108,
+            "columns": [
+              {
+                "name": "Product_ID",
+                "type": "string"
+              },
+              {
+                "name": "Category",
+                "type": "string"
+              },
+              {
+                "name": "base_price",
+                "type": "float"
+              },
+              {
+                "name": "price_tier",
+                "type": "int8"
+              },
+              {
+                "name": "fit_end",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h14/product_master.parquet",
+            "bytes": 12121,
+            "sha256": "f50280f4c6a1ffa392270236fdbe9bc61dc42a9df68151338f319ee6c4230847",
+            "rows": 108,
+            "columns": [
+              {
+                "name": "Source_Item_ID",
+                "type": "string"
+              },
+              {
+                "name": "Product_ID",
+                "type": "string"
+              },
+              {
+                "name": "Category",
+                "type": "string"
+              },
+              {
+                "name": "Department",
+                "type": "string"
+              },
+              {
+                "name": "Product_Name",
+                "type": "string"
+              },
+              {
+                "name": "Price_Factor",
+                "type": "double"
+              },
+              {
+                "name": "Lead_Time_Days",
+                "type": "int64"
+              },
+              {
+                "name": "Min_Order_Qty",
+                "type": "int64"
+              },
+              {
+                "name": "Shelf_Life_Days",
+                "type": "double"
+              },
+              {
+                "name": "Base_Price",
+                "type": "double"
+              },
+              {
+                "name": "Unit_Cost",
+                "type": "double"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h14/series_scalers.parquet",
+            "bytes": 30088,
+            "sha256": "c67f88ced869f8881ca4acd6db81f81611a9b55868111b827a6202f80d975661",
+            "rows": 1076,
+            "columns": [
+              {
+                "name": "Store_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Product_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Category",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "mu",
+                "type": "double"
+              },
+              {
+                "name": "sigma",
+                "type": "double"
+              },
+              {
+                "name": "n_train",
+                "type": "int64"
+              },
+              {
+                "name": "fallback_used",
+                "type": "int8"
+              },
+              {
+                "name": "cat_mu",
+                "type": "double"
+              },
+              {
+                "name": "cat_sigma",
+                "type": "double"
+              },
+              {
+                "name": "global_mu",
+                "type": "double"
+              },
+              {
+                "name": "global_sigma",
+                "type": "double"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h14/store_master.parquet",
+            "bytes": 7390,
+            "sha256": "605363396d45f81f3ff201c4b640d8f8b8e1d66cb35d902e73c552964ccbcd90",
+            "rows": 10,
+            "columns": [
+              {
+                "name": "Source_Store_ID",
+                "type": "string"
+              },
+              {
+                "name": "Store_ID",
+                "type": "string"
+              },
+              {
+                "name": "Store_Name",
+                "type": "string"
+              },
+              {
+                "name": "City",
+                "type": "string"
+              },
+              {
+                "name": "State",
+                "type": "string"
+              },
+              {
+                "name": "Region",
+                "type": "string"
+              },
+              {
+                "name": "Latitude",
+                "type": "double"
+              },
+              {
+                "name": "Longitude",
+                "type": "double"
+              },
+              {
+                "name": "Store_Type",
+                "type": "string"
+              },
+              {
+                "name": "Size_Sqft",
+                "type": "int64"
+              },
+              {
+                "name": "Opening_Date",
+                "type": "timestamp[ns]"
+              }
+            ]
+          }
+        ]
+      },
+      "h30": {
+        "fit_end": "2015-05-21",
+        "fit_rows": 1273575,
+        "feature_count": 79,
+        "feature_sets": {
+          "catboost_full": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "holiday",
+            "festival_window",
+            "special_day",
+            "festival_name_grp",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_21",
+            "lag_28",
+            "same_dow_mean_4w",
+            "same_dow_nonzero_4w",
+            "rolling_mean_7",
+            "rolling_mean_14",
+            "rolling_mean_28",
+            "rolling_std_7",
+            "rolling_std_28",
+            "rolling_max_28",
+            "rolling_nonzero_share_28",
+            "rolling_cv_28",
+            "mean_ratio_7_28",
+            "ewm_0_1",
+            "ewm_0_3",
+            "series_mean_to_date",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_lag_1",
+            "days_of_cover_lag",
+            "stockout_rate_28",
+            "store_id",
+            "product_id",
+            "category",
+            "department",
+            "city",
+            "store_type",
+            "size_sqft",
+            "base_price",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d",
+            "temp_anomaly_lag",
+            "rain_7d_lag"
+          ],
+          "catboost_lean": [
+            "store_id",
+            "product_id",
+            "category",
+            "store_type",
+            "day_of_week",
+            "month",
+            "is_weekend",
+            "holiday",
+            "festival_window",
+            "series_age_days",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_28",
+            "rolling_mean_7",
+            "rolling_mean_28",
+            "rolling_std_28",
+            "rolling_nonzero_share_28",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_rate_28",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d"
+          ],
+          "lstm_covariates": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "year",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "trend_index",
+            "holiday",
+            "festival_window",
+            "special_day",
+            "festival_name_grp",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "lag_1",
+            "lag_7",
+            "lag_14",
+            "lag_21",
+            "lag_28",
+            "same_dow_mean_4w",
+            "same_dow_nonzero_4w",
+            "rolling_mean_7",
+            "rolling_mean_14",
+            "rolling_mean_28",
+            "rolling_std_7",
+            "rolling_std_28",
+            "rolling_max_28",
+            "rolling_nonzero_share_28",
+            "rolling_cv_28",
+            "mean_ratio_7_28",
+            "ewm_0_1",
+            "ewm_0_3",
+            "series_mean_to_date",
+            "days_since_last_sale",
+            "promo_share_28",
+            "inv_lag_1",
+            "stockout_lag_1",
+            "days_of_cover_lag",
+            "stockout_rate_28",
+            "store_id",
+            "product_id",
+            "category",
+            "department",
+            "city",
+            "store_type",
+            "size_sqft",
+            "base_price",
+            "price_tier",
+            "temp_normal",
+            "rain_normal_7d",
+            "temp_anomaly_lag",
+            "rain_7d_lag"
+          ],
+          "prophet_regressors": [
+            "day",
+            "week",
+            "month",
+            "quarter",
+            "year",
+            "day_of_week",
+            "day_of_year",
+            "week_of_month",
+            "is_weekend",
+            "is_month_start",
+            "is_month_end",
+            "days_in_month",
+            "dow_sin",
+            "dow_cos",
+            "month_sin",
+            "month_cos",
+            "doy_sin",
+            "doy_cos",
+            "series_age_days",
+            "trend_index",
+            "holiday",
+            "festival_window",
+            "days_to_next_holiday",
+            "days_since_last_holiday",
+            "days_to_next_festival",
+            "days_since_last_festival",
+            "holiday_in_next_7",
+            "holiday_in_prev_7",
+            "is_christmas_day",
+            "temp_normal",
+            "rain_normal_7d"
+          ]
+        },
+        "categorical_features": [
+          "category",
+          "city",
+          "department",
+          "festival_name_grp",
+          "product_id",
+          "special_day",
+          "store_id",
+          "store_type"
+        ],
+        "series_with_fallback_scaler": 7,
+        "files": [
+          {
+            "path": "models/pipeline_dev/h30/cat_levels.json",
+            "bytes": 3133,
+            "sha256": "f5098901d58a01caa7da48263a113803d9643bd9f8aafd58f4a225af359824f0"
+          },
+          {
+            "path": "models/pipeline_dev/h30/climatology.parquet",
+            "bytes": 36745,
+            "sha256": "66153169304fb2e367fac134fa42fd83679f5b147c346cad6bac513bca47d063",
+            "rows": 3294,
+            "columns": [
+              {
+                "name": "City",
+                "type": "string"
+              },
+              {
+                "name": "seasonal_day",
+                "type": "int64"
+              },
+              {
+                "name": "temp_normal",
+                "type": "float"
+              },
+              {
+                "name": "rain_normal_daily",
+                "type": "float"
+              },
+              {
+                "name": "fit_end",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h30/launch_dates.parquet",
+            "bytes": 5789,
+            "sha256": "058269089d94516ff6f6c47a5b9fb23d215d2bf904e87fa60f27e18f55808302",
+            "rows": 1076,
+            "columns": [
+              {
+                "name": "Store_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Product_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "launch_date",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h30/manifest.json",
+            "bytes": 11432,
+            "sha256": "bdc1a53033e61484344f1fc0f0df803e0c23481d54ea1f7dce49312b5b28ed0d"
+          },
+          {
+            "path": "models/pipeline_dev/h30/price_reference.parquet",
+            "bytes": 4747,
+            "sha256": "52f35bf936c5e17f8233b448ede024794ee777a8537482bdf3decd9b7b664ee3",
+            "rows": 108,
+            "columns": [
+              {
+                "name": "Product_ID",
+                "type": "string"
+              },
+              {
+                "name": "Category",
+                "type": "string"
+              },
+              {
+                "name": "base_price",
+                "type": "float"
+              },
+              {
+                "name": "price_tier",
+                "type": "int8"
+              },
+              {
+                "name": "fit_end",
+                "type": "timestamp[ns]"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h30/product_master.parquet",
+            "bytes": 12121,
+            "sha256": "f50280f4c6a1ffa392270236fdbe9bc61dc42a9df68151338f319ee6c4230847",
+            "rows": 108,
+            "columns": [
+              {
+                "name": "Source_Item_ID",
+                "type": "string"
+              },
+              {
+                "name": "Product_ID",
+                "type": "string"
+              },
+              {
+                "name": "Category",
+                "type": "string"
+              },
+              {
+                "name": "Department",
+                "type": "string"
+              },
+              {
+                "name": "Product_Name",
+                "type": "string"
+              },
+              {
+                "name": "Price_Factor",
+                "type": "double"
+              },
+              {
+                "name": "Lead_Time_Days",
+                "type": "int64"
+              },
+              {
+                "name": "Min_Order_Qty",
+                "type": "int64"
+              },
+              {
+                "name": "Shelf_Life_Days",
+                "type": "double"
+              },
+              {
+                "name": "Base_Price",
+                "type": "double"
+              },
+              {
+                "name": "Unit_Cost",
+                "type": "double"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h30/series_scalers.parquet",
+            "bytes": 30088,
+            "sha256": "c67f88ced869f8881ca4acd6db81f81611a9b55868111b827a6202f80d975661",
+            "rows": 1076,
+            "columns": [
+              {
+                "name": "Store_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Product_ID",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "Category",
+                "type": "dictionary<values=string, indices=int8, ordered=0>"
+              },
+              {
+                "name": "mu",
+                "type": "double"
+              },
+              {
+                "name": "sigma",
+                "type": "double"
+              },
+              {
+                "name": "n_train",
+                "type": "int64"
+              },
+              {
+                "name": "fallback_used",
+                "type": "int8"
+              },
+              {
+                "name": "cat_mu",
+                "type": "double"
+              },
+              {
+                "name": "cat_sigma",
+                "type": "double"
+              },
+              {
+                "name": "global_mu",
+                "type": "double"
+              },
+              {
+                "name": "global_sigma",
+                "type": "double"
+              }
+            ]
+          },
+          {
+            "path": "models/pipeline_dev/h30/store_master.parquet",
+            "bytes": 7390,
+            "sha256": "605363396d45f81f3ff201c4b640d8f8b8e1d66cb35d902e73c552964ccbcd90",
+            "rows": 10,
+            "columns": [
+              {
+                "name": "Source_Store_ID",
+                "type": "string"
+              },
+              {
+                "name": "Store_ID",
+                "type": "string"
+              },
+              {
+                "name": "Store_Name",
+                "type": "string"
+              },
+              {
+                "name": "City",
+                "type": "string"
+              },
+              {
+                "name": "State",
+                "type": "string"
+              },
+              {
+                "name": "Region",
+                "type": "string"
+              },
+              {
+                "name": "Latitude",
+                "type": "double"
+              },
+              {
+                "name": "Longitude",
+                "type": "double"
+              },
+              {
+                "name": "Store_Type",
+                "type": "string"
+              },
+              {
+                "name": "Size_Sqft",
+                "type": "int64"
+              },
+              {
+                "name": "Opening_Date",
+                "type": "timestamp[ns]"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "evaluation": {
+    "initial": {
+      "path": "data/processed/eval_index.parquet",
+      "bytes": 41551,
+      "sha256": "50361c5faef8d695bbd6c94e7752c305db2dedb76e4d091bac2a98849a86348f",
+      "rows": 357092,
+      "columns": [
+        {
+          "name": "Date",
+          "type": "timestamp[ns]"
+        },
+        {
+          "name": "Store_ID",
+          "type": "dictionary<values=string, indices=int8, ordered=0>"
+        },
+        {
+          "name": "Product_ID",
+          "type": "dictionary<values=string, indices=int8, ordered=0>"
+        },
+        {
+          "name": "split",
+          "type": "string"
+        }
+      ],
+      "split_counts": {
+        "test": 259187,
+        "val": 97905
+      }
+    },
+    "shared_all_models": {
+      "path": "data/processed/eval_index_all_models.parquet",
+      "bytes": 15259,
+      "sha256": "761a7171b5742ced6af117c99b320167c9c1143e68608b4f0e7413d356ccb196",
+      "rows": 276130,
+      "columns": [
+        {
+          "name": "Date",
+          "type": "timestamp[ns]"
+        },
+        {
+          "name": "Store_ID",
+          "type": "string"
+        },
+        {
+          "name": "Product_ID",
+          "type": "string"
+        },
+        {
+          "name": "split",
+          "type": "string"
+        }
+      ],
+      "split_counts": {
+        "test": 203040,
+        "val": 73090
+      }
+    },
+    "prophet_selected": {
+      "path": "data/processed/prophet/eval_index_selected.parquet",
+      "bytes": 6079,
+      "sha256": "1a239fd04696b2960552ba1a65e3540aeb1705689e811af12c58d6e58841e090",
+      "rows": 10240,
+      "columns": [
+        {
+          "name": "Date",
+          "type": "timestamp[ns]"
+        },
+        {
+          "name": "Store_ID",
+          "type": "string"
+        },
+        {
+          "name": "Product_ID",
+          "type": "string"
+        },
+        {
+          "name": "split",
+          "type": "string"
+        }
+      ],
+      "split_counts": {
+        "test": 7520,
+        "val": 2720
+      }
+    }
+  },
+  "eval_index": {
+    "path": "data/processed/eval_index_all_models.parquet",
+    "bytes": 15259,
+    "sha256": "761a7171b5742ced6af117c99b320167c9c1143e68608b4f0e7413d356ccb196",
+    "rows": 276130,
+    "columns": [
+      {
+        "name": "Date",
+        "type": "timestamp[ns]"
+      },
+      {
+        "name": "Store_ID",
+        "type": "string"
+      },
+      {
+        "name": "Product_ID",
+        "type": "string"
+      },
+      {
+        "name": "split",
+        "type": "string"
+      }
+    ],
+    "split_counts": {
+      "test": 203040,
+      "val": 73090
+    }
+  },
+  "leakage_audit": {
+    "passed": 19,
+    "failed": 0,
+    "report": "reports/leakage_report.md",
+    "scope": "sampled and full-data checks"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "step": "raw_input",
+    "rows_before": 2096280,
+    "rows_after": 2096280
+  },
+  {
+    "step": "standardize_ids",
+    "rows_before": 2096280,
+    "rows_after": 2096280,
+    "store_ids_fixed": 0,
+    "product_ids_fixed": 0,
+    "unknown_store": 0,
+    "unknown_product": 0
+  },
+  {
+    "step": "duplicates",
+    "rows_before": 2096280,
+    "rows_after": 2096280,
+    "exact_duplicates": 0,
+    "conflicting_duplicates": 0
+  },
+  {
+    "step": "validate_dates",
+    "rows_before": 2096280,
+    "rows_after": 2096280,
+    "invalid_date": 0,
+    "out_of_range": 0
+  },
+  {
+    "step": "launch_rule",
+    "rows_before": 2096280,
+    "rows_after": 1669875,
+    "no_price_ever": 0,
+    "prelaunch": 426405,
+    "delisted_trailing": 0,
+    "short_history_rows": 0
+  },
+  {
+    "step": "complete_calendar",
+    "rows_before": 1669875,
+    "rows_after": 1669875,
+    "rows_created": 0
+  },
+  {
+    "step": "fix_negatives",
+    "rows_before": 1669875,
+    "rows_after": 1669875,
+    "negatives": 0,
+    "rounded_non_integer": 0
+  },
+  {
+    "step": "impute_units",
+    "rows_before": 1669875,
+    "rows_after": 1669875,
+    "units_missing_before": 0,
+    "units_imputed": 0
+  },
+  {
+    "step": "impute_other",
+    "rows_before": 1669875,
+    "rows_after": 1669875,
+    "price_imputed": 0,
+    "promotion_recomputed": 0,
+    "inventory_imputed": 0,
+    "temp_imputed": 0
+  },
+  {
+    "step": "cap_outliers",
+    "rows_before": 1669875,
+    "rows_after": 1669875,
+    "outliers_capped": 4353,
+    "protected_days_capped": 103
+  },
+  {
+    "step": "consistency",
+    "rows_before": 1669875,
+    "rows_after": 1669875,
+    "revenue_recomputed_mismatch": 3831,
+    "promotion_mismatch": 0
+  }
+]

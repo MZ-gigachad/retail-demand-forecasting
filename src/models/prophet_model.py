@@ -1,6 +1,8 @@
 """Prophet model wrapper for additive baseline forecasting."""
 from typing import Any, Dict, Optional
+
 import pandas as pd
+
 from src.utils import get_logger
 
 logger = get_logger(__name__)

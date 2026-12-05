@@ -44,3 +44,10 @@ These metrics evaluate the commercial impact of replacing heuristic reorder poin
    - Prophet baseline must outperform flat historical average.
 2. **Operational Target**:
    - Simulation must demonstrate a **20% to 30% reduction in simulated stockouts** while keeping holding costs flat or lower compared to fixed static threshold replenishment.
+
+## Inventory metric clarification
+
+- Closing stockout rate: proportion of active store-SKU-days with zero closing inventory.
+- Zero closing inventory with positive sales is a separate diagnostic.
+- Positive simulated shortfall does not establish actual lost sales.
+- Aggregate coverage proxy is not equivalent to forecast-based operational days of cover.

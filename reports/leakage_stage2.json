@@ -1,0 +1,35 @@
+{
+  "stage": "feature_leakage",
+  "sample_series": 12,
+  "sample_rows": 16754,
+  "seed": 42,
+  "checks": [
+    {
+      "check": "Future poisoning and fit isolation",
+      "status": "PASS",
+      "detail": "H7/H14/H30 fitted objects and training features unchanged after future poisoning",
+      "seconds": 13.02
+    },
+    {
+      "check": "Feature perturbation and horizon shifts",
+      "status": "PASS",
+      "detail": "H1/H7/H14/H30 protected periods verified; positive response after allowed date",
+      "seconds": 8.75
+    },
+    {
+      "check": "Batch versus serving parity",
+      "status": "PASS",
+      "detail": "9 serving parity comparisons passed using persisted development pipelines",
+      "seconds": 8.92
+    },
+    {
+      "check": "Deliberate leakage negative control",
+      "status": "PASS",
+      "detail": "Deliberately leaky future feature detected",
+      "seconds": 0.12
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "seconds": 32.34
+}

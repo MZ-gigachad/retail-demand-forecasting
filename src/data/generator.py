@@ -1,8 +1,10 @@
 """Synthetic data generator for local prototyping and testing without downloading massive datasets."""
 from datetime import datetime, timedelta
 from typing import List, Optional
+
 import numpy as np
 import pandas as pd
+
 from src.config import SEED
 from src.utils import get_logger, set_seed
 
