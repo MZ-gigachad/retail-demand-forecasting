@@ -3,9 +3,9 @@
 import numpy as np
 import pandas as pd
 
+from src.config import DATE_COL
 from src.features.base import SERIES
 from src.features.registry import register
-from src.config import DATE_COL
 
 
 def add_time_features(

@@ -1,6 +1,7 @@
 """Smoke test: confirms every key library imports and basic operations work."""
 import sys
 
+
 def check(name, fn):
     try:
         fn()
@@ -11,8 +12,8 @@ def check(name, fn):
         return False
 
 def pandas_numpy():
-    import pandas as pd
     import numpy as np
+    import pandas as pd
     df = pd.DataFrame({"a": np.arange(5)})
     assert df["a"].sum() == 10
 

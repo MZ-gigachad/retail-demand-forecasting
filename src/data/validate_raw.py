@@ -1,8 +1,10 @@
 ﻿"""Validation and data-profiling module for assembled raw retail demand dataset."""
 import logging
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
+
 from src.config import EXTERNAL_DIR, RAW_DIR, REPORTS_DIR
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")

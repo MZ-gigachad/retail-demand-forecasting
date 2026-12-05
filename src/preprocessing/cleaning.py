@@ -3,14 +3,15 @@
 Transforms raw assembled multi-source retail demand observations into a clean,
 forecast-ready dataset adhering to enterprise data engineering standards.
 """
-from dataclasses import dataclass, field
 import json
 import logging
+import warnings
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple, Union
-import warnings
 
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
@@ -520,9 +521,16 @@ def impute_other(
     limit_w = C.get("missing", {}).get("weather_ffill_limit_days", 3)
     data["Temperature"] = data.groupby(SERIES, sort=False)["Temperature"].ffill(limit=limit_w)
 
-    # Climatology fitted strictly on training data (Date <= dmax - fit_cutoff_test_days)
-    fit_days = C.get("fit_cutoff_test_days", 60)
-    cutoff = data["Date"].max() - pd.Timedelta(days=fit_days)
+    # Climatology fitted only on dates at or before the configured cutoff
+    cutoff = pd.Timestamp(C["fit_cutoff_date"])
+
+    if pd.isna(cutoff):
+        raise ValueError("Invalid cleaning fit cutoff")
+
+    if cutoff < data["Date"].min():
+        # No observations available before the fit cutoff.
+        # Fixed weather defaults remain available below.
+        pass
     train_mask = data["Date"] <= cutoff
 
     train_data = data[train_mask].assign(_m=lambda x: x["Date"].dt.month)

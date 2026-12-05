@@ -1,8 +1,8 @@
 # Data Quality & Cleaning Validation Report
 
-**Generated:** 2026-12-01 00:19:08  
-**Source Dataset:** `data/raw/retail_demand_raw.parquet`  
-**Processed Target:** `data/processed/clean_sales.parquet`  
+**Generated:** 2026-12-04 22:26:30
+**Source Dataset:** `data/raw/retail_demand_raw.parquet`
+**Processed Target:** `data/processed/clean_sales.parquet`
 **Status:** VALIDATED (All cleaning assertions and row ledger checks passed)
 
 ---

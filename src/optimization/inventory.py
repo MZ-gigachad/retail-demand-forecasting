@@ -2,6 +2,7 @@
 import math
 from typing import Dict
 
+
 def calculate_safety_stock(
     service_level_z: float = 1.645,
     forecast_std_err: float = 5.0,

@@ -2,7 +2,6 @@
 
 from dataclasses import dataclass
 
-
 VALID_AVAILABILITY = {"K", "P", "H", "S"}
 
 VALID_GROUPS = {

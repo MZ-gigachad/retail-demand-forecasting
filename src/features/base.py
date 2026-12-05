@@ -4,11 +4,10 @@ import pandas as pd
 
 from src.config import (
     DATE_COL,
-    STORE_COL,
     PRODUCT_COL,
+    STORE_COL,
     TARGET_COL,
 )
-
 
 SERIES = [STORE_COL, PRODUCT_COL]
 KEY = [DATE_COL, STORE_COL, PRODUCT_COL]

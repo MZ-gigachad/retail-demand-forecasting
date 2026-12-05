@@ -1,11 +1,13 @@
 """Weather data acquisition and seasonal fallback module for Indian retail cities."""
 import logging
-from pathlib import Path
 import time
+from pathlib import Path
 from typing import Union
+
 import numpy as np
 import pandas as pd
 import requests
+
 from src.config import CFG, EXTERNAL_DIR
 
 logger = logging.getLogger(__name__)

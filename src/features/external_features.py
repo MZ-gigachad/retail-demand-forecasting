@@ -7,7 +7,6 @@ import pandas as pd
 
 from src.features.registry import register
 
-
 WEATHER_COLS = ["Temperature", "Rainfall_mm"]
 
 

@@ -228,3 +228,104 @@ complete generated inventory.
 
 Inventory is simulated, and recorded sales should not
 be interpreted as unconstrained demand.
+
+<!-- WEEK1_STATUS_START -->
+
+## Week 1 Status
+
+Data engineering and feature engineering milestones
+completed locally. Model training is upcoming.
+
+### Pipeline Architecture
+
+Raw Data -> Cleaning -> EDA -> FeaturePipeline
+-> Model-ready Datasets -> Baselines -> Leakage Checks
+-> Week 2 Model Training
+
+### Dataset Overview
+
+| Property | Value |
+|---|---|
+| Clean observations | 1,669,875 |
+| Store-product series | 1,080 |
+| Registered features | 79 |
+| Forecast horizons | 7, 14, 30 days |
+| Date range | 2011-01-29 to 2016-05-22 |
+| CatBoost dataset files | 12 |
+| Prophet aggregate series | 44 |
+| Prophet selected series | 40 |
+| LSTM sample windows | 495,053 |
+| Shared evaluation rows | 276,130 |
+| Selected Prophet evaluation rows | 10,240 |
+
+### Chronological Splits
+
+| Split | Start | End |
+|---|---|---|
+| Training | 2011-01-29 | 2015-05-21 |
+| Validation | 2015-05-22 | 2015-09-18 |
+| Test | 2015-09-19 | 2016-05-15 |
+| Excluded | 2016-05-16 | 2016-05-22 |
+
+Three expanding-window CV folds are defined
+within the training period.
+
+### Leakage Safeguards
+
+1. Horizon-shifted historical features.
+2. Training-only fitted preprocessing artifacts.
+3. Purged target windows across split boundaries.
+4. Finalized common evaluation indices.
+5. Automated poisoning, perturbation and parity checks.
+
+Training uses cleaned sales targets.
+Evaluation uses eligible raw sales targets.
+Aggregate Prophet evaluation is a separate scope.
+
+### Reproduction Commands
+
+    make setup
+    python -m src.pipeline --dry-run
+    make data
+    make clean
+    make features
+    make datasets
+    make baselines
+    make checks
+    make docs
+    make test
+
+Windows users can invoke equivalent Python modules.
+
+Raw M5 files and required external inputs must be
+prepared before running data-dependent stages.
+
+Only development fitting is currently supported.
+Full pipeline regeneration remains unverified.
+
+### Quality Verification
+
+- Local tests: 190 passed.
+- Isolated snapshot: 186 passed, 4 skipped.
+- Leakage checks: 19 passed.
+- Critical Ruff checks: passed.
+- Fresh GitHub Actions verification: pending.
+
+### Documentation
+
+- [Technical specification](docs/tech_spec.md)
+- [Dataset documentation](docs/datasets.md)
+- [Feature catalog](docs/feature_catalog.md)
+- [Dataset manifest](models/manifest.json)
+- [Baseline metrics](reports/baseline_metrics.md)
+- [Leakage report](reports/leakage_report.md)
+- [Week 1 retrospective](docs/retrospective_week1.md)
+
+### Data Statement
+
+Adapted M5 benchmark data includes derived promotions,
+injected festival uplift and simulated inventory.
+Recorded sales are not unconstrained demand.
+Forecasting model performance is not yet established.
+
+<!-- WEEK1_STATUS_END -->

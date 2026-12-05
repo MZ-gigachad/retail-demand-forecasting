@@ -1,14 +1,14 @@
 """Exploratory Data Analysis (EDA) module for retail demand forecasting."""
-from src.eda.style import PALETTE, FIG_DIR, set_style, save_fig
-from src.eda.load import SERIES, KEY, load_clean, analysis_view
 from src.eda.aggregate import (
     agg_by,
-    pareto,
+    compute_abc_xyz,
     demand_class,
     event_window,
+    pareto,
     seasonal_naive,
-    compute_abc_xyz,
 )
+from src.eda.load import KEY, SERIES, analysis_view, load_clean
+from src.eda.style import FIG_DIR, PALETTE, save_fig, set_style
 
 __all__ = [
     "PALETTE",

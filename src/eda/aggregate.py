@@ -1,7 +1,9 @@
 """Aggregation, classification, and statistical helpers for retail EDA."""
 from typing import Dict, List, Optional, Tuple, Union
+
 import numpy as np
 import pandas as pd
+
 from src.eda.load import KEY, SERIES
 
 

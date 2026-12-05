@@ -7,32 +7,27 @@ from numbers import Integral
 import numpy as np
 import pandas as pd
 
-from src.config import CFG, EXTERNAL_DIR, DATE_COL, TARGET_COL
-
-from src.features.base import prepare, check_no_forbidden
-from src.features.registry import REGISTRY, clear_registry
-from src.features.time_features import add_time_features
+from src.config import CFG, DATE_COL, EXTERNAL_DIR, TARGET_COL
+from src.features.base import check_no_forbidden, prepare
+from src.features.business_features import (
+    add_inventory_features,
+    add_price_promo_features,
+    add_static_features,
+    fit_price_reference,
+)
+from src.features.external_features import (
+    add_weather_features,
+    fit_climatology,
+)
 from src.features.holiday_features import (
     add_holiday_features,
     extended_calendar,
 )
 from src.features.lag_features import add_lag_features
-from src.features.rolling_features import add_rolling_features
-
-from src.features.business_features import (
-    add_price_promo_features,
-    add_inventory_features,
-    add_static_features,
-    fit_price_reference,
-)
-
-from src.features.external_features import (
-    fit_climatology,
-    add_weather_features,
-)
-
 from src.features.model_features import get_feature_sets
-
+from src.features.registry import REGISTRY, clear_registry
+from src.features.rolling_features import add_rolling_features
+from src.features.time_features import add_time_features
 
 EXPECTED_FEATURE_COUNTS = {
     "time": 20,
@@ -162,6 +157,10 @@ def build_feature_frame(
     forecast_origin=None,
     product_master=None,
     store_master=None,
+    price_reference=None,
+    climatology=None,
+    global_start=None,
+    launch_dates=None,
     verbose=True,
 ):
     """Build a horizon-aware feature frame.
@@ -170,6 +169,8 @@ def build_feature_frame(
     no later than t minus horizon.
 
     Learned references are fitted using fit_end only.
+    Supplied fitted references are reused without refitting.
+    Optional time anchors preserve consistent time features.
 
     For future inference, supply forecast_origin and mask
     unobserved historical inputs after that origin.
@@ -303,17 +304,37 @@ def build_feature_frame(
                 EXTERNAL_DIR / "store_master.parquet"
             )
 
-        price_reference = fit_price_reference(
-            data,
-            product_master,
-            cfg,
-            fit_end=fit_end,
-        )
+        if price_reference is None:
 
-        climatology = fit_climatology(
-            data,
-            fit_end=fit_end,
-        )
+            price_reference = fit_price_reference(
+                data,
+                product_master,
+                cfg,
+                fit_end=fit_end,
+            )
+
+        if climatology is None:
+
+            climatology = fit_climatology(
+                data,
+                fit_end=fit_end,
+            )
+
+        for name, table in [
+            ("price_reference", price_reference),
+            ("climatology", climatology),
+        ]:
+
+            if not isinstance(table, pd.DataFrame):
+                raise ValueError(f"Invalid fitted table: {name}")
+
+            if table.empty or "fit_end" not in table.columns:
+                raise ValueError(f"Missing fitted state: {name}")
+
+            cutoffs = pd.to_datetime(table["fit_end"])
+
+            if cutoffs.isna().any() or not cutoffs.eq(fit_end).all():
+                raise ValueError(f"Fit cutoff mismatch: {name}")
 
         calendar = extended_calendar(
             data[DATE_COL].max(),
@@ -331,7 +352,12 @@ def build_feature_frame(
         stages = [
             (
                 "Time",
-                lambda x: add_time_features(x, cfg),
+                lambda x: add_time_features(
+                    x,
+                    cfg,
+                    global_start=global_start,
+                    launch_dates=launch_dates,
+                ),
             ),
             (
                 "Holiday",

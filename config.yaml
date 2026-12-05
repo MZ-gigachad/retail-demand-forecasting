@@ -21,9 +21,17 @@ data:
   frequency: D
 
 split:
-  train_end: null
-  val_end: null
-  test_days: 60
+  train_end: "2015-05-21"
+  val_start: "2015-05-22"
+  val_end: "2015-09-18"
+  test_start: "2015-09-19"
+  test_end: "2016-05-15"
+  val_days: 120
+  test_days: 240
+  lookahead_trim_days: 7
+  min_history_for_eval: 90
+  cv_folds: 3
+  cv_fold_days: 60
 
 forecast:
   horizons: [7, 14, 30]
@@ -68,7 +76,8 @@ models:
     weekly_seasonality: true
     daily_seasonality: false
   lstm:
-    lookback_window: 30
+    lookback_window: 56
+    output_window: 30
     batch_size: 64
     epochs: 50
     learning_rate: 0.001
@@ -138,5 +147,5 @@ cleaning:
     zero_run_days: 90
   tolerance:
     revenue_abs: 0.01
-  fit_cutoff_test_days: 60           # statistics fitted only on data before the last 60 days
+  fit_cutoff_date: "2015-05-21"
 

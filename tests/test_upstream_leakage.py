@@ -5,9 +5,8 @@ import pandas as pd
 import pytest
 
 from src.config import EXTERNAL_DIR
-from src.data.inventory import simulate_series
 from src.data.build_masters import build_store_master
-
+from src.data.inventory import simulate_series
 
 INVENTORY_PARAMS = {
     "lead_time": 7,

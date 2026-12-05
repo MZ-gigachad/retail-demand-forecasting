@@ -3,10 +3,9 @@
 import numpy as np
 import pandas as pd
 
-from src.config import EXTERNAL_DIR, DATE_COL
+from src.config import DATE_COL, EXTERNAL_DIR
 from src.data.calendar_india import build_holiday_calendar
 from src.features.registry import register
-
 
 FESTIVAL_ALIASES = {
     "id-ul-fitr": "Eid",

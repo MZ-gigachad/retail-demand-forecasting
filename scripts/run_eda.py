@@ -1,42 +1,43 @@
 """Orchestrator script to execute Day 5 EDA analysis and generate all report artifacts."""
 import logging
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
 from src.config import EXTERNAL_DIR, INTERIM_DIR, PROCESSED_DIR, ROOT
-from src.eda.style import set_style
-from src.eda.load import load_clean, analysis_view
 from src.eda.aggregate import (
     agg_by,
-    pareto,
-    demand_class,
     compute_abc_xyz,
+    decompose_revenue,
+    demand_class,
     event_window,
+    pareto,
     seasonal_naive,
     trailing_mean_baseline,
-    decompose_revenue,
 )
+from src.eda.load import analysis_view, load_clean
 from src.eda.plots import (
-    plot_daily_sales_trend,
-    plot_weekly_by_category,
-    plot_monthly_growth,
-    plot_product_pareto,
+    plot_abc_xyz_matrix,
+    plot_acf_pacf,
+    plot_baseline_comparison,
     plot_category_share,
-    plot_store_rankings,
+    plot_daily_sales_trend,
+    plot_demand_quadrants,
+    plot_event_window,
+    plot_monthly_growth,
+    plot_price_elasticity,
+    plot_product_pareto,
+    plot_promo_lift_by_depth,
+    plot_revenue_decomposition,
+    plot_seasonal_naive_benchmark,
     plot_seasonality_profiles,
     plot_stl_decomposition,
-    plot_acf_pacf,
-    plot_promo_lift_by_depth,
-    plot_price_elasticity,
-    plot_event_window,
-    plot_demand_quadrants,
-    plot_abc_xyz_matrix,
+    plot_store_rankings,
     plot_weather_inventory,
-    plot_seasonal_naive_benchmark,
-    plot_baseline_comparison,
-    plot_revenue_decomposition,
+    plot_weekly_by_category,
 )
+from src.eda.style import set_style
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 logger = logging.getLogger(__name__)

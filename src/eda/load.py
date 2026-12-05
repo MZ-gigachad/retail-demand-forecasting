@@ -1,7 +1,9 @@
 """Data loading and analysis view preparation for EDA."""
 from pathlib import Path
 from typing import List, Optional
+
 import pandas as pd
+
 from src.config import PROCESSED_DIR
 
 SERIES: List[str] = ["Store_ID", "Product_ID"]

@@ -1,8 +1,10 @@
 """Indian holiday and festival calendar generator."""
 import logging
 from typing import Union
+
 import holidays
 import pandas as pd
+
 from src.config import CFG, EXTERNAL_DIR
 
 logger = logging.getLogger(__name__)
