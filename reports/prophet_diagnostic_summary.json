@@ -1,0 +1,13 @@
+{
+  "status": "diagnostics_generated",
+  "validation_rows": 10080,
+  "selected_block_totals": 160,
+  "component_refits": 5,
+  "figures": 40,
+  "residual_acf_max_lag": 35,
+  "nominal_coverage": 0.9,
+  "future_external_regressors": [],
+  "test_targets_loaded": false,
+  "manual_visual_review_pending": true,
+  "production_intervals_calibrated": false
+}

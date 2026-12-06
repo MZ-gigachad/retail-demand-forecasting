@@ -1,0 +1,6 @@
+level,unique_id,weekly_peak,weekly_trough,weekly_amplitude,yearly_amplitude,regressor_count,training_cutoff
+total,total,Saturday,Wednesday,339.25464642767315,161.6768058380036,0,2015-08-19
+category,cat:Grocery & Food,Saturday,Wednesday,158.52111125082968,137.33776276446582,0,2015-08-19
+store,store:STORE_001,Saturday,Thursday,53.44436175170148,22.666887843507286,0,2015-08-19
+store_category,sc:STORE_001|Grocery & Food,Saturday,Tuesday,29.364013678469533,13.367396836343126,0,2015-08-19
+series,STORE_001|PROD_0019,Saturday,Thursday,2.136348582692361,1.7488505206578748,0,2015-08-19

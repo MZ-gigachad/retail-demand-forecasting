@@ -1,0 +1,45 @@
+level,unique_id,training_end,training_rows,model_path,model_bytes,fit_seconds,serialization_verified,reference_reproduced
+category,cat:Grocery & Food,2015-08-19,1664,models/prophet/best_refit/category/cat_Grocery___Food.json,342336,0.7343854999635369,True,True
+category,cat:Home & Household,2015-08-19,1664,models/prophet/best_refit/category/cat_Home___Household.json,342308,0.7598158000037074,True,True
+category,cat:Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/category/cat_Toys___Hobbies.json,342424,0.75437629991211,True,True
+store,store:STORE_001,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_001.json,341917,0.7261477999854833,True,True
+store,store:STORE_002,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_002.json,341335,0.6875951001420617,True,True
+store,store:STORE_003,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_003.json,342194,0.557029000017792,True,True
+store,store:STORE_004,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_004.json,340916,0.6332749000284821,True,True
+store,store:STORE_005,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_005.json,341085,0.6277943998575211,True,True
+store,store:STORE_006,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_006.json,341672,0.7422707001678646,True,True
+store,store:STORE_007,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_007.json,341280,0.5385630999226123,True,True
+store,store:STORE_008,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_008.json,340986,0.6147181000560522,True,True
+store,store:STORE_009,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_009.json,341420,0.6477669000159949,True,True
+store,store:STORE_010,2015-08-19,1664,models/prophet/best_refit/store/store_STORE_010.json,340915,0.5979275000281632,True,True
+store_category,sc:STORE_001|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_001_Grocery___Food.json,340766,0.6807529998477548,True,True
+store_category,sc:STORE_001|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_001_Home___Household.json,336282,0.66152109997347,True,True
+store_category,sc:STORE_001|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_001_Toys___Hobbies.json,340819,0.5430938000790775,True,True
+store_category,sc:STORE_002|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_002_Grocery___Food.json,340709,0.6807596001308411,True,True
+store_category,sc:STORE_002|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_002_Home___Household.json,339897,0.6332197999581695,True,True
+store_category,sc:STORE_002|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_002_Toys___Hobbies.json,339644,0.5837952001020312,True,True
+store_category,sc:STORE_003|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_003_Grocery___Food.json,340775,0.5726716001518071,True,True
+store_category,sc:STORE_003|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_003_Home___Household.json,340308,0.6155172002036124,True,True
+store_category,sc:STORE_003|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_003_Toys___Hobbies.json,340780,0.5946663999930024,True,True
+store_category,sc:STORE_004|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_004_Grocery___Food.json,340242,0.6794916000217199,True,True
+store_category,sc:STORE_004|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_004_Home___Household.json,340552,0.574281700188294,True,True
+store_category,sc:STORE_004|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_004_Toys___Hobbies.json,340595,0.5859342000912875,True,True
+store_category,sc:STORE_005|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_005_Grocery___Food.json,339786,0.6284092999994755,True,True
+store_category,sc:STORE_005|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_005_Home___Household.json,340662,0.561021100031212,True,True
+store_category,sc:STORE_005|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_005_Toys___Hobbies.json,335861,0.5477071001660079,True,True
+store_category,sc:STORE_006|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_006_Grocery___Food.json,340884,0.565472399815917,True,True
+store_category,sc:STORE_006|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_006_Home___Household.json,340750,0.794505599886179,True,True
+store_category,sc:STORE_006|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_006_Toys___Hobbies.json,340772,0.5842759001534432,True,True
+store_category,sc:STORE_007|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_007_Grocery___Food.json,334340,0.6406495000701398,True,True
+store_category,sc:STORE_007|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_007_Home___Household.json,340612,0.6222804998978972,True,True
+store_category,sc:STORE_007|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_007_Toys___Hobbies.json,340634,0.5469855000264943,True,True
+store_category,sc:STORE_008|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_008_Grocery___Food.json,340910,0.6447215999942273,True,True
+store_category,sc:STORE_008|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_008_Home___Household.json,340622,0.5745861998293549,True,True
+store_category,sc:STORE_008|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_008_Toys___Hobbies.json,340369,0.5136480000801384,True,True
+store_category,sc:STORE_009|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_009_Grocery___Food.json,340601,0.6287609999999404,True,True
+store_category,sc:STORE_009|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_009_Home___Household.json,340765,0.7539158998988569,True,True
+store_category,sc:STORE_009|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_009_Toys___Hobbies.json,336023,0.5872275999281555,True,True
+store_category,sc:STORE_010|Grocery & Food,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_010_Grocery___Food.json,340678,0.5877433000132442,True,True
+store_category,sc:STORE_010|Home & Household,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_010_Home___Household.json,332720,0.6388367000035942,True,True
+store_category,sc:STORE_010|Toys & Hobbies,2015-08-19,1664,models/prophet/best_refit/store_category/sc_STORE_010_Toys___Hobbies.json,340340,0.5156582000199705,True,True
+total,total,2015-08-19,1664,models/prophet/best_refit/total/total.json,343022,0.7400990000460297,True,True

@@ -1,0 +1,1585 @@
+variant,level,unique_id,block,fit_seconds,predict_seconds,regressors,negative_predictions
+V1,category,cat:Grocery & Food,0,0.5923029999248683,0.04148979997262359,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Grocery & Food,1,0.7415897001046687,0.05577219999395311,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Grocery & Food,2,0.8229221000801772,0.04889289988204837,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Grocery & Food,3,0.5823226999491453,0.04108840017579496,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Home & Household,0,0.6354555999860168,0.03883130010217428,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Home & Household,1,0.6283742000814527,0.039815499912947416,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Home & Household,2,0.6857851999811828,0.039848400047048926,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Home & Household,3,0.6465790001675487,0.04028439987450838,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Toys & Hobbies,0,0.6186194999609143,0.040502999909222126,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Toys & Hobbies,1,0.7004279000684619,0.04291139985434711,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Toys & Hobbies,2,0.5410275000613183,0.0401683000382036,"[""promotion"", ""price_ratio""]",0
+V1,category,cat:Toys & Hobbies,3,0.6316937999799848,0.039879299933090806,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_001,0,0.5105672001373023,0.04934479994699359,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_001,1,0.4894252000376582,0.040073900017887354,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_001,2,0.5826822998933494,0.041063500102609396,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_001,3,0.570385699858889,0.03917070012539625,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_002,0,0.4795087999664247,0.0454067001119256,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_002,1,0.4892241000197828,0.04783229995518923,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_002,2,0.5341113999020308,0.039968800032511353,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_002,3,0.5343958998564631,0.04001200012862682,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_003,0,0.5630799999926239,0.040078600170090795,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_003,1,0.5837326999753714,0.039320699870586395,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_003,2,0.5973034000489861,0.041011800058186054,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_003,3,0.6062177999410778,0.04114160011522472,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_004,0,0.5192915999796242,0.04790830006822944,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_004,1,0.5534016999881715,0.03911150014027953,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_004,2,0.5206764000467956,0.039772799937054515,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_004,3,0.5009938001167029,0.03938170010223985,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_005,0,0.5707106001209468,0.039618799928575754,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_005,1,0.5103748000692576,0.03917360003106296,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_005,2,0.5503126000985503,0.03951650019735098,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_005,3,0.612128600012511,0.04011989990249276,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_006,0,0.5946454999502748,0.03950840001925826,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_006,1,0.6091813000384718,0.03918699990026653,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_006,2,0.6674770000390708,0.04893759987317026,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_006,3,0.5957933999598026,0.04155569989234209,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_007,0,0.6035283000674099,0.03962000017054379,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_007,1,0.6366741000674665,0.039253100054338574,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_007,2,0.6080521999392658,0.04016459989361465,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_007,3,0.5054731999989599,0.061750999884679914,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_008,0,0.5454055001027882,0.0397320999763906,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_008,1,0.5454084000084549,0.039957799948751926,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_008,2,0.5509484000504017,0.048096099868416786,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_008,3,0.6301518001127988,0.039722600020468235,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_009,0,0.47354299994185567,0.04073850018903613,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_009,1,0.5405619000084698,0.03932189987972379,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_009,2,0.6878482000902295,0.0397473000921309,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_009,3,0.772467500064522,0.05244589992798865,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_010,0,0.6216911000665277,0.040063299937173724,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_010,1,0.5791307999752462,0.04003580007702112,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_010,2,0.5762279001064599,0.04022979992441833,"[""promotion"", ""price_ratio""]",0
+V1,store,store:STORE_010,3,0.5798353999853134,0.03935780003666878,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Grocery & Food,0,0.4859977997839451,0.039570000022649765,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Grocery & Food,1,0.5416145001072437,0.039857499999925494,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Grocery & Food,2,0.7832557999063283,0.03999170009046793,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Grocery & Food,3,0.5193266998976469,0.04801760008558631,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Home & Household,0,0.5338588000740856,0.050267199985682964,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Home & Household,1,0.5605276001151651,0.03960949997417629,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Home & Household,2,0.5825115998741239,0.040719900047406554,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Home & Household,3,0.5092007000930607,0.03956650011241436,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Toys & Hobbies,0,0.6141208000481129,0.04069430008530617,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Toys & Hobbies,1,0.4834021001588553,0.039645399898290634,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Toys & Hobbies,2,0.46789089986123145,0.03963580005802214,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_001|Toys & Hobbies,3,0.5662951001431793,0.03991309995763004,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Grocery & Food,0,0.6145194000564516,0.04010839993134141,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Grocery & Food,1,0.5610740000847727,0.040021799970418215,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Grocery & Food,2,0.6160095001105219,0.041574500035494566,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Grocery & Food,3,0.5940052999649197,0.04898449988104403,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Home & Household,0,0.4959921999834478,0.040015299804508686,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Home & Household,1,0.4735515001229942,0.040523599833250046,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Home & Household,2,0.5343587000388652,0.04049500008113682,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Home & Household,3,0.49744000006467104,0.04159849998541176,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Toys & Hobbies,0,0.44477760000154376,0.04016719991341233,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Toys & Hobbies,1,0.5385223999619484,0.03925360017456114,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Toys & Hobbies,2,0.619676300091669,0.04036009986884892,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_002|Toys & Hobbies,3,0.4729889000300318,0.03953169984742999,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Grocery & Food,0,0.517951900139451,0.04129949980415404,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Grocery & Food,1,0.6190262997988611,0.039668899960815907,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Grocery & Food,2,0.7267866001930088,0.0417371999938041,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Grocery & Food,3,0.6324636999052018,0.03999259998090565,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Home & Household,0,0.6626957999542356,0.03940299991518259,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Home & Household,1,0.6483724999707192,0.07155689992941916,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Home & Household,2,0.708355899900198,0.07198120001703501,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Home & Household,3,0.6808841999154538,0.04034939990378916,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Toys & Hobbies,0,0.5394798000343144,0.04142730007879436,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Toys & Hobbies,1,0.5279848000500351,0.040189400082454085,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Toys & Hobbies,2,0.5386306999716908,0.04052100004628301,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_003|Toys & Hobbies,3,0.5733101000078022,0.0392190997954458,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Grocery & Food,0,0.4875757999252528,0.03953110007569194,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Grocery & Food,1,0.5277759002055973,0.048337499843910336,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Grocery & Food,2,0.5814889001194388,0.04027579980902374,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Grocery & Food,3,0.5616128998808563,0.04019259987398982,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Home & Household,0,0.4278130999300629,0.039439599961042404,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Home & Household,1,0.4870933999773115,0.050968100083991885,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Home & Household,2,0.5326382000930607,0.0406696000136435,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Home & Household,3,0.535429600160569,0.039842900121584535,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Toys & Hobbies,0,0.4456169998738915,0.03949680016376078,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Toys & Hobbies,1,0.5154611999168992,0.045346600003540516,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Toys & Hobbies,2,0.5481145000085235,0.04028700012713671,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_004|Toys & Hobbies,3,0.5812112998683006,0.03931550006382167,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Grocery & Food,0,0.4960113998968154,0.03948139981366694,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Grocery & Food,1,0.6493746000342071,0.043290300061926246,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Grocery & Food,2,0.5483459001407027,0.03947350010275841,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Grocery & Food,3,0.5677497999276966,0.03975119977258146,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Home & Household,0,0.4699978001881391,0.03984320000745356,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Home & Household,1,0.5367839999962598,0.03919730009511113,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Home & Household,2,0.5323602999560535,0.039812699891626835,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Home & Household,3,0.5119354999624193,0.03988999989815056,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Toys & Hobbies,0,0.431210600072518,0.040176099864766,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Toys & Hobbies,1,0.46526290010660887,0.042359800077974796,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Toys & Hobbies,2,0.5042495999950916,0.039516499964520335,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_005|Toys & Hobbies,3,0.4723274998832494,0.040501799900084734,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Grocery & Food,0,0.6103878999128938,0.0389378999825567,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Grocery & Food,1,0.5355314000044018,0.04951819987036288,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Grocery & Food,2,0.5922904999461025,0.03944650012999773,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Grocery & Food,3,0.515968200052157,0.03992739995010197,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Home & Household,0,0.7066287000197917,0.04097410012036562,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Home & Household,1,0.5435757001396269,0.03899379982613027,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Home & Household,2,0.6668589999899268,0.03945840010419488,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Home & Household,3,0.8454034000169486,0.04832620010711253,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Toys & Hobbies,0,0.5242335998918861,0.04350219992920756,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Toys & Hobbies,1,0.4850914999842644,0.040463400073349476,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Toys & Hobbies,2,0.45048989984206855,0.03913819999434054,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_006|Toys & Hobbies,3,0.48265419993549585,0.04165869997814298,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Grocery & Food,0,0.5537922000512481,0.047505700029432774,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Grocery & Food,1,0.5894754000473768,0.03946499992161989,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Grocery & Food,2,0.5595867999363691,0.03890000004321337,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Grocery & Food,3,0.7386612999252975,0.039273499976843596,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Home & Household,0,0.6647212000098079,0.03948589996434748,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Home & Household,1,0.45519850007258356,0.03976999991573393,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Home & Household,2,0.478970899945125,0.03992059989832342,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Home & Household,3,0.5616477001458406,0.039397999877110124,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Toys & Hobbies,0,0.5365724000148475,0.03960559982806444,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Toys & Hobbies,1,0.5035490998998284,0.04034300008788705,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Toys & Hobbies,2,0.5607979001943022,0.03983749984763563,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_007|Toys & Hobbies,3,0.5843567000702024,0.03880999982357025,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Grocery & Food,0,0.6240441999398172,0.03963200002908707,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Grocery & Food,1,0.6557271999772638,0.03951689996756613,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Grocery & Food,2,0.5341325998306274,0.04831189988180995,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Grocery & Food,3,0.531613799976185,0.040069600101560354,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Home & Household,0,0.5007350000087172,0.040215699933469296,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Home & Household,1,0.5734947000164539,0.043851499911397696,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Home & Household,2,0.5373194999992847,0.04437420004978776,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Home & Household,3,0.5540581999812275,0.03990110009908676,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Toys & Hobbies,0,0.41468389984220266,0.03927519987337291,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Toys & Hobbies,1,0.4676911998540163,0.040954799856990576,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Toys & Hobbies,2,0.4125411999411881,0.047704100143164396,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_008|Toys & Hobbies,3,0.49459680006839335,0.039978699991479516,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Grocery & Food,0,0.5436995001509786,0.040391100104898214,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Grocery & Food,1,0.537005600053817,0.04357300000265241,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Grocery & Food,2,0.5720999001059681,0.04534790012985468,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Grocery & Food,3,0.5185648000333458,0.040058800019323826,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Home & Household,0,0.49973889999091625,0.03947289986535907,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Home & Household,1,0.4924793001264334,0.046257999958470464,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Home & Household,2,0.5591623999644071,0.04062629980035126,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Home & Household,3,0.616185599938035,0.039732599863782525,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Toys & Hobbies,0,0.5306859998963773,0.040478300070390105,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Toys & Hobbies,1,0.5984719998668879,0.05064109992235899,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Toys & Hobbies,2,0.48415530007332563,0.04161419998854399,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_009|Toys & Hobbies,3,0.4416321001481265,0.040202599950134754,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Grocery & Food,0,0.4996531999204308,0.04122020001523197,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Grocery & Food,1,0.5891795000061393,0.04069929989054799,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Grocery & Food,2,0.5411468001548201,0.048675999976694584,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Grocery & Food,3,0.4790160998236388,0.03962000017054379,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Home & Household,0,0.6038973999675363,0.05044530006125569,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Home & Household,1,0.5607237999793142,0.040888199815526605,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Home & Household,2,0.6330242999829352,0.039214400108903646,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Home & Household,3,0.5699766001198441,0.03947540000081062,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Toys & Hobbies,0,0.5291079999879003,0.04036009986884892,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Toys & Hobbies,1,0.47931909980252385,0.04002389986999333,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Toys & Hobbies,2,0.6040640000719577,0.03887469996698201,"[""promotion"", ""price_ratio""]",0
+V1,store_category,sc:STORE_010|Toys & Hobbies,3,0.510511500062421,0.039483899949118495,"[""promotion"", ""price_ratio""]",0
+V1,total,total,0,0.5959973998833448,0.04907559999264777,"[""promotion"", ""price_ratio""]",0
+V1,total,total,1,0.5443525000009686,0.044369899900630116,"[""promotion"", ""price_ratio""]",0
+V1,total,total,2,0.844354199944064,0.04086460010148585,"[""promotion"", ""price_ratio""]",0
+V1,total,total,3,0.6755041000433266,0.0405537998303771,"[""promotion"", ""price_ratio""]",0
+V2,category,cat:Grocery & Food,0,0.5358570998068899,0.040792200015857816,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Grocery & Food,1,0.5962566998787224,0.03962430008687079,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Grocery & Food,2,0.5919012001249939,0.040237899869680405,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Grocery & Food,3,0.6544602001085877,0.04722900013439357,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Home & Household,0,0.6712915000971407,0.04098570020869374,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Home & Household,1,0.5923623000271618,0.0394357000477612,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Home & Household,2,0.6394768999889493,0.04223999986425042,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Home & Household,3,0.5938085000962019,0.04120780015364289,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Toys & Hobbies,0,0.6336719000246376,0.03936399985104799,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Toys & Hobbies,1,0.8501903000287712,0.039974199840798974,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Toys & Hobbies,2,0.5138868999201804,0.04685570020228624,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,category,cat:Toys & Hobbies,3,0.5975034001749009,0.039759800070896745,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_001,0,0.5381151998881251,0.0394598999992013,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_001,1,0.5247354998718947,0.04415339999832213,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_001,2,0.6142157998401672,0.04002600000239909,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_001,3,0.6095996000804007,0.03993039997294545,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_002,0,0.4938706001266837,0.03943790006451309,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_002,1,0.475918099982664,0.050547400023788214,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_002,2,0.5334173999726772,0.03943599993363023,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_002,3,0.6776821000967175,0.03965830011293292,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_003,0,0.544931499985978,0.039361200062558055,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_003,1,0.7594554999377578,0.04006000002846122,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_003,2,0.6946078999899328,0.04030079999938607,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_003,3,0.6779434999916703,0.05108450003899634,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_004,0,0.5302137997932732,0.048709499882534146,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_004,1,0.5550603999290615,0.04164790012873709,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_004,2,0.6551455999724567,0.04373779986053705,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_004,3,0.6279883000534028,0.040794000029563904,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_005,0,0.5754108999390155,0.056278100004419684,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_005,1,0.5446886999998242,0.04071550001390278,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_005,2,0.6075766000431031,0.04062970005907118,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_005,3,0.5489700001198798,0.05507900007069111,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_006,0,0.7230149998795241,0.04889849992468953,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_006,1,0.6047128001227975,0.04164619999937713,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_006,2,0.9419593000784516,0.04027019999921322,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_006,3,0.663436200004071,0.04027560004033148,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_007,0,0.521287800045684,0.04010910005308688,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_007,1,0.7618420999497175,0.041217399993911386,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_007,2,0.49812620016746223,0.03975909994915128,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_007,3,0.5434579998254776,0.04058989998884499,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_008,0,0.504254600033164,0.04052520007826388,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_008,1,0.5209822000470012,0.04105540015734732,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_008,2,0.5863652999978513,0.03909710003063083,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_008,3,0.5035396001767367,0.039451299933716655,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_009,0,0.5204116001259536,0.03942229994572699,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_009,1,0.5736400000751019,0.046928000170737505,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_009,2,0.5112048001028597,0.03898690012283623,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_009,3,0.5134118001442403,0.039910399820655584,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_010,0,0.576911199837923,0.03974839998409152,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_010,1,0.5165847998578101,0.04951489996165037,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_010,2,0.653782700188458,0.04068590002134442,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store,store:STORE_010,3,0.5803443999029696,0.039917000103741884,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Grocery & Food,0,0.46842769999057055,0.04030649992637336,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Grocery & Food,1,0.45449359994381666,0.04013490001671016,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Grocery & Food,2,0.5570046999491751,0.04109530011191964,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Grocery & Food,3,0.48647439992055297,0.04071600013412535,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Home & Household,0,0.5467740001622587,0.04074300010688603,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Home & Household,1,0.49324219999834895,0.04808750003576279,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Home & Household,2,0.48818690003827214,0.04074300010688603,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Home & Household,3,0.561865400057286,0.040137600153684616,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Toys & Hobbies,0,0.465658700093627,0.04818359995260835,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Toys & Hobbies,1,0.46923879999667406,0.04768650000914931,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Toys & Hobbies,2,0.4696458999533206,0.04502029996365309,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_001|Toys & Hobbies,3,0.5568198000546545,0.03958179987967014,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Grocery & Food,0,0.5163257999811321,0.04398550000041723,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Grocery & Food,1,0.5128128998912871,0.0398676001932472,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Grocery & Food,2,0.5576954002026469,0.03971479996107519,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Grocery & Food,3,0.7541338999290019,0.03994620009325445,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Home & Household,0,0.47411289997398853,0.05056470003910363,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Home & Household,1,0.5785970001015812,0.04062120011076331,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Home & Household,2,0.6097957999445498,0.07075559999793768,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Home & Household,3,0.7476849001832306,0.046642899978905916,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Toys & Hobbies,0,0.5089523000642657,0.04201960004866123,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Toys & Hobbies,1,0.5289606999140233,0.04103339998982847,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Toys & Hobbies,2,0.5173158999532461,0.03968999977223575,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_002|Toys & Hobbies,3,0.666300400160253,0.0474742001388222,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Grocery & Food,0,0.6407774998806417,0.04805870004929602,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Grocery & Food,1,0.4895804999396205,0.039681400172412395,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Grocery & Food,2,0.4957638999912888,0.039765299996361136,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Grocery & Food,3,0.6369773000478745,0.04007630003616214,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Home & Household,0,0.7020802001934499,0.040179100120440125,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Home & Household,1,0.5552791999652982,0.04042369988746941,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Home & Household,2,0.6461584998760372,0.06182360020466149,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Home & Household,3,0.5990659000817686,0.04065299988724291,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Toys & Hobbies,0,0.4530607000924647,0.03952719992958009,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Toys & Hobbies,1,0.47092920006252825,0.03940620017237961,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Toys & Hobbies,2,0.5328474000561982,0.05001590005122125,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_003|Toys & Hobbies,3,0.5725998000707477,0.040974400006234646,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Grocery & Food,0,0.5974318000953645,0.041350899962708354,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Grocery & Food,1,0.5909430999308825,0.04975080001167953,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Grocery & Food,2,0.6556345000863075,0.043666499899700284,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Grocery & Food,3,0.5767014001030475,0.039568600011989474,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Home & Household,0,0.45780060021206737,0.04019819991663098,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Home & Household,1,0.6578732999041677,0.057055799989029765,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Home & Household,2,0.49338999995961785,0.042950000148266554,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Home & Household,3,0.5731681000906974,0.04024789994582534,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Toys & Hobbies,0,0.47153429989703,0.03987420001067221,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Toys & Hobbies,1,0.525746600003913,0.04929100000299513,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Toys & Hobbies,2,0.5459473000373691,0.04095029993914068,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_004|Toys & Hobbies,3,0.6054692000616342,0.040206999983638525,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Grocery & Food,0,0.5122628998942673,0.03969499981030822,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Grocery & Food,1,0.5214651999995112,0.040108699817210436,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Grocery & Food,2,0.5345312999561429,0.03983439994044602,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Grocery & Food,3,0.5778799001127481,0.04036039998754859,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Home & Household,0,0.5167334000580013,0.039614199893549085,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Home & Household,1,0.63517010002397,0.04056659992784262,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Home & Household,2,0.4791150998789817,0.039867499843239784,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Home & Household,3,0.5321766999550164,0.03989050001837313,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Toys & Hobbies,0,0.45783869992010295,0.03988269995898008,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Toys & Hobbies,1,0.5201813001185656,0.040098699973896146,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Toys & Hobbies,2,0.5349148998502642,0.040310699958354235,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_005|Toys & Hobbies,3,0.4800787998829037,0.03955940017476678,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Grocery & Food,0,0.5562363001517951,0.04030729993246496,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Grocery & Food,1,0.7287910999730229,0.039975899970158935,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Grocery & Food,2,0.5703258998692036,0.03934679995290935,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Grocery & Food,3,0.6122449000831693,0.049489099998027086,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Home & Household,0,0.6655414998531342,0.05296920007094741,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Home & Household,1,0.5287965999450535,0.03981209988705814,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Home & Household,2,0.5864424000028521,0.04006920009851456,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Home & Household,3,0.9215922998264432,0.04023210005834699,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Toys & Hobbies,0,0.5303527000360191,0.0481991998385638,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Toys & Hobbies,1,0.5430777999572456,0.04161810013465583,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Toys & Hobbies,2,0.5625665001571178,0.03958140010945499,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_006|Toys & Hobbies,3,0.6327029000967741,0.04015009989961982,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Grocery & Food,0,0.6773520999122411,0.04069850011728704,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Grocery & Food,1,0.6007259001489729,0.03991640009917319,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Grocery & Food,2,0.6613680000882596,0.04089010017924011,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Grocery & Food,3,0.6165402999613434,0.03907479997724295,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Home & Household,0,0.585076600080356,0.0404988001100719,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Home & Household,1,0.5367660999763757,0.039645600132644176,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Home & Household,2,0.5168661000207067,0.052821499994024634,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Home & Household,3,0.536682799924165,0.03967590001411736,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Toys & Hobbies,0,0.432073500007391,0.039454400073736906,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Toys & Hobbies,1,0.47600079979747534,0.04033690015785396,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Toys & Hobbies,2,0.5274400000926107,0.043358099879696965,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_007|Toys & Hobbies,3,0.5115209999494255,0.03993449988774955,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Grocery & Food,0,0.5488887000828981,0.04015340004116297,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Grocery & Food,1,0.49532620003446937,0.03999449987895787,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Grocery & Food,2,0.5773072999436408,0.04706740006804466,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Grocery & Food,3,0.5115104999858886,0.04024360002949834,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Home & Household,0,0.5143056998495013,0.039705999894067645,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Home & Household,1,0.5818902000319213,0.04123279987834394,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Home & Household,2,0.5286141999531537,0.04769460018724203,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Home & Household,3,0.5228301000315696,0.03961029998026788,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Toys & Hobbies,0,0.43243979988619685,0.04062590003013611,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Toys & Hobbies,1,0.503929500002414,0.03973800013773143,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Toys & Hobbies,2,0.4851393001154065,0.040290100034326315,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_008|Toys & Hobbies,3,0.485381199978292,0.03992390003986657,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Grocery & Food,0,0.5199712999165058,0.039479600032791495,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Grocery & Food,1,0.5305906999856234,0.03979309997521341,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Grocery & Food,2,0.6150949001312256,0.04601870011538267,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Grocery & Food,3,0.6121991002000868,0.0397274000570178,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Home & Household,0,0.5529182001482695,0.041485900059342384,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Home & Household,1,0.5895728000905365,0.04888499993830919,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Home & Household,2,0.7794389000628144,0.03951169992797077,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Home & Household,3,0.5616351999342442,0.04008880001492798,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Toys & Hobbies,0,0.4200687000993639,0.04049669997766614,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Toys & Hobbies,1,0.5016620000824332,0.04415230010636151,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Toys & Hobbies,2,0.4993141000159085,0.04016209999099374,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_009|Toys & Hobbies,3,0.5620158999226987,0.040095899952575564,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Grocery & Food,0,0.6114992001093924,0.05106359999626875,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Grocery & Food,1,0.6141760000027716,0.04695380013436079,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Grocery & Food,2,0.5327214999124408,0.0403974000364542,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Grocery & Food,3,0.5209677000530064,0.039520599879324436,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Home & Household,0,0.636636900017038,0.04059170000255108,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Home & Household,1,0.6534221000038087,0.03957799985073507,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Home & Household,2,0.5392724999692291,0.040614499943330884,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Home & Household,3,0.6181714998092502,0.0395174000877887,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Toys & Hobbies,0,0.4921659999527037,0.039482800057157874,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Toys & Hobbies,1,0.4507712998893112,0.040185000048950315,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Toys & Hobbies,2,0.49596750014461577,0.03928739996626973,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,store_category,sc:STORE_010|Toys & Hobbies,3,0.5067466001491994,0.03989679994992912,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,total,total,0,0.6317227000836283,0.04759510001167655,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,total,total,1,0.7573532999958843,0.04001250001601875,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,total,total,2,0.6471808000933379,0.03937289980240166,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V2,total,total,3,0.8652282000984997,0.03985529998317361,"[""promotion"", ""price_ratio"", ""n_active""]",0
+V3,category,cat:Grocery & Food,0,0.2931810000445694,0.011938000097870827,"[""festival_window""]",0
+V3,category,cat:Grocery & Food,1,0.27184049994684756,0.01290609990246594,"[""festival_window""]",0
+V3,category,cat:Grocery & Food,2,0.22412010002881289,0.011672900058329105,"[""festival_window""]",0
+V3,category,cat:Grocery & Food,3,0.3504133000969887,0.011902299942448735,"[""festival_window""]",0
+V3,category,cat:Home & Household,0,0.3048964000772685,0.012136199977248907,"[""festival_window""]",0
+V3,category,cat:Home & Household,1,0.2781963001471013,0.013687899801880121,"[""festival_window""]",0
+V3,category,cat:Home & Household,2,0.26636090013198555,0.012191399931907654,"[""festival_window""]",0
+V3,category,cat:Home & Household,3,0.26601699995808303,0.011840299936011434,"[""festival_window""]",0
+V3,category,cat:Toys & Hobbies,0,0.2397799000609666,0.012341699795797467,"[""festival_window""]",0
+V3,category,cat:Toys & Hobbies,1,0.22468840004876256,0.012863799929618835,"[""festival_window""]",0
+V3,category,cat:Toys & Hobbies,2,0.38184439996257424,0.011811199830844998,"[""festival_window""]",0
+V3,category,cat:Toys & Hobbies,3,0.23894919990561903,0.011644900077953935,"[""festival_window""]",0
+V3,store,store:STORE_001,0,0.2243031000252813,0.012694000033661723,"[""festival_window""]",0
+V3,store,store:STORE_001,1,0.280787100084126,0.012860400136560202,"[""festival_window""]",0
+V3,store,store:STORE_001,2,0.20559699996374547,0.011926700128242373,"[""festival_window""]",0
+V3,store,store:STORE_001,3,0.26615420007146895,0.011992400046437979,"[""festival_window""]",0
+V3,store,store:STORE_002,0,0.23603400005958974,0.012075799982994795,"[""festival_window""]",0
+V3,store,store:STORE_002,1,0.23310940014198422,0.011632299982011318,"[""festival_window""]",0
+V3,store,store:STORE_002,2,0.2506033000536263,0.012048000004142523,"[""festival_window""]",0
+V3,store,store:STORE_002,3,0.2847643999848515,0.012011599959805608,"[""festival_window""]",0
+V3,store,store:STORE_003,0,0.23863740009255707,0.01239319983869791,"[""festival_window""]",0
+V3,store,store:STORE_003,1,0.3353339999448508,0.012035399908199906,"[""festival_window""]",0
+V3,store,store:STORE_003,2,0.24978809989988804,0.012499700067564845,"[""festival_window""]",0
+V3,store,store:STORE_003,3,0.2806854001246393,0.011635500006377697,"[""festival_window""]",0
+V3,store,store:STORE_004,0,0.21533689997158945,0.011755799874663353,"[""festival_window""]",0
+V3,store,store:STORE_004,1,0.2289199000224471,0.01202719984576106,"[""festival_window""]",0
+V3,store,store:STORE_004,2,0.23001689999364316,0.011749700177460909,"[""festival_window""]",0
+V3,store,store:STORE_004,3,0.21439020009711385,0.013284800108522177,"[""festival_window""]",0
+V3,store,store:STORE_005,0,0.21157659986056387,0.013593100011348724,"[""festival_window""]",0
+V3,store,store:STORE_005,1,0.22769450000487268,0.011658700183033943,"[""festival_window""]",0
+V3,store,store:STORE_005,2,0.25524850003421307,0.011946500046178699,"[""festival_window""]",0
+V3,store,store:STORE_005,3,0.2591409001033753,0.011752599850296974,"[""festival_window""]",0
+V3,store,store:STORE_006,0,0.28073909995146096,0.011912300018593669,"[""festival_window""]",0
+V3,store,store:STORE_006,1,0.2321987000759691,0.011716000037267804,"[""festival_window""]",0
+V3,store,store:STORE_006,2,0.26329270005226135,0.012080000014975667,"[""festival_window""]",0
+V3,store,store:STORE_006,3,0.265546599868685,0.018388000084087253,"[""festival_window""]",0
+V3,store,store:STORE_007,0,0.24537839996628463,0.013288600137457252,"[""festival_window""]",0
+V3,store,store:STORE_007,1,0.2977756999898702,0.012730099959298968,"[""festival_window""]",0
+V3,store,store:STORE_007,2,0.22656100010499358,0.01242609997279942,"[""festival_window""]",0
+V3,store,store:STORE_007,3,0.22324989992193878,0.012498000171035528,"[""festival_window""]",0
+V3,store,store:STORE_008,0,0.28449230012483895,0.011846000095829368,"[""festival_window""]",0
+V3,store,store:STORE_008,1,0.1817708001472056,0.01304969983175397,"[""festival_window""]",0
+V3,store,store:STORE_008,2,0.24783480004407465,0.01171929994598031,"[""festival_window""]",0
+V3,store,store:STORE_008,3,0.23612469993531704,0.016237600008025765,"[""festival_window""]",0
+V3,store,store:STORE_009,0,0.24695090018212795,0.01207329984754324,"[""festival_window""]",0
+V3,store,store:STORE_009,1,0.22691179998219013,0.011927499901503325,"[""festival_window""]",0
+V3,store,store:STORE_009,2,0.21263909991830587,0.01210129982791841,"[""festival_window""]",0
+V3,store,store:STORE_009,3,0.23632650007493794,0.011657100170850754,"[""festival_window""]",0
+V3,store,store:STORE_010,0,0.22827900014817715,0.011817399878054857,"[""festival_window""]",0
+V3,store,store:STORE_010,1,0.24070660001598299,0.011911400128155947,"[""festival_window""]",0
+V3,store,store:STORE_010,2,0.22488889982923865,0.0117747001349926,"[""festival_window""]",0
+V3,store,store:STORE_010,3,0.2838369000237435,0.012399799888953567,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Grocery & Food,0,0.20821320009417832,0.012078799773007631,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Grocery & Food,1,0.3630025000311434,0.01189580000936985,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Grocery & Food,2,0.26148279989138246,0.011752600083127618,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Grocery & Food,3,0.21045830007642508,0.012160700047388673,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Home & Household,0,0.2365299998782575,0.01187680009752512,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Home & Household,1,0.24108859989792109,0.012031899997964501,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Home & Household,2,0.1833893998991698,0.012420000042766333,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Home & Household,3,0.2661658001597971,0.013723500072956085,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Toys & Hobbies,0,0.2691634998191148,0.013417300069704652,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Toys & Hobbies,1,0.2629772999789566,0.012176800053566694,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Toys & Hobbies,2,0.20057230000384152,0.012247199891135097,"[""festival_window""]",0
+V3,store_category,sc:STORE_001|Toys & Hobbies,3,0.22274370002560318,0.0117554001044482,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Grocery & Food,0,0.30212570005096495,0.012145800050348043,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Grocery & Food,1,0.2214303999207914,0.012442499864846468,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Grocery & Food,2,0.2351283999159932,0.013311399845406413,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Grocery & Food,3,0.3205798000562936,0.012285900069400668,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Home & Household,0,0.2440851000137627,0.011727199889719486,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Home & Household,1,0.24533369997516274,0.011707799974828959,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Home & Household,2,0.2041297999676317,0.012294800020754337,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Home & Household,3,0.20483319996856153,0.011636700015515089,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Toys & Hobbies,0,0.2025226999539882,0.011910199886187911,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Toys & Hobbies,1,0.18553620018064976,0.011814000084996223,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Toys & Hobbies,2,0.18616539984941483,0.012281300034373999,"[""festival_window""]",0
+V3,store_category,sc:STORE_002|Toys & Hobbies,3,0.22856119996868074,0.012113700155168772,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Grocery & Food,0,0.26231030002236366,0.012055900180712342,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Grocery & Food,1,0.20760369999334216,0.01303479983471334,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Grocery & Food,2,0.23067869991064072,0.012215200113132596,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Grocery & Food,3,0.27205089991912246,0.01151810004375875,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Home & Household,0,0.3011824998538941,0.012097700033336878,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Home & Household,1,0.21512069995515049,0.011866499902680516,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Home & Household,2,0.3821272000204772,0.012351300101727247,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Home & Household,3,0.38294839998707175,0.0122811000328511,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Toys & Hobbies,0,0.2696311001200229,0.01293600001372397,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Toys & Hobbies,1,0.24024589988403022,0.011538399849087,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Toys & Hobbies,2,0.18958389991894364,0.011726299999281764,"[""festival_window""]",0
+V3,store_category,sc:STORE_003|Toys & Hobbies,3,0.27549230004660785,0.01162180001847446,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Grocery & Food,0,0.2538378001190722,0.012045500101521611,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Grocery & Food,1,0.20212890021502972,0.012862399918958545,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Grocery & Food,2,0.24459880008362234,0.01175159984268248,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Grocery & Food,3,0.262724099913612,0.012270099949091673,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Home & Household,0,0.21362749999389052,0.012004799908027053,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Home & Household,1,0.2058415999636054,0.01177819981239736,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Home & Household,2,0.210040699923411,0.011693800101056695,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Home & Household,3,0.27817149995826185,0.01176550006493926,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Toys & Hobbies,0,0.21935999998822808,0.012127800146117806,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Toys & Hobbies,1,0.22760270000435412,0.013136700028553605,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Toys & Hobbies,2,0.22131469985470176,0.012734000105410814,"[""festival_window""]",0
+V3,store_category,sc:STORE_004|Toys & Hobbies,3,0.23422199999913573,0.011621000012382865,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Grocery & Food,0,0.23249860014766455,0.011612999951466918,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Grocery & Food,1,0.2668885001912713,0.012098700040951371,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Grocery & Food,2,0.24568570009432733,0.0117166000418365,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Grocery & Food,3,0.22905660001561046,0.012184800114482641,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Home & Household,0,0.2141868001781404,0.011792900040745735,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Home & Household,1,0.22596170008182526,0.012655599974095821,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Home & Household,2,0.27672580000944436,0.012225199956446886,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Home & Household,3,0.20765019999817014,0.011665099998936057,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Toys & Hobbies,0,0.19582480005919933,0.011758700013160706,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Toys & Hobbies,1,0.1997843999415636,0.011949199950322509,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Toys & Hobbies,2,0.1815871000289917,0.011908899992704391,"[""festival_window""]",0
+V3,store_category,sc:STORE_005|Toys & Hobbies,3,0.17735669994726777,0.011856999946758151,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Grocery & Food,0,0.27524859993718565,0.012436999939382076,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Grocery & Food,1,0.21423569996841252,0.012072799960151315,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Grocery & Food,2,0.31527609983459115,0.011748200049623847,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Grocery & Food,3,0.300052999984473,0.011769899865612388,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Home & Household,0,0.27688350016251206,0.01161279994994402,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Home & Household,1,0.2402582000941038,0.011880800127983093,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Home & Household,2,0.19795099995099008,0.011617399984970689,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Home & Household,3,0.2591691999696195,0.012182600097730756,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Toys & Hobbies,0,0.21248409990221262,0.011812300188466907,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Toys & Hobbies,1,0.2144291999284178,0.013481599977239966,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Toys & Hobbies,2,0.2904658999759704,0.01207169983536005,"[""festival_window""]",0
+V3,store_category,sc:STORE_006|Toys & Hobbies,3,0.2408092999830842,0.011597299948334694,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Grocery & Food,0,0.21826940006576478,0.011810699943453074,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Grocery & Food,1,0.1889615000691265,0.0117830999661237,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Grocery & Food,2,0.24426449998281896,0.011595099931582808,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Grocery & Food,3,0.23703499999828637,0.011769300093874335,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Home & Household,0,0.2413252000696957,0.012353700120002031,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Home & Household,1,0.21985980006866157,0.014849300030618906,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Home & Household,2,0.2318791002035141,0.012249999912455678,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Home & Household,3,0.2532068998552859,0.011997299967333674,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Toys & Hobbies,0,0.20340929995290935,0.011868600035086274,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Toys & Hobbies,1,0.21651489986106753,0.012274200096726418,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Toys & Hobbies,2,0.2678157000336796,0.011753099970519543,"[""festival_window""]",0
+V3,store_category,sc:STORE_007|Toys & Hobbies,3,0.24656530003994703,0.011656299931928515,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Grocery & Food,0,0.20591200003400445,0.011745099909603596,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Grocery & Food,1,0.28588239988312125,0.0134184998460114,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Grocery & Food,2,0.2542637998703867,0.012638000072911382,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Grocery & Food,3,0.32801699987612665,0.011844099964946508,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Home & Household,0,0.21294490015134215,0.01181559986434877,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Home & Household,1,0.20115189999341965,0.011658299947157502,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Home & Household,2,0.2121047000400722,0.01190449995920062,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Home & Household,3,0.22099369997158647,0.011875999858602881,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Toys & Hobbies,0,0.21190270013175905,0.011713400017470121,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Toys & Hobbies,1,0.23722520004957914,0.012238000053912401,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Toys & Hobbies,2,0.24413440003991127,0.015404599951580167,"[""festival_window""]",0
+V3,store_category,sc:STORE_008|Toys & Hobbies,3,0.18041100003756583,0.011809400049969554,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Grocery & Food,0,0.2254349000286311,0.011937899980694056,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Grocery & Food,1,0.20703950012102723,0.01193000003695488,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Grocery & Food,2,0.2652485000435263,0.011709699872881174,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Grocery & Food,3,0.2751596998423338,0.012141600018367171,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Home & Household,0,0.2794697000645101,0.017528700176626444,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Home & Household,1,0.21249699988402426,0.012757800053805113,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Home & Household,2,0.32646939996629953,0.012141200015321374,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Home & Household,3,0.3601978998631239,0.013138400157913566,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Toys & Hobbies,0,0.17240989999845624,0.011769500095397234,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Toys & Hobbies,1,0.24610370001755655,0.011859399965032935,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Toys & Hobbies,2,0.19416099996306002,0.011743600014597178,"[""festival_window""]",0
+V3,store_category,sc:STORE_009|Toys & Hobbies,3,0.2708406001329422,0.019015199970453978,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Grocery & Food,0,0.2037228001281619,0.011462299851700664,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Grocery & Food,1,0.23884639982134104,0.015466400189325213,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Grocery & Food,2,0.2156890998594463,0.013419899856671691,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Grocery & Food,3,0.2700581999961287,0.011778100160881877,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Home & Household,0,0.2302332001272589,0.011734599946066737,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Home & Household,1,0.22962630004622042,0.011825799942016602,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Home & Household,2,0.26020459993742406,0.012382100103423,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Home & Household,3,0.2736313999630511,0.012635300168767571,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Toys & Hobbies,0,0.2384291000198573,0.012631800025701523,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Toys & Hobbies,1,0.1711061999667436,0.014902000082656741,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Toys & Hobbies,2,0.20879930001683533,0.011913199909031391,"[""festival_window""]",0
+V3,store_category,sc:STORE_010|Toys & Hobbies,3,0.19693670002743602,0.01164250005967915,"[""festival_window""]",0
+V3,total,total,0,0.2784152999520302,0.011865000007674098,"[""festival_window""]",0
+V3,total,total,1,0.3098283000290394,0.01180400000885129,"[""festival_window""]",0
+V3,total,total,2,0.272421799832955,0.011873000068590045,"[""festival_window""]",0
+V3,total,total,3,0.37776489998213947,0.012270500184968114,"[""festival_window""]",0
+V4,category,cat:Grocery & Food,0,0.505131300073117,0.03732149978168309,[],0
+V4,category,cat:Grocery & Food,1,0.6500106998719275,0.037833499955013394,[],0
+V4,category,cat:Grocery & Food,2,0.7248480000998825,0.04664700012654066,[],0
+V4,category,cat:Grocery & Food,3,0.7891023999545723,0.038481400115415454,[],0
+V4,category,cat:Home & Household,0,0.6094386999029666,0.03805490001104772,[],0
+V4,category,cat:Home & Household,1,0.5238542000297457,0.03788629989139736,[],0
+V4,category,cat:Home & Household,2,0.6727869000751525,0.0430481000803411,[],0
+V4,category,cat:Home & Household,3,0.684491999913007,0.0385020999237895,[],0
+V4,category,cat:Toys & Hobbies,0,0.4659051999915391,0.03822980006225407,[],0
+V4,category,cat:Toys & Hobbies,1,0.6652069999836385,0.05035469983704388,[],0
+V4,category,cat:Toys & Hobbies,2,0.7847227000165731,0.0381717998534441,[],0
+V4,category,cat:Toys & Hobbies,3,0.6378630001563579,0.04008760000579059,[],0
+V4,store,store:STORE_001,0,0.5167225999757648,0.040260600158944726,[],0
+V4,store,store:STORE_001,1,0.5712403999641538,0.03793830005452037,[],0
+V4,store,store:STORE_001,2,0.8033608999103308,0.0383839001879096,[],0
+V4,store,store:STORE_001,3,0.6952694999054074,0.040186099940910935,[],0
+V4,store,store:STORE_002,0,0.512317799963057,0.039775900077074766,[],0
+V4,store,store:STORE_002,1,0.6558191999793053,0.040499400114640594,[],0
+V4,store,store:STORE_002,2,0.5751117998734117,0.03895590011961758,[],0
+V4,store,store:STORE_002,3,0.7237685001455247,0.04112889990210533,[],0
+V4,store,store:STORE_003,0,0.5033660000190139,0.042306500021368265,[],0
+V4,store,store:STORE_003,1,0.5871603998821229,0.038719800068065524,[],0
+V4,store,store:STORE_003,2,0.6138925000559539,0.0382493999786675,[],0
+V4,store,store:STORE_003,3,0.6262404001317918,0.03808460012078285,[],0
+V4,store,store:STORE_004,0,0.5411104999948293,0.038371199974790215,[],0
+V4,store,store:STORE_004,1,0.4445217999164015,0.03902610018849373,[],0
+V4,store,store:STORE_004,2,0.5071423000190407,0.03857249999418855,[],0
+V4,store,store:STORE_004,3,0.4692695999983698,0.03881179983727634,[],0
+V4,store,store:STORE_005,0,0.5078579001128674,0.041768800001591444,[],0
+V4,store,store:STORE_005,1,0.5363325998187065,0.038546100025996566,[],0
+V4,store,store:STORE_005,2,0.4986215000972152,0.03925030003301799,[],0
+V4,store,store:STORE_005,3,0.5297773000784218,0.038195200031623244,[],0
+V4,store,store:STORE_006,0,0.7424744998570532,0.03866189997643232,[],0
+V4,store,store:STORE_006,1,0.5325203000102192,0.03938649990595877,[],0
+V4,store,store:STORE_006,2,0.5811157000716776,0.039400599896907806,[],0
+V4,store,store:STORE_006,3,0.6022447999566793,0.04123630002140999,[],0
+V4,store,store:STORE_007,0,0.4933855999261141,0.03853130014613271,[],0
+V4,store,store:STORE_007,1,0.6189921000041068,0.0388710000552237,[],0
+V4,store,store:STORE_007,2,0.5415866000112146,0.039126900024712086,[],0
+V4,store,store:STORE_007,3,0.5149010999593884,0.038337199948728085,[],0
+V4,store,store:STORE_008,0,0.490385000128299,0.03928659996017814,[],0
+V4,store,store:STORE_008,1,0.5490637999027967,0.038073600037023425,[],0
+V4,store,store:STORE_008,2,0.5936215999536216,0.038581799948588014,[],0
+V4,store,store:STORE_008,3,0.5262785998638719,0.038588099880144,[],0
+V4,store,store:STORE_009,0,0.5702341999858618,0.038442499935626984,[],0
+V4,store,store:STORE_009,1,0.4872628999873996,0.03810829995200038,[],0
+V4,store,store:STORE_009,2,0.626715499907732,0.03868040000088513,[],0
+V4,store,store:STORE_009,3,0.5726632999721915,0.03792249993421137,[],0
+V4,store,store:STORE_010,0,0.48559920000843704,0.040365600027143955,[],0
+V4,store,store:STORE_010,1,0.5526324999518692,0.040401500184088945,[],0
+V4,store,store:STORE_010,2,0.5400604999158531,0.03872699989005923,[],0
+V4,store,store:STORE_010,3,0.7967690001241863,0.037957899970933795,[],0
+V4,store_category,sc:STORE_001|Grocery & Food,0,0.5500782998278737,0.03915099985897541,[],0
+V4,store_category,sc:STORE_001|Grocery & Food,1,0.5238688001409173,0.0381436999887228,[],0
+V4,store_category,sc:STORE_001|Grocery & Food,2,0.5789093000348657,0.03796290000900626,[],0
+V4,store_category,sc:STORE_001|Grocery & Food,3,0.5950549999251962,0.03794270008802414,[],0
+V4,store_category,sc:STORE_001|Home & Household,0,0.5557121001183987,0.039543600054457784,[],0
+V4,store_category,sc:STORE_001|Home & Household,1,0.6384624000638723,0.03943399991840124,[],0
+V4,store_category,sc:STORE_001|Home & Household,2,0.602092299843207,0.03783829999156296,[],0
+V4,store_category,sc:STORE_001|Home & Household,3,0.4967910998966545,0.03769720019772649,[],0
+V4,store_category,sc:STORE_001|Toys & Hobbies,0,0.5090689000207931,0.042035399936139584,[],0
+V4,store_category,sc:STORE_001|Toys & Hobbies,1,0.5348050999455154,0.038047000067308545,[],0
+V4,store_category,sc:STORE_001|Toys & Hobbies,2,0.48453769995830953,0.03781759995035827,[],0
+V4,store_category,sc:STORE_001|Toys & Hobbies,3,0.5296710999682546,0.03831720002926886,[],0
+V4,store_category,sc:STORE_002|Grocery & Food,0,0.6731374999508262,0.038749400060623884,[],0
+V4,store_category,sc:STORE_002|Grocery & Food,1,0.6009184999857098,0.03831170010380447,[],0
+V4,store_category,sc:STORE_002|Grocery & Food,2,0.6550204001832753,0.03856160002760589,[],0
+V4,store_category,sc:STORE_002|Grocery & Food,3,0.5739225998986512,0.06722020008601248,[],0
+V4,store_category,sc:STORE_002|Home & Household,0,0.6035427001770586,0.039024499943479896,[],0
+V4,store_category,sc:STORE_002|Home & Household,1,0.6674498000647873,0.037942699855193496,[],0
+V4,store_category,sc:STORE_002|Home & Household,2,0.6426357000600547,0.03839649981819093,[],0
+V4,store_category,sc:STORE_002|Home & Household,3,0.7868164998944849,0.0379572999663651,[],0
+V4,store_category,sc:STORE_002|Toys & Hobbies,0,0.5452373998705298,0.03828039998188615,[],0
+V4,store_category,sc:STORE_002|Toys & Hobbies,1,0.5661149001680315,0.04088909993879497,[],0
+V4,store_category,sc:STORE_002|Toys & Hobbies,2,0.6779232998378575,0.039079800015315413,[],0
+V4,store_category,sc:STORE_002|Toys & Hobbies,3,0.5172538999468088,0.03816470014862716,[],0
+V4,store_category,sc:STORE_003|Grocery & Food,0,0.5331085999496281,0.04063790012151003,[],0
+V4,store_category,sc:STORE_003|Grocery & Food,1,0.4898906999733299,0.03999470011331141,[],0
+V4,store_category,sc:STORE_003|Grocery & Food,2,0.5615892000496387,0.038402900099754333,[],0
+V4,store_category,sc:STORE_003|Grocery & Food,3,0.5455316000152379,0.03907619998790324,[],0
+V4,store_category,sc:STORE_003|Home & Household,0,0.623102700104937,0.03770079999230802,[],0
+V4,store_category,sc:STORE_003|Home & Household,1,0.5670619001612067,0.040018599946051836,[],0
+V4,store_category,sc:STORE_003|Home & Household,2,0.5931756999343634,0.03789459983818233,[],0
+V4,store_category,sc:STORE_003|Home & Household,3,0.592340299859643,0.038530300138518214,[],0
+V4,store_category,sc:STORE_003|Toys & Hobbies,0,0.48877150006592274,0.038456000154837966,[],0
+V4,store_category,sc:STORE_003|Toys & Hobbies,1,0.6980240999255329,0.03809139993973076,[],0
+V4,store_category,sc:STORE_003|Toys & Hobbies,2,0.5658215000294149,0.03928849985823035,[],0
+V4,store_category,sc:STORE_003|Toys & Hobbies,3,0.5375360997859389,0.03763390006497502,[],0
+V4,store_category,sc:STORE_004|Grocery & Food,0,0.47239620005711913,0.03863460011780262,[],0
+V4,store_category,sc:STORE_004|Grocery & Food,1,0.45501839998178184,0.03891590004786849,[],0
+V4,store_category,sc:STORE_004|Grocery & Food,2,0.5782351999077946,0.0385691998526454,[],0
+V4,store_category,sc:STORE_004|Grocery & Food,3,0.5280106000136584,0.03848719992674887,[],0
+V4,store_category,sc:STORE_004|Home & Household,0,0.45791919995099306,0.0423012999817729,[],0
+V4,store_category,sc:STORE_004|Home & Household,1,0.6779452001210302,0.03773840004578233,[],0
+V4,store_category,sc:STORE_004|Home & Household,2,0.5460328999906778,0.038919900078326464,[],0
+V4,store_category,sc:STORE_004|Home & Household,3,0.5545214000158012,0.040413100039586425,[],0
+V4,store_category,sc:STORE_004|Toys & Hobbies,0,0.48465440003201365,0.03990189987234771,[],0
+V4,store_category,sc:STORE_004|Toys & Hobbies,1,0.5664242999628186,0.038117799907922745,[],0
+V4,store_category,sc:STORE_004|Toys & Hobbies,2,0.49462830019183457,0.038333899807184935,[],0
+V4,store_category,sc:STORE_004|Toys & Hobbies,3,0.5587450000457466,0.048533800058066845,[],0
+V4,store_category,sc:STORE_005|Grocery & Food,0,0.7260407998692244,0.04625859996303916,[],0
+V4,store_category,sc:STORE_005|Grocery & Food,1,0.549451099941507,0.039484400069341063,[],0
+V4,store_category,sc:STORE_005|Grocery & Food,2,0.4826390999369323,0.03825629991479218,[],0
+V4,store_category,sc:STORE_005|Grocery & Food,3,0.5436253000516444,0.03918850002810359,[],0
+V4,store_category,sc:STORE_005|Home & Household,0,0.46704400004819036,0.03914709994569421,[],0
+V4,store_category,sc:STORE_005|Home & Household,1,0.49246540013700724,0.03836190002039075,[],0
+V4,store_category,sc:STORE_005|Home & Household,2,0.4469374001491815,0.04118529986590147,[],0
+V4,store_category,sc:STORE_005|Home & Household,3,0.5106892001349479,0.039784399792551994,[],0
+V4,store_category,sc:STORE_005|Toys & Hobbies,0,0.5870808002073318,0.0463058000896126,[],0
+V4,store_category,sc:STORE_005|Toys & Hobbies,1,0.5400417000055313,0.03817469999194145,[],0
+V4,store_category,sc:STORE_005|Toys & Hobbies,2,0.4829302001744509,0.038816999876871705,[],0
+V4,store_category,sc:STORE_005|Toys & Hobbies,3,0.4895204999484122,0.04106000019237399,[],0
+V4,store_category,sc:STORE_006|Grocery & Food,0,0.48689180007204413,0.03919330006465316,[],0
+V4,store_category,sc:STORE_006|Grocery & Food,1,0.5826028999872506,0.038310599979013205,[],0
+V4,store_category,sc:STORE_006|Grocery & Food,2,0.5059585999697447,0.039115000050514936,[],0
+V4,store_category,sc:STORE_006|Grocery & Food,3,0.5230974000878632,0.03827930008992553,[],0
+V4,store_category,sc:STORE_006|Home & Household,0,0.5623159999959171,0.04572789999656379,[],0
+V4,store_category,sc:STORE_006|Home & Household,1,0.5452515000943094,0.03830230003222823,[],0
+V4,store_category,sc:STORE_006|Home & Household,2,0.4430931000970304,0.03807669994421303,[],0
+V4,store_category,sc:STORE_006|Home & Household,3,0.6707424998749048,0.046062499983236194,[],0
+V4,store_category,sc:STORE_006|Toys & Hobbies,0,0.5934915000107139,0.04553630016744137,[],0
+V4,store_category,sc:STORE_006|Toys & Hobbies,1,0.5019999998621643,0.038965499959886074,[],0
+V4,store_category,sc:STORE_006|Toys & Hobbies,2,0.4862244001124054,0.037845700047910213,[],0
+V4,store_category,sc:STORE_006|Toys & Hobbies,3,0.5644574998877943,0.038812699960544705,[],0
+V4,store_category,sc:STORE_007|Grocery & Food,0,0.5280973999761045,0.04645939986221492,[],0
+V4,store_category,sc:STORE_007|Grocery & Food,1,0.5693159000948071,0.038707099854946136,[],0
+V4,store_category,sc:STORE_007|Grocery & Food,2,0.5105808000080287,0.03826980013400316,[],0
+V4,store_category,sc:STORE_007|Grocery & Food,3,0.6809894000180066,0.03840310010127723,[],0
+V4,store_category,sc:STORE_007|Home & Household,0,0.6584860999137163,0.038448199862614274,[],0
+V4,store_category,sc:STORE_007|Home & Household,1,0.49541700002737343,0.04035030002705753,[],0
+V4,store_category,sc:STORE_007|Home & Household,2,0.6037473001051694,0.03828340000472963,[],0
+V4,store_category,sc:STORE_007|Home & Household,3,0.5683313000481576,0.04115310008637607,[],0
+V4,store_category,sc:STORE_007|Toys & Hobbies,0,0.49182250001467764,0.04142890009097755,[],0
+V4,store_category,sc:STORE_007|Toys & Hobbies,1,0.5295695001259446,0.04082680004648864,[],0
+V4,store_category,sc:STORE_007|Toys & Hobbies,2,0.5159734999760985,0.04245520010590553,[],0
+V4,store_category,sc:STORE_007|Toys & Hobbies,3,0.682080099824816,0.040091400034725666,[],0
+V4,store_category,sc:STORE_008|Grocery & Food,0,0.5464600000996143,0.039482299936935306,[],0
+V4,store_category,sc:STORE_008|Grocery & Food,1,0.5407044000457972,0.05120979994535446,[],0
+V4,store_category,sc:STORE_008|Grocery & Food,2,0.56315469997935,0.03935670014470816,[],0
+V4,store_category,sc:STORE_008|Grocery & Food,3,0.616719099925831,0.03869639988988638,[],0
+V4,store_category,sc:STORE_008|Home & Household,0,0.5400630000513047,0.038529699901118875,[],0
+V4,store_category,sc:STORE_008|Home & Household,1,0.5866231999825686,0.0530171999707818,[],0
+V4,store_category,sc:STORE_008|Home & Household,2,0.5099939999636263,0.03967149998061359,[],0
+V4,store_category,sc:STORE_008|Home & Household,3,0.6985963000915945,0.039717899868264794,[],0
+V4,store_category,sc:STORE_008|Toys & Hobbies,0,0.518150300020352,0.03801789996214211,[],0
+V4,store_category,sc:STORE_008|Toys & Hobbies,1,0.581686699995771,0.039151799865067005,[],0
+V4,store_category,sc:STORE_008|Toys & Hobbies,2,0.6983395998831838,0.038764300057664514,[],0
+V4,store_category,sc:STORE_008|Toys & Hobbies,3,0.6834836001507938,0.03815159993246198,[],0
+V4,store_category,sc:STORE_009|Grocery & Food,0,0.49398960010148585,0.040386300068348646,[],0
+V4,store_category,sc:STORE_009|Grocery & Food,1,0.5799423998687416,0.05458379979245365,[],0
+V4,store_category,sc:STORE_009|Grocery & Food,2,0.6828188998624682,0.05237279995344579,[],0
+V4,store_category,sc:STORE_009|Grocery & Food,3,0.5926856000442058,0.042410399997606874,[],0
+V4,store_category,sc:STORE_009|Home & Household,0,0.7070001000538468,0.04139759996905923,[],0
+V4,store_category,sc:STORE_009|Home & Household,1,0.6482214999850839,0.039541200036183,[],0
+V4,store_category,sc:STORE_009|Home & Household,2,0.6086725001223385,0.04689259990118444,[],0
+V4,store_category,sc:STORE_009|Home & Household,3,0.6252617998979986,0.03842629981227219,[],0
+V4,store_category,sc:STORE_009|Toys & Hobbies,0,0.48292590002529323,0.0390433999709785,[],0
+V4,store_category,sc:STORE_009|Toys & Hobbies,1,0.5522572000045329,0.03911920008249581,[],0
+V4,store_category,sc:STORE_009|Toys & Hobbies,2,0.4722711001522839,0.038143200101330876,[],0
+V4,store_category,sc:STORE_009|Toys & Hobbies,3,0.5853706002235413,0.0443356002215296,[],0
+V4,store_category,sc:STORE_010|Grocery & Food,0,0.6357833999209106,0.03826339985243976,[],0
+V4,store_category,sc:STORE_010|Grocery & Food,1,0.6293542999774218,0.04082860006019473,[],0
+V4,store_category,sc:STORE_010|Grocery & Food,2,0.579793400131166,0.0777082999702543,[],0
+V4,store_category,sc:STORE_010|Grocery & Food,3,0.6265102000907063,0.06541999988257885,[],0
+V4,store_category,sc:STORE_010|Home & Household,0,0.5427459001075476,0.03909510001540184,[],0
+V4,store_category,sc:STORE_010|Home & Household,1,0.5456214000005275,0.04044930008240044,[],0
+V4,store_category,sc:STORE_010|Home & Household,2,0.5960708998609334,0.03882979997433722,[],0
+V4,store_category,sc:STORE_010|Home & Household,3,0.6220551000442356,0.03893629997037351,[],0
+V4,store_category,sc:STORE_010|Toys & Hobbies,0,0.48316419986076653,0.03792640008032322,[],0
+V4,store_category,sc:STORE_010|Toys & Hobbies,1,0.47920969990082085,0.03997260006144643,[],0
+V4,store_category,sc:STORE_010|Toys & Hobbies,2,0.5409404002130032,0.03956630011089146,[],0
+V4,store_category,sc:STORE_010|Toys & Hobbies,3,0.5468277998734266,0.03878289996646345,[],0
+V4,total,total,0,0.528947499813512,0.03803220018744469,[],0
+V4,total,total,1,0.616660000057891,0.03806710010394454,[],0
+V4,total,total,2,0.6865672999992967,0.03919599996879697,[],0
+V4,total,total,3,0.5412516999058425,0.037755600176751614,[],0
+V5,category,cat:Grocery & Food,0,0.41033240011893213,0.03679010015912354,[],0
+V5,category,cat:Grocery & Food,1,0.41640430013649166,0.03612940013408661,[],0
+V5,category,cat:Grocery & Food,2,0.4824127000756562,0.03602979984134436,[],0
+V5,category,cat:Grocery & Food,3,0.5882278000935912,0.03704189998097718,[],0
+V5,category,cat:Home & Household,0,0.5360514998901635,0.03636180004104972,[],0
+V5,category,cat:Home & Household,1,0.4984862001147121,0.03663869993761182,[],0
+V5,category,cat:Home & Household,2,0.5276358998380601,0.03596420004032552,[],0
+V5,category,cat:Home & Household,3,0.5395539999008179,0.036064199870452285,[],0
+V5,category,cat:Toys & Hobbies,0,0.4052518999669701,0.037525900173932314,[],0
+V5,category,cat:Toys & Hobbies,1,0.5231374998111278,0.03656479995697737,[],0
+V5,category,cat:Toys & Hobbies,2,0.4950252999551594,0.036577099934220314,[],0
+V5,category,cat:Toys & Hobbies,3,0.45052729989401996,0.036015099845826626,[],0
+V5,store,store:STORE_001,0,0.42314109997823834,0.036788899917155504,[],0
+V5,store,store:STORE_001,1,0.4460780001245439,0.03779049986042082,[],0
+V5,store,store:STORE_001,2,0.47462540003471076,0.039617500035092235,[],0
+V5,store,store:STORE_001,3,0.5297637002076954,0.03615430020727217,[],0
+V5,store,store:STORE_002,0,0.43459109985269606,0.036950800102204084,[],0
+V5,store,store:STORE_002,1,0.46639760001562536,0.03721050010062754,[],0
+V5,store,store:STORE_002,2,0.38407999998889863,0.037128500174731016,[],0
+V5,store,store:STORE_002,3,0.4698464998509735,0.035776699893176556,[],0
+V5,store,store:STORE_003,0,0.43111139978282154,0.03679010015912354,[],0
+V5,store,store:STORE_003,1,0.47989149997010827,0.03588119987398386,[],0
+V5,store,store:STORE_003,2,0.4965772000141442,0.0365323000587523,[],0
+V5,store,store:STORE_003,3,0.5913982999045402,0.0362875999417156,[],0
+V5,store,store:STORE_004,0,0.3698150999844074,0.036932399962097406,[],0
+V5,store,store:STORE_004,1,0.4569992998149246,0.03664899989962578,[],0
+V5,store,store:STORE_004,2,0.4208049001172185,0.03706590016372502,[],0
+V5,store,store:STORE_004,3,0.41770360013470054,0.037634999956935644,[],0
+V5,store,store:STORE_005,0,0.5029783002100885,0.03666639979928732,[],0
+V5,store,store:STORE_005,1,0.4680641999002546,0.03709940006956458,[],0
+V5,store,store:STORE_005,2,0.41943190013989806,0.03646979993209243,[],0
+V5,store,store:STORE_005,3,0.457815800094977,0.038260299945250154,[],0
+V5,store,store:STORE_006,0,0.5378175000660121,0.036104700062423944,[],0
+V5,store,store:STORE_006,1,0.5701926001347601,0.03702629986219108,[],0
+V5,store,store:STORE_006,2,0.6818874999880791,0.036097100004553795,[],0
+V5,store,store:STORE_006,3,0.4829653000924736,0.03849649988114834,[],0
+V5,store,store:STORE_007,0,0.3951466998551041,0.03805510001257062,[],0
+V5,store,store:STORE_007,1,0.3783028998877853,0.037434699945151806,[],0
+V5,store,store:STORE_007,2,0.45468609989620745,0.03606209997087717,[],0
+V5,store,store:STORE_007,3,0.35397200006991625,0.036214500200003386,[],0
+V5,store,store:STORE_008,0,0.4463134999386966,0.03678199998103082,[],0
+V5,store,store:STORE_008,1,0.4094757998827845,0.03686270001344383,[],0
+V5,store,store:STORE_008,2,0.516726499889046,0.03573490004055202,[],0
+V5,store,store:STORE_008,3,0.4120949001517147,0.0365408998914063,[],0
+V5,store,store:STORE_009,0,0.39921740000136197,0.038379000034183264,[],0
+V5,store,store:STORE_009,1,0.4499717000871897,0.03672139998525381,[],0
+V5,store,store:STORE_009,2,0.4399885998573154,0.03655480011366308,[],0
+V5,store,store:STORE_009,3,0.5390914999879897,0.035675100050866604,[],0
+V5,store,store:STORE_010,0,0.36225209990516305,0.036415599985048175,[],0
+V5,store,store:STORE_010,1,0.4259927999228239,0.038902899948880076,[],0
+V5,store,store:STORE_010,2,0.4982988000847399,0.03680399991571903,[],0
+V5,store,store:STORE_010,3,0.4196474999189377,0.03575819986872375,[],0
+V5,store_category,sc:STORE_001|Grocery & Food,0,0.36836170009337366,0.03581650019623339,[],0
+V5,store_category,sc:STORE_001|Grocery & Food,1,0.42744959983974695,0.0358470999635756,[],0
+V5,store_category,sc:STORE_001|Grocery & Food,2,0.46820839983411133,0.03650120017118752,[],0
+V5,store_category,sc:STORE_001|Grocery & Food,3,0.5074038999155164,0.03685840009711683,[],0
+V5,store_category,sc:STORE_001|Home & Household,0,0.43489360017701983,0.03736560000106692,[],0
+V5,store_category,sc:STORE_001|Home & Household,1,0.4089261000044644,0.03595929988659918,[],0
+V5,store_category,sc:STORE_001|Home & Household,2,0.45955790020525455,0.03676819987595081,[],0
+V5,store_category,sc:STORE_001|Home & Household,3,0.4606530999299139,0.03696849988773465,[],0
+V5,store_category,sc:STORE_001|Toys & Hobbies,0,0.4268889999948442,0.035736799938604236,[],0
+V5,store_category,sc:STORE_001|Toys & Hobbies,1,0.38449510000646114,0.03660330013372004,[],0
+V5,store_category,sc:STORE_001|Toys & Hobbies,2,0.4727279001381248,0.037449900060892105,[],0
+V5,store_category,sc:STORE_001|Toys & Hobbies,3,0.42980429995805025,0.03614769992418587,[],0
+V5,store_category,sc:STORE_002|Grocery & Food,0,0.5419167000800371,0.03651369991712272,[],0
+V5,store_category,sc:STORE_002|Grocery & Food,1,0.41738390014506876,0.036511499900370836,[],0
+V5,store_category,sc:STORE_002|Grocery & Food,2,0.4923344999551773,0.038684600032866,[],0
+V5,store_category,sc:STORE_002|Grocery & Food,3,0.5133563000708818,0.037224600091576576,[],0
+V5,store_category,sc:STORE_002|Home & Household,0,0.4475621001329273,0.037506100023165345,[],0
+V5,store_category,sc:STORE_002|Home & Household,1,0.5139299998991191,0.03593769995495677,[],0
+V5,store_category,sc:STORE_002|Home & Household,2,0.4019466999452561,0.036310299998149276,[],0
+V5,store_category,sc:STORE_002|Home & Household,3,0.46157699986360967,0.03792640008032322,[],0
+V5,store_category,sc:STORE_002|Toys & Hobbies,0,0.34933400014415383,0.035867700120434165,[],0
+V5,store_category,sc:STORE_002|Toys & Hobbies,1,0.4805409999098629,0.03625510004349053,[],0
+V5,store_category,sc:STORE_002|Toys & Hobbies,2,0.4844597999472171,0.0363107998855412,[],0
+V5,store_category,sc:STORE_002|Toys & Hobbies,3,0.45280109997838736,0.03670239984057844,[],0
+V5,store_category,sc:STORE_003|Grocery & Food,0,0.3945130000356585,0.03751989989541471,[],0
+V5,store_category,sc:STORE_003|Grocery & Food,1,0.42184279998764396,0.03612579987384379,[],0
+V5,store_category,sc:STORE_003|Grocery & Food,2,0.40789090003818274,0.03791900002397597,[],0
+V5,store_category,sc:STORE_003|Grocery & Food,3,0.5075046999845654,0.03639709996059537,[],0
+V5,store_category,sc:STORE_003|Home & Household,0,0.4593481000047177,0.07064940012060106,[],0
+V5,store_category,sc:STORE_003|Home & Household,1,0.46822480019181967,0.06579319993034005,[],0
+V5,store_category,sc:STORE_003|Home & Household,2,0.48547299997881055,0.03678850014694035,[],0
+V5,store_category,sc:STORE_003|Home & Household,3,0.4398807000834495,0.0361074001993984,[],0
+V5,store_category,sc:STORE_003|Toys & Hobbies,0,0.43070980021730065,0.035689299926161766,[],0
+V5,store_category,sc:STORE_003|Toys & Hobbies,1,0.5510492001194507,0.03717449982650578,[],0
+V5,store_category,sc:STORE_003|Toys & Hobbies,2,0.5103526001330465,0.0371441999450326,[],0
+V5,store_category,sc:STORE_003|Toys & Hobbies,3,0.45407050009816885,0.03639560006558895,[],0
+V5,store_category,sc:STORE_004|Grocery & Food,0,0.377766199875623,0.03681650012731552,[],0
+V5,store_category,sc:STORE_004|Grocery & Food,1,0.424907699925825,0.03703740006312728,[],0
+V5,store_category,sc:STORE_004|Grocery & Food,2,0.37698189984075725,0.0361928001511842,[],0
+V5,store_category,sc:STORE_004|Grocery & Food,3,0.43368280003778636,0.03768340009264648,[],0
+V5,store_category,sc:STORE_004|Home & Household,0,0.35955210006795824,0.03582729981280863,[],0
+V5,store_category,sc:STORE_004|Home & Household,1,0.34545279992744327,0.03762380010448396,[],0
+V5,store_category,sc:STORE_004|Home & Household,2,0.40371420001611114,0.04915930004790425,[],0
+V5,store_category,sc:STORE_004|Home & Household,3,0.408839900046587,0.03603730001486838,[],0
+V5,store_category,sc:STORE_004|Toys & Hobbies,0,0.4176775999367237,0.03751849988475442,[],0
+V5,store_category,sc:STORE_004|Toys & Hobbies,1,0.35695899999700487,0.03655359987169504,[],0
+V5,store_category,sc:STORE_004|Toys & Hobbies,2,0.41302670002914965,0.03700909996405244,[],0
+V5,store_category,sc:STORE_004|Toys & Hobbies,3,0.4328046999871731,0.043272700160741806,[],0
+V5,store_category,sc:STORE_005|Grocery & Food,0,0.46830269997008145,0.03635599999688566,[],0
+V5,store_category,sc:STORE_005|Grocery & Food,1,0.4538527999538928,0.036624299827963114,[],0
+V5,store_category,sc:STORE_005|Grocery & Food,2,0.47810830012895167,0.03593080001883209,[],0
+V5,store_category,sc:STORE_005|Grocery & Food,3,0.45906720007769763,0.04219259996898472,[],0
+V5,store_category,sc:STORE_005|Home & Household,0,0.4261356999631971,0.045044099912047386,[],0
+V5,store_category,sc:STORE_005|Home & Household,1,0.40434259991161525,0.036535900086164474,[],0
+V5,store_category,sc:STORE_005|Home & Household,2,0.4271492001134902,0.03727889992296696,[],0
+V5,store_category,sc:STORE_005|Home & Household,3,0.382065000012517,0.03556940006092191,[],0
+V5,store_category,sc:STORE_005|Toys & Hobbies,0,0.37242039991542697,0.04675300000235438,[],0
+V5,store_category,sc:STORE_005|Toys & Hobbies,1,0.3712147001642734,0.038304900052025914,[],0
+V5,store_category,sc:STORE_005|Toys & Hobbies,2,0.3882043999619782,0.03612420009449124,[],0
+V5,store_category,sc:STORE_005|Toys & Hobbies,3,0.36868459987454116,0.0357425999827683,[],0
+V5,store_category,sc:STORE_006|Grocery & Food,0,0.39961590012535453,0.037139100022614,[],0
+V5,store_category,sc:STORE_006|Grocery & Food,1,0.47214720002375543,0.03764699981547892,[],0
+V5,store_category,sc:STORE_006|Grocery & Food,2,0.43548669992014766,0.03671719995327294,[],0
+V5,store_category,sc:STORE_006|Grocery & Food,3,0.4597585001029074,0.03628989984281361,[],0
+V5,store_category,sc:STORE_006|Home & Household,0,0.4603400998748839,0.03725329996086657,[],0
+V5,store_category,sc:STORE_006|Home & Household,1,0.3968604998663068,0.03656599996611476,[],0
+V5,store_category,sc:STORE_006|Home & Household,2,0.42818439984694123,0.03668919997289777,[],0
+V5,store_category,sc:STORE_006|Home & Household,3,0.5203434999566525,0.036652700044214725,[],0
+V5,store_category,sc:STORE_006|Toys & Hobbies,0,0.36659869994036853,0.03667229996062815,[],0
+V5,store_category,sc:STORE_006|Toys & Hobbies,1,0.4173319998662919,0.0370728000998497,[],0
+V5,store_category,sc:STORE_006|Toys & Hobbies,2,0.3693186000455171,0.03751069982536137,[],0
+V5,store_category,sc:STORE_006|Toys & Hobbies,3,0.44715790008194745,0.03656479995697737,[],0
+V5,store_category,sc:STORE_007|Grocery & Food,0,0.515532499877736,0.03633840009570122,[],0
+V5,store_category,sc:STORE_007|Grocery & Food,1,0.4557181999552995,0.036877499893307686,[],0
+V5,store_category,sc:STORE_007|Grocery & Food,2,0.4958351000677794,0.03728129994124174,[],0
+V5,store_category,sc:STORE_007|Grocery & Food,3,0.510974699864164,0.04475759994238615,[],0
+V5,store_category,sc:STORE_007|Home & Household,0,0.49021540000103414,0.03616539994254708,[],0
+V5,store_category,sc:STORE_007|Home & Household,1,0.41150270006619394,0.036057000048458576,[],0
+V5,store_category,sc:STORE_007|Home & Household,2,0.4434911999851465,0.03593669994734228,[],0
+V5,store_category,sc:STORE_007|Home & Household,3,0.4200357999652624,0.042258899891749024,[],0
+V5,store_category,sc:STORE_007|Toys & Hobbies,0,0.3824000000022352,0.04501249990426004,[],0
+V5,store_category,sc:STORE_007|Toys & Hobbies,1,0.5434598000720143,0.03666329989209771,[],0
+V5,store_category,sc:STORE_007|Toys & Hobbies,2,0.4107621998991817,0.03717439994215965,[],0
+V5,store_category,sc:STORE_007|Toys & Hobbies,3,0.41857450013048947,0.04551229998469353,[],0
+V5,store_category,sc:STORE_008|Grocery & Food,0,0.47028469992801547,0.03826980013400316,[],0
+V5,store_category,sc:STORE_008|Grocery & Food,1,0.44788430002518,0.03604759997688234,[],0
+V5,store_category,sc:STORE_008|Grocery & Food,2,0.44235539995133877,0.03658759989775717,[],0
+V5,store_category,sc:STORE_008|Grocery & Food,3,0.4148374998476356,0.03692879993468523,[],0
+V5,store_category,sc:STORE_008|Home & Household,0,0.4231184001546353,0.04905839986167848,[],0
+V5,store_category,sc:STORE_008|Home & Household,1,0.4230609000660479,0.0360294000711292,[],0
+V5,store_category,sc:STORE_008|Home & Household,2,0.45050309994257987,0.03605810017324984,[],0
+V5,store_category,sc:STORE_008|Home & Household,3,0.4254670001100749,0.03872950002551079,[],0
+V5,store_category,sc:STORE_008|Toys & Hobbies,0,0.34914640011265874,0.044594400096684694,[],0
+V5,store_category,sc:STORE_008|Toys & Hobbies,1,0.39859029999934137,0.03744910005480051,[],0
+V5,store_category,sc:STORE_008|Toys & Hobbies,2,0.39955139998346567,0.04059759993106127,[],0
+V5,store_category,sc:STORE_008|Toys & Hobbies,3,0.46800410002470016,0.036965199979022145,[],0
+V5,store_category,sc:STORE_009|Grocery & Food,0,0.4856300000101328,0.03668330004438758,[],0
+V5,store_category,sc:STORE_009|Grocery & Food,1,0.43962879991158843,0.04647509986534715,[],0
+V5,store_category,sc:STORE_009|Grocery & Food,2,0.500616000033915,0.03726710006594658,[],0
+V5,store_category,sc:STORE_009|Grocery & Food,3,0.49362559989094734,0.03733550012111664,[],0
+V5,store_category,sc:STORE_009|Home & Household,0,0.41786220017820597,0.03813060000538826,[],0
+V5,store_category,sc:STORE_009|Home & Household,1,0.3610204001888633,0.036832999903708696,[],0
+V5,store_category,sc:STORE_009|Home & Household,2,0.38348059984855354,0.036892500007525086,[],0
+V5,store_category,sc:STORE_009|Home & Household,3,0.44592770002782345,0.03715150011703372,[],0
+V5,store_category,sc:STORE_009|Toys & Hobbies,0,0.39721919992007315,0.03669349988922477,[],0
+V5,store_category,sc:STORE_009|Toys & Hobbies,1,0.40291940001770854,0.03630229993723333,[],0
+V5,store_category,sc:STORE_009|Toys & Hobbies,2,0.3741389000788331,0.03719309996813536,[],0
+V5,store_category,sc:STORE_009|Toys & Hobbies,3,0.36955130007117987,0.03767749993130565,[],0
+V5,store_category,sc:STORE_010|Grocery & Food,0,0.5070098999422044,0.044512500055134296,[],0
+V5,store_category,sc:STORE_010|Grocery & Food,1,0.45004030014388263,0.03744060010649264,[],0
+V5,store_category,sc:STORE_010|Grocery & Food,2,0.5440553000662476,0.03634069999679923,[],0
+V5,store_category,sc:STORE_010|Grocery & Food,3,0.4309122001286596,0.03635250008665025,[],0
+V5,store_category,sc:STORE_010|Home & Household,0,0.41585609992034733,0.03631730005145073,[],0
+V5,store_category,sc:STORE_010|Home & Household,1,0.46528280014172196,0.03632159996777773,[],0
+V5,store_category,sc:STORE_010|Home & Household,2,0.48468790017068386,0.03599249990656972,[],0
+V5,store_category,sc:STORE_010|Home & Household,3,0.4400706000160426,0.035981399938464165,[],0
+V5,store_category,sc:STORE_010|Toys & Hobbies,0,0.3642771001905203,0.04767809994518757,[],0
+V5,store_category,sc:STORE_010|Toys & Hobbies,1,0.41972870007157326,0.036477799993008375,[],0
+V5,store_category,sc:STORE_010|Toys & Hobbies,2,0.414486899971962,0.036019699880853295,[],0
+V5,store_category,sc:STORE_010|Toys & Hobbies,3,0.3712231998797506,0.035918999928981066,[],0
+V5,total,total,0,0.4678895999677479,0.03627569996751845,[],0
+V5,total,total,1,0.48641290003433824,0.036144400015473366,[],0
+V5,total,total,2,0.4718253999017179,0.06380150001496077,[],0
+V5,total,total,3,0.46931729977950454,0.06470450013875961,[],0
+V6,category,cat:Grocery & Food,0,0.6136602000333369,0.04152809991501272,[],0
+V6,category,cat:Grocery & Food,1,0.6371282001491636,0.04629649990238249,[],0
+V6,category,cat:Grocery & Food,2,0.6164933000691235,0.039479299914091825,[],0
+V6,category,cat:Grocery & Food,3,0.9770043001044542,0.04009909997694194,[],0
+V6,category,cat:Home & Household,0,0.6835870000068098,0.04781419993378222,[],0
+V6,category,cat:Home & Household,1,0.7024854000192136,0.03924840013496578,[],0
+V6,category,cat:Home & Household,2,0.6891048999968916,0.03828549990430474,[],0
+V6,category,cat:Home & Household,3,0.5555064000654966,0.03799890005029738,[],0
+V6,category,cat:Toys & Hobbies,0,0.5826349998824298,0.03849659999832511,[],0
+V6,category,cat:Toys & Hobbies,1,0.7830237001180649,0.04335989989340305,[],0
+V6,category,cat:Toys & Hobbies,2,0.54492749995552,0.03954220004379749,[],0
+V6,category,cat:Toys & Hobbies,3,0.6133936999831349,0.038860099855810404,[],0
+V6,store,store:STORE_001,0,0.5326288000214845,0.03965399996377528,[],0
+V6,store,store:STORE_001,1,0.5459946999326348,0.04646000009961426,[],0
+V6,store,store:STORE_001,2,0.6563349000643939,0.03924459987320006,[],0
+V6,store,store:STORE_001,3,0.5731259998865426,0.03769390005618334,[],0
+V6,store,store:STORE_002,0,0.5683368002064526,0.03828889993019402,[],0
+V6,store,store:STORE_002,1,0.6379189998842776,0.038960100151598454,[],0
+V6,store,store:STORE_002,2,0.588030599988997,0.04598989989608526,[],0
+V6,store,store:STORE_002,3,0.5337962999474257,0.039085700176656246,[],0
+V6,store,store:STORE_003,0,0.47369250003248453,0.039172699907794595,[],0
+V6,store,store:STORE_003,1,0.4722104000393301,0.038584700087085366,[],0
+V6,store,store:STORE_003,2,0.5205442998558283,0.04993620002642274,[],0
+V6,store,store:STORE_003,3,0.48634830000810325,0.03788869990967214,[],0
+V6,store,store:STORE_004,0,0.49422110011801124,0.03767430013976991,[],0
+V6,store,store:STORE_004,1,0.5568158000241965,0.03872169996611774,[],0
+V6,store,store:STORE_004,2,0.5857637000735849,0.04152359999716282,[],0
+V6,store,store:STORE_004,3,0.44512109993956983,0.039698800072073936,[],0
+V6,store,store:STORE_005,0,0.5121118000242859,0.03785489988513291,[],0
+V6,store,store:STORE_005,1,0.6356046998407692,0.045650099869817495,[],0
+V6,store,store:STORE_005,2,0.5807036000769585,0.038090100046247244,[],0
+V6,store,store:STORE_005,3,0.6157434999477118,0.03790999995544553,[],0
+V6,store,store:STORE_006,0,0.5176107999868691,0.037380099995061755,[],0
+V6,store,store:STORE_006,1,0.7033776000607759,0.03776900004595518,[],0
+V6,store,store:STORE_006,2,0.6133852999191731,0.038805900141596794,[],0
+V6,store,store:STORE_006,3,0.6334655999671668,0.03780609997920692,[],0
+V6,store,store:STORE_007,0,0.4785684000235051,0.03806399996392429,[],0
+V6,store,store:STORE_007,1,0.5340060000307858,0.03805950004607439,[],0
+V6,store,store:STORE_007,2,0.5155843000393361,0.03776909993030131,[],0
+V6,store,store:STORE_007,3,0.5236247000284493,0.0379294001031667,[],0
+V6,store,store:STORE_008,0,0.49423139984719455,0.03838300006464124,[],0
+V6,store,store:STORE_008,1,0.49088499997742474,0.038660400081425905,[],0
+V6,store,store:STORE_008,2,0.4921899000182748,0.038713800022378564,[],0
+V6,store,store:STORE_008,3,0.5657058998476714,0.03831409988924861,[],0
+V6,store,store:STORE_009,0,0.5534900999628007,0.03980119992047548,[],0
+V6,store,store:STORE_009,1,0.5363713998813182,0.0385404999833554,[],0
+V6,store,store:STORE_009,2,0.5494558000937104,0.03980629984289408,[],0
+V6,store,store:STORE_009,3,0.5257153001148254,0.038635200122371316,[],0
+V6,store,store:STORE_010,0,0.6263831001706421,0.04115730011835694,[],0
+V6,store,store:STORE_010,1,0.6100069999229163,0.03856749995611608,[],0
+V6,store,store:STORE_010,2,0.504858799977228,0.03845230001024902,[],0
+V6,store,store:STORE_010,3,0.5676114000380039,0.040990700013935566,[],0
+V6,store_category,sc:STORE_001|Grocery & Food,0,0.4813200000207871,0.04896659986115992,[],0
+V6,store_category,sc:STORE_001|Grocery & Food,1,0.48097330005839467,0.039905300131067634,[],0
+V6,store_category,sc:STORE_001|Grocery & Food,2,0.6076820001471788,0.038247100077569485,[],0
+V6,store_category,sc:STORE_001|Grocery & Food,3,0.5784446999896318,0.040059100138023496,[],0
+V6,store_category,sc:STORE_001|Home & Household,0,0.5530354999937117,0.04700969997793436,[],0
+V6,store_category,sc:STORE_001|Home & Household,1,0.6237703000660986,0.03892179997637868,[],0
+V6,store_category,sc:STORE_001|Home & Household,2,0.4892386000137776,0.037735600024461746,[],0
+V6,store_category,sc:STORE_001|Home & Household,3,0.5449250999372452,0.0467117999214679,[],0
+V6,store_category,sc:STORE_001|Toys & Hobbies,0,0.5376134000252932,0.04744410002604127,[],0
+V6,store_category,sc:STORE_001|Toys & Hobbies,1,0.5502657999750227,0.04082949995063245,[],0
+V6,store_category,sc:STORE_001|Toys & Hobbies,2,0.4689294998534024,0.04010860016569495,[],0
+V6,store_category,sc:STORE_001|Toys & Hobbies,3,0.4894563998095691,0.03888199990615249,[],0
+V6,store_category,sc:STORE_002|Grocery & Food,0,0.6055414997972548,0.0392771998886019,[],0
+V6,store_category,sc:STORE_002|Grocery & Food,1,0.5668790000490844,0.03799169999547303,[],0
+V6,store_category,sc:STORE_002|Grocery & Food,2,0.5939897999633104,0.03871600003913045,[],0
+V6,store_category,sc:STORE_002|Grocery & Food,3,0.5687282998114824,0.03907470009289682,[],0
+V6,store_category,sc:STORE_002|Home & Household,0,0.4919940000399947,0.03914499981328845,[],0
+V6,store_category,sc:STORE_002|Home & Household,1,0.46529339998960495,0.03836419992148876,[],0
+V6,store_category,sc:STORE_002|Home & Household,2,0.4902155001182109,0.03809060016646981,[],0
+V6,store_category,sc:STORE_002|Home & Household,3,0.5436580001842231,0.04838910000398755,[],0
+V6,store_category,sc:STORE_002|Toys & Hobbies,0,0.42161220009438694,0.0403787000104785,[],0
+V6,store_category,sc:STORE_002|Toys & Hobbies,1,0.45395280001685023,0.04023210005834699,[],0
+V6,store_category,sc:STORE_002|Toys & Hobbies,2,0.4685180000960827,0.038572699995711446,[],0
+V6,store_category,sc:STORE_002|Toys & Hobbies,3,0.49994340003468096,0.03946370002813637,[],0
+V6,store_category,sc:STORE_003|Grocery & Food,0,0.5312948001082987,0.045856500044465065,[],0
+V6,store_category,sc:STORE_003|Grocery & Food,1,0.5773308000061661,0.03793579991906881,[],0
+V6,store_category,sc:STORE_003|Grocery & Food,2,0.5442629000172019,0.0390192000195384,[],0
+V6,store_category,sc:STORE_003|Grocery & Food,3,0.46732899989001453,0.038648700108751655,[],0
+V6,store_category,sc:STORE_003|Home & Household,0,0.6400693000759929,0.038523699855431914,[],0
+V6,store_category,sc:STORE_003|Home & Household,1,0.594675799831748,0.037990499986335635,[],0
+V6,store_category,sc:STORE_003|Home & Household,2,0.647784800035879,0.03794369986280799,[],0
+V6,store_category,sc:STORE_003|Home & Household,3,0.7891338998451829,0.03839859995059669,[],0
+V6,store_category,sc:STORE_003|Toys & Hobbies,0,0.5281573999673128,0.038845299975946546,[],0
+V6,store_category,sc:STORE_003|Toys & Hobbies,1,0.5653409999795258,0.03816940006799996,[],0
+V6,store_category,sc:STORE_003|Toys & Hobbies,2,0.5200687998440117,0.038843899965286255,[],0
+V6,store_category,sc:STORE_003|Toys & Hobbies,3,0.4820391999091953,0.03848859993740916,[],0
+V6,store_category,sc:STORE_004|Grocery & Food,0,0.5431719999760389,0.039372799918055534,[],0
+V6,store_category,sc:STORE_004|Grocery & Food,1,0.5413007999304682,0.037791899871081114,[],0
+V6,store_category,sc:STORE_004|Grocery & Food,2,0.4512563000898808,0.03931549983099103,[],0
+V6,store_category,sc:STORE_004|Grocery & Food,3,0.5400896999053657,0.04076729994267225,[],0
+V6,store_category,sc:STORE_004|Home & Household,0,0.4694840000011027,0.06983179994858801,[],0
+V6,store_category,sc:STORE_004|Home & Household,1,0.5890256001148373,0.04020700021646917,[],0
+V6,store_category,sc:STORE_004|Home & Household,2,0.49093319987878203,0.07035799999721348,[],0
+V6,store_category,sc:STORE_004|Home & Household,3,0.4827618000563234,0.03907539998181164,[],0
+V6,store_category,sc:STORE_004|Toys & Hobbies,0,0.42579160002060235,0.03872569999657571,[],0
+V6,store_category,sc:STORE_004|Toys & Hobbies,1,0.4649320999160409,0.03836019989103079,[],0
+V6,store_category,sc:STORE_004|Toys & Hobbies,2,0.5034971998538822,0.03793199989013374,[],0
+V6,store_category,sc:STORE_004|Toys & Hobbies,3,0.5611080001108348,0.038594899931922555,[],0
+V6,store_category,sc:STORE_005|Grocery & Food,0,0.5253370001446456,0.039172699907794595,[],0
+V6,store_category,sc:STORE_005|Grocery & Food,1,0.5254585999064147,0.0395219000056386,[],0
+V6,store_category,sc:STORE_005|Grocery & Food,2,0.49952380009926856,0.03816520003601909,[],0
+V6,store_category,sc:STORE_005|Grocery & Food,3,0.591374000068754,0.037985000060871243,[],0
+V6,store_category,sc:STORE_005|Home & Household,0,0.513619199860841,0.03811719990335405,[],0
+V6,store_category,sc:STORE_005|Home & Household,1,0.5124191001523286,0.03790230001322925,[],0
+V6,store_category,sc:STORE_005|Home & Household,2,0.5178604000248015,0.038505300180986524,[],0
+V6,store_category,sc:STORE_005|Home & Household,3,0.494524999987334,0.03835009993053973,[],0
+V6,store_category,sc:STORE_005|Toys & Hobbies,0,0.4543151999823749,0.03821530006825924,[],0
+V6,store_category,sc:STORE_005|Toys & Hobbies,1,0.4648251000326127,0.039883599849417806,[],0
+V6,store_category,sc:STORE_005|Toys & Hobbies,2,0.4455712998751551,0.03777110017836094,[],0
+V6,store_category,sc:STORE_005|Toys & Hobbies,3,0.5197846998926252,0.038337600184604526,[],0
+V6,store_category,sc:STORE_006|Grocery & Food,0,0.5644334000535309,0.04612830001860857,[],0
+V6,store_category,sc:STORE_006|Grocery & Food,1,0.5055368000175804,0.03795120003633201,[],0
+V6,store_category,sc:STORE_006|Grocery & Food,2,0.5527286999858916,0.04006869997829199,[],0
+V6,store_category,sc:STORE_006|Grocery & Food,3,0.6701810001395643,0.03792879986576736,[],0
+V6,store_category,sc:STORE_006|Home & Household,0,0.5729529999662191,0.03919259994290769,[],0
+V6,store_category,sc:STORE_006|Home & Household,1,0.4660681998357177,0.038724400103092194,[],0
+V6,store_category,sc:STORE_006|Home & Household,2,0.5392215000465512,0.038959800032898784,[],0
+V6,store_category,sc:STORE_006|Home & Household,3,0.618210099870339,0.041066500125452876,[],0
+V6,store_category,sc:STORE_006|Toys & Hobbies,0,0.48898419993929565,0.04197000013664365,[],0
+V6,store_category,sc:STORE_006|Toys & Hobbies,1,0.4839859001804143,0.03809570008888841,[],0
+V6,store_category,sc:STORE_006|Toys & Hobbies,2,0.49919969984330237,0.038017099956050515,[],0
+V6,store_category,sc:STORE_006|Toys & Hobbies,3,0.47663539997301996,0.03812779998406768,[],0
+V6,store_category,sc:STORE_007|Grocery & Food,0,0.49116920004598796,0.03796049999073148,[],0
+V6,store_category,sc:STORE_007|Grocery & Food,1,0.5238677999004722,0.038777400040999055,[],0
+V6,store_category,sc:STORE_007|Grocery & Food,2,0.6442728000693023,0.04857719992287457,[],0
+V6,store_category,sc:STORE_007|Grocery & Food,3,0.5328235998749733,0.03973939991556108,[],0
+V6,store_category,sc:STORE_007|Home & Household,0,0.6239459998905659,0.03757799998857081,[],0
+V6,store_category,sc:STORE_007|Home & Household,1,0.4826632998883724,0.03795510018244386,[],0
+V6,store_category,sc:STORE_007|Home & Household,2,0.4360634998884052,0.039427699986845255,[],0
+V6,store_category,sc:STORE_007|Home & Household,3,0.5252332000527531,0.03819829993881285,[],0
+V6,store_category,sc:STORE_007|Toys & Hobbies,0,0.533175699878484,0.037636700086295605,[],0
+V6,store_category,sc:STORE_007|Toys & Hobbies,1,0.47536449995823205,0.03962980001233518,[],0
+V6,store_category,sc:STORE_007|Toys & Hobbies,2,0.44617590005509555,0.04514539986848831,[],0
+V6,store_category,sc:STORE_007|Toys & Hobbies,3,0.5011285999789834,0.03841100004501641,[],0
+V6,store_category,sc:STORE_008|Grocery & Food,0,0.4806448998861015,0.03883889992721379,[],0
+V6,store_category,sc:STORE_008|Grocery & Food,1,0.4887159999925643,0.03864419995807111,[],0
+V6,store_category,sc:STORE_008|Grocery & Food,2,0.48455310007557273,0.047764800023287535,[],0
+V6,store_category,sc:STORE_008|Grocery & Food,3,0.5464576999656856,0.03824290004558861,[],0
+V6,store_category,sc:STORE_008|Home & Household,0,0.4730549000669271,0.0393548000138253,[],0
+V6,store_category,sc:STORE_008|Home & Household,1,0.4675433000084013,0.03876169980503619,[],0
+V6,store_category,sc:STORE_008|Home & Household,2,0.4991712998598814,0.04341910011135042,[],0
+V6,store_category,sc:STORE_008|Home & Household,3,0.5079591001849622,0.038676399970427155,[],0
+V6,store_category,sc:STORE_008|Toys & Hobbies,0,0.46109210001304746,0.03845089999958873,[],0
+V6,store_category,sc:STORE_008|Toys & Hobbies,1,0.4728614999912679,0.039068799931555986,[],0
+V6,store_category,sc:STORE_008|Toys & Hobbies,2,0.44348719995468855,0.038137299939990044,[],0
+V6,store_category,sc:STORE_008|Toys & Hobbies,3,0.5042963000014424,0.03760479995980859,[],0
+V6,store_category,sc:STORE_009|Grocery & Food,0,0.45942359999753535,0.0379103000741452,[],0
+V6,store_category,sc:STORE_009|Grocery & Food,1,0.48018530011177063,0.03835120005533099,[],0
+V6,store_category,sc:STORE_009|Grocery & Food,2,0.5440171000082046,0.038922700099647045,[],0
+V6,store_category,sc:STORE_009|Grocery & Food,3,0.5557271998841316,0.03806479997001588,[],0
+V6,store_category,sc:STORE_009|Home & Household,0,0.48507459997199476,0.03842210001312196,[],0
+V6,store_category,sc:STORE_009|Home & Household,1,0.4819759000092745,0.03776050009764731,[],0
+V6,store_category,sc:STORE_009|Home & Household,2,0.5710499999113381,0.03985509998165071,[],0
+V6,store_category,sc:STORE_009|Home & Household,3,0.6195775999221951,0.03754280018620193,[],0
+V6,store_category,sc:STORE_009|Toys & Hobbies,0,0.4733800000976771,0.038749400060623884,[],0
+V6,store_category,sc:STORE_009|Toys & Hobbies,1,0.4373282000888139,0.038489799946546555,[],0
+V6,store_category,sc:STORE_009|Toys & Hobbies,2,0.43373909988440573,0.03831269987858832,[],0
+V6,store_category,sc:STORE_009|Toys & Hobbies,3,0.4673207998275757,0.03810830018483102,[],0
+V6,store_category,sc:STORE_010|Grocery & Food,0,0.557469799881801,0.03895179997198284,[],0
+V6,store_category,sc:STORE_010|Grocery & Food,1,0.4874110999517143,0.03869009995833039,[],0
+V6,store_category,sc:STORE_010|Grocery & Food,2,0.4910641999449581,0.038316299906000495,[],0
+V6,store_category,sc:STORE_010|Grocery & Food,3,0.6522492000367492,0.03798709996044636,[],0
+V6,store_category,sc:STORE_010|Home & Household,0,0.49466439988464117,0.045767299830913544,[],0
+V6,store_category,sc:STORE_010|Home & Household,1,0.4842910000588745,0.03887309995479882,[],0
+V6,store_category,sc:STORE_010|Home & Household,2,0.49932929989881814,0.03949079988524318,[],0
+V6,store_category,sc:STORE_010|Home & Household,3,0.5349206000100821,0.046622099820524454,[],0
+V6,store_category,sc:STORE_010|Toys & Hobbies,0,0.41947750002145767,0.038848600117489696,[],0
+V6,store_category,sc:STORE_010|Toys & Hobbies,1,0.44097570003941655,0.03872509999200702,[],0
+V6,store_category,sc:STORE_010|Toys & Hobbies,2,0.4276541001163423,0.03807400004006922,[],0
+V6,store_category,sc:STORE_010|Toys & Hobbies,3,0.44834610004909337,0.04022259986959398,[],0
+V6,total,total,0,0.618546900106594,0.040976200019940734,[],0
+V6,total,total,1,0.7173773001413792,0.03795369993895292,[],0
+V6,total,total,2,0.6363276999909431,0.03895429987460375,[],0
+V6,total,total,3,0.6417714999988675,0.040910599986091256,[],0
+V7,category,cat:Grocery & Food,0,0.5314103001728654,0.039002500008791685,[],0
+V7,category,cat:Grocery & Food,1,0.545661399839446,0.03823859989643097,[],0
+V7,category,cat:Grocery & Food,2,0.7049140001181513,0.04115290008485317,[],0
+V7,category,cat:Grocery & Food,3,0.6638563999440521,0.040910000214353204,[],0
+V7,category,cat:Home & Household,0,0.5417905000504106,0.039059100206941366,[],0
+V7,category,cat:Home & Household,1,0.5239927000366151,0.04397849994711578,[],0
+V7,category,cat:Home & Household,2,0.6376573999878019,0.03830120014026761,[],0
+V7,category,cat:Home & Household,3,0.6128777998965234,0.03966349991969764,[],0
+V7,category,cat:Toys & Hobbies,0,0.5434786998666823,0.038223700132220984,[],0
+V7,category,cat:Toys & Hobbies,1,0.6024261999409646,0.07570210006088018,[],0
+V7,category,cat:Toys & Hobbies,2,0.5925225000828505,0.046342300018295646,[],0
+V7,category,cat:Toys & Hobbies,3,0.6166508998721838,0.039713499834761024,[],0
+V7,store,store:STORE_001,0,0.5257774000056088,0.06794999982230365,[],0
+V7,store,store:STORE_001,1,0.532268299954012,0.0387277000118047,[],0
+V7,store,store:STORE_001,2,0.5735367001034319,0.03808430000208318,[],0
+V7,store,store:STORE_001,3,0.6381499001290649,0.03936090017668903,[],0
+V7,store,store:STORE_002,0,0.6417521999683231,0.037975900107994676,[],0
+V7,store,store:STORE_002,1,0.7943178999703377,0.038015399826690555,[],0
+V7,store,store:STORE_002,2,0.626149200135842,0.03842410002835095,[],0
+V7,store,store:STORE_002,3,0.6010706000961363,0.041650200029835105,[],0
+V7,store,store:STORE_003,0,0.5010563998948783,0.04134969995357096,[],0
+V7,store,store:STORE_003,1,0.5541858999058604,0.03759959992021322,[],0
+V7,store,store:STORE_003,2,0.49139149999246,0.038123299833387136,[],0
+V7,store,store:STORE_003,3,0.6662011998705566,0.04660299979150295,[],0
+V7,store,store:STORE_004,0,0.5942828999832273,0.03885220014490187,[],0
+V7,store,store:STORE_004,1,0.5206970998551697,0.03912599990144372,[],0
+V7,store,store:STORE_004,2,0.5141109998803586,0.03798520006239414,[],0
+V7,store,store:STORE_004,3,0.5664639000315219,0.04669680004008114,[],0
+V7,store,store:STORE_005,0,0.4998751000966877,0.03879160014912486,[],0
+V7,store,store:STORE_005,1,0.47711739991791546,0.038085500011220574,[],0
+V7,store,store:STORE_005,2,0.519459499977529,0.0387079999782145,[],0
+V7,store,store:STORE_005,3,0.7100629000924528,0.04434760008007288,[],0
+V7,store,store:STORE_006,0,0.6210270998999476,0.04722269997000694,[],0
+V7,store,store:STORE_006,1,0.5663352999836206,0.038373899878934026,[],0
+V7,store,store:STORE_006,2,0.6565040999557823,0.038743300130590796,[],0
+V7,store,store:STORE_006,3,0.6975334999151528,0.03775270003825426,[],0
+V7,store,store:STORE_007,0,0.5861623000819236,0.037798200035467744,[],0
+V7,store,store:STORE_007,1,0.4983514999039471,0.03782409988343716,[],0
+V7,store,store:STORE_007,2,0.48782349983230233,0.038687799824401736,[],0
+V7,store,store:STORE_007,3,0.5137922000139952,0.03976299986243248,[],0
+V7,store,store:STORE_008,0,0.4434766999911517,0.038597699953243136,[],0
+V7,store,store:STORE_008,1,0.47174020018428564,0.03804979985579848,[],0
+V7,store,store:STORE_008,2,0.45922980015166104,0.0389145000372082,[],0
+V7,store,store:STORE_008,3,0.4978392000775784,0.04001219989731908,[],0
+V7,store,store:STORE_009,0,0.570647899992764,0.0392732999753207,[],0
+V7,store,store:STORE_009,1,0.5286552999168634,0.03810240002349019,[],0
+V7,store,store:STORE_009,2,0.49040429992601275,0.03818370006047189,[],0
+V7,store,store:STORE_009,3,0.6833130999002606,0.038140600081533194,[],0
+V7,store,store:STORE_010,0,0.5247555999085307,0.03904059994965792,[],0
+V7,store,store:STORE_010,1,0.605576700065285,0.03819849994033575,[],0
+V7,store,store:STORE_010,2,0.5749369999393821,0.039320899872109294,[],0
+V7,store,store:STORE_010,3,0.5651999001856893,0.037679099943488836,[],0
+V7,store_category,sc:STORE_001|Grocery & Food,0,0.5926092001609504,0.03766390006057918,[],0
+V7,store_category,sc:STORE_001|Grocery & Food,1,0.5809320001862943,0.04032190004363656,[],0
+V7,store_category,sc:STORE_001|Grocery & Food,2,0.5534290999639779,0.04227920016273856,[],0
+V7,store_category,sc:STORE_001|Grocery & Food,3,0.6782718000467867,0.03978220000863075,[],0
+V7,store_category,sc:STORE_001|Home & Household,0,0.4684959000442177,0.03825069987215102,[],0
+V7,store_category,sc:STORE_001|Home & Household,1,0.5721447998657823,0.039396699983626604,[],0
+V7,store_category,sc:STORE_001|Home & Household,2,0.5565773998387158,0.038233499974012375,[],0
+V7,store_category,sc:STORE_001|Home & Household,3,0.50094940001145,0.037740099942311645,[],0
+V7,store_category,sc:STORE_001|Toys & Hobbies,0,0.5628297999501228,0.03857390000484884,[],0
+V7,store_category,sc:STORE_001|Toys & Hobbies,1,0.43495930009521544,0.03986499994061887,[],0
+V7,store_category,sc:STORE_001|Toys & Hobbies,2,0.5093020999338478,0.038524200208485126,[],0
+V7,store_category,sc:STORE_001|Toys & Hobbies,3,0.5961509000044316,0.03835499985143542,[],0
+V7,store_category,sc:STORE_002|Grocery & Food,0,0.5190457999706268,0.0396656000521034,[],0
+V7,store_category,sc:STORE_002|Grocery & Food,1,0.6317411998752505,0.03797900001518428,[],0
+V7,store_category,sc:STORE_002|Grocery & Food,2,0.6671998999081552,0.03818339994177222,[],0
+V7,store_category,sc:STORE_002|Grocery & Food,3,0.48773199995048344,0.037901900010183454,[],0
+V7,store_category,sc:STORE_002|Home & Household,0,0.4610019000247121,0.03742820001207292,[],0
+V7,store_category,sc:STORE_002|Home & Household,1,0.5925255999900401,0.038431900087744,[],0
+V7,store_category,sc:STORE_002|Home & Household,2,0.521756500005722,0.03968179994262755,[],0
+V7,store_category,sc:STORE_002|Home & Household,3,0.7322229000274092,0.03774959989823401,[],0
+V7,store_category,sc:STORE_002|Toys & Hobbies,0,0.5117114998865873,0.03801020001992583,[],0
+V7,store_category,sc:STORE_002|Toys & Hobbies,1,0.44372709980234504,0.038150900043547153,[],0
+V7,store_category,sc:STORE_002|Toys & Hobbies,2,0.5174368999432772,0.03833350003696978,[],0
+V7,store_category,sc:STORE_002|Toys & Hobbies,3,0.5895142999943346,0.03780719987116754,[],0
+V7,store_category,sc:STORE_003|Grocery & Food,0,0.6909596000332385,0.04098860011436045,[],0
+V7,store_category,sc:STORE_003|Grocery & Food,1,0.5928356999065727,0.0388332000002265,[],0
+V7,store_category,sc:STORE_003|Grocery & Food,2,0.5003857999108732,0.03778990008868277,[],0
+V7,store_category,sc:STORE_003|Grocery & Food,3,0.4778337001334876,0.03792680008336902,[],0
+V7,store_category,sc:STORE_003|Home & Household,0,0.5555533000733703,0.03980579995550215,[],0
+V7,store_category,sc:STORE_003|Home & Household,1,0.5185881999786943,0.03977690008468926,[],0
+V7,store_category,sc:STORE_003|Home & Household,2,0.5618217999581248,0.03910890012048185,[],0
+V7,store_category,sc:STORE_003|Home & Household,3,0.5314470001030713,0.038199199829250574,[],0
+V7,store_category,sc:STORE_003|Toys & Hobbies,0,0.45176660013385117,0.03963350015692413,[],0
+V7,store_category,sc:STORE_003|Toys & Hobbies,1,0.5041686999611557,0.03825469990260899,[],0
+V7,store_category,sc:STORE_003|Toys & Hobbies,2,0.5303965001367033,0.039265899918973446,[],0
+V7,store_category,sc:STORE_003|Toys & Hobbies,3,0.5798488999716938,0.03798720007762313,[],0
+V7,store_category,sc:STORE_004|Grocery & Food,0,0.4591433999594301,0.04003629996441305,[],0
+V7,store_category,sc:STORE_004|Grocery & Food,1,0.5335105999838561,0.0392537999432534,[],0
+V7,store_category,sc:STORE_004|Grocery & Food,2,0.5045096999965608,0.03785399999469519,[],0
+V7,store_category,sc:STORE_004|Grocery & Food,3,0.5542099000886083,0.0389224998652935,[],0
+V7,store_category,sc:STORE_004|Home & Household,0,0.4969667000696063,0.04052469995804131,[],0
+V7,store_category,sc:STORE_004|Home & Household,1,0.5232057999819517,0.038174199871718884,[],0
+V7,store_category,sc:STORE_004|Home & Household,2,0.43825770006515086,0.0382487999740988,[],0
+V7,store_category,sc:STORE_004|Home & Household,3,0.4691828000359237,0.03826820012181997,[],0
+V7,store_category,sc:STORE_004|Toys & Hobbies,0,0.47821420012041926,0.037850999971851707,[],0
+V7,store_category,sc:STORE_004|Toys & Hobbies,1,0.4482966000214219,0.03771330020390451,[],0
+V7,store_category,sc:STORE_004|Toys & Hobbies,2,0.5171774001792073,0.038471799809485674,[],0
+V7,store_category,sc:STORE_004|Toys & Hobbies,3,0.5479956001508981,0.04217369994148612,[],0
+V7,store_category,sc:STORE_005|Grocery & Food,0,0.5241833000909537,0.0436681997962296,[],0
+V7,store_category,sc:STORE_005|Grocery & Food,1,0.5058138999156654,0.04032750008627772,[],0
+V7,store_category,sc:STORE_005|Grocery & Food,2,0.5551374000497162,0.04688820010051131,[],0
+V7,store_category,sc:STORE_005|Grocery & Food,3,0.617692600004375,0.03807810018770397,[],0
+V7,store_category,sc:STORE_005|Home & Household,0,0.5426833000965416,0.08164960006251931,[],0
+V7,store_category,sc:STORE_005|Home & Household,1,0.491816199850291,0.07250310014933348,[],0
+V7,store_category,sc:STORE_005|Home & Household,2,0.5280853000003844,0.03945369995199144,[],0
+V7,store_category,sc:STORE_005|Home & Household,3,0.451585799921304,0.038308699848130345,[],0
+V7,store_category,sc:STORE_005|Toys & Hobbies,0,0.42839049990288913,0.0484676999039948,[],0
+V7,store_category,sc:STORE_005|Toys & Hobbies,1,0.4703194999601692,0.038371700095012784,[],0
+V7,store_category,sc:STORE_005|Toys & Hobbies,2,0.4345454000867903,0.03885490004904568,[],0
+V7,store_category,sc:STORE_005|Toys & Hobbies,3,0.44075759989209473,0.03771850001066923,[],0
+V7,store_category,sc:STORE_006|Grocery & Food,0,0.5163062000647187,0.037961099995300174,[],0
+V7,store_category,sc:STORE_006|Grocery & Food,1,0.6204818999394774,0.03790070000104606,[],0
+V7,store_category,sc:STORE_006|Grocery & Food,2,0.5418589999899268,0.03871420002542436,[],0
+V7,store_category,sc:STORE_006|Grocery & Food,3,0.5540994999464601,0.03849749988876283,[],0
+V7,store_category,sc:STORE_006|Home & Household,0,0.5529284998774529,0.050093499943614006,[],0
+V7,store_category,sc:STORE_006|Home & Household,1,0.5915433000773191,0.038046899950131774,[],0
+V7,store_category,sc:STORE_006|Home & Household,2,0.5474283997900784,0.03854380012489855,[],0
+V7,store_category,sc:STORE_006|Home & Household,3,0.5795456999912858,0.04925570008344948,[],0
+V7,store_category,sc:STORE_006|Toys & Hobbies,0,0.4619384000543505,0.05224660015664995,[],0
+V7,store_category,sc:STORE_006|Toys & Hobbies,1,0.41477850009687245,0.03792789997532964,[],0
+V7,store_category,sc:STORE_006|Toys & Hobbies,2,0.5362787998747081,0.03870969987474382,[],0
+V7,store_category,sc:STORE_006|Toys & Hobbies,3,0.47510310006327927,0.038916599936783314,[],0
+V7,store_category,sc:STORE_007|Grocery & Food,0,0.6118012999650091,0.05063279997557402,[],0
+V7,store_category,sc:STORE_007|Grocery & Food,1,0.5326801999472082,0.039045099867507815,[],0
+V7,store_category,sc:STORE_007|Grocery & Food,2,0.49331559985876083,0.03796319989487529,[],0
+V7,store_category,sc:STORE_007|Grocery & Food,3,0.5149044999852777,0.04310570005327463,[],0
+V7,store_category,sc:STORE_007|Home & Household,0,0.5033809000160545,0.04212380014359951,[],0
+V7,store_category,sc:STORE_007|Home & Household,1,0.4855639999732375,0.04132289998233318,[],0
+V7,store_category,sc:STORE_007|Home & Household,2,0.5183325000107288,0.04143640003167093,[],0
+V7,store_category,sc:STORE_007|Home & Household,3,0.43135219998657703,0.03803239995613694,[],0
+V7,store_category,sc:STORE_007|Toys & Hobbies,0,0.46481309994123876,0.039716599974781275,[],0
+V7,store_category,sc:STORE_007|Toys & Hobbies,1,0.5060856998898089,0.037778199883177876,[],0
+V7,store_category,sc:STORE_007|Toys & Hobbies,2,0.6059365998953581,0.03833309980109334,[],0
+V7,store_category,sc:STORE_007|Toys & Hobbies,3,0.4793575000949204,0.03804429993033409,[],0
+V7,store_category,sc:STORE_008|Grocery & Food,0,0.5124343000352383,0.03836170001886785,[],0
+V7,store_category,sc:STORE_008|Grocery & Food,1,0.49892769986763597,0.03851109999231994,[],0
+V7,store_category,sc:STORE_008|Grocery & Food,2,0.48954620002768934,0.03834860003553331,[],0
+V7,store_category,sc:STORE_008|Grocery & Food,3,0.5341981998644769,0.038296000100672245,[],0
+V7,store_category,sc:STORE_008|Home & Household,0,0.5182246000040323,0.03848910005763173,[],0
+V7,store_category,sc:STORE_008|Home & Household,1,0.49076039995998144,0.03811309998854995,[],0
+V7,store_category,sc:STORE_008|Home & Household,2,0.48432260006666183,0.03938629990443587,[],0
+V7,store_category,sc:STORE_008|Home & Household,3,0.49006450013257563,0.03811850002966821,[],0
+V7,store_category,sc:STORE_008|Toys & Hobbies,0,0.4173022999893874,0.049035599920898676,[],0
+V7,store_category,sc:STORE_008|Toys & Hobbies,1,0.48008599993772805,0.04769759997725487,[],0
+V7,store_category,sc:STORE_008|Toys & Hobbies,2,0.4869075999595225,0.03794399998150766,[],0
+V7,store_category,sc:STORE_008|Toys & Hobbies,3,0.5149848000146449,0.03787020011804998,[],0
+V7,store_category,sc:STORE_009|Grocery & Food,0,0.5032664001919329,0.05416749999858439,[],0
+V7,store_category,sc:STORE_009|Grocery & Food,1,0.6734056000132114,0.038930000038817525,[],0
+V7,store_category,sc:STORE_009|Grocery & Food,2,0.597707400098443,0.03782110009342432,[],0
+V7,store_category,sc:STORE_009|Grocery & Food,3,0.6870698998682201,0.038651500130072236,[],0
+V7,store_category,sc:STORE_009|Home & Household,0,0.48866540007293224,0.04137709992937744,[],0
+V7,store_category,sc:STORE_009|Home & Household,1,0.6894539999775589,0.042700699996203184,[],0
+V7,store_category,sc:STORE_009|Home & Household,2,0.5773737002164125,0.0388283000793308,[],0
+V7,store_category,sc:STORE_009|Home & Household,3,0.4852360999211669,0.03876859997399151,[],0
+V7,store_category,sc:STORE_009|Toys & Hobbies,0,0.41771179996430874,0.044521900126710534,[],0
+V7,store_category,sc:STORE_009|Toys & Hobbies,1,0.5408115999307483,0.03849539998918772,[],0
+V7,store_category,sc:STORE_009|Toys & Hobbies,2,0.45113039994612336,0.037731199990957975,[],0
+V7,store_category,sc:STORE_009|Toys & Hobbies,3,0.5482919001951814,0.040487099904567,[],0
+V7,store_category,sc:STORE_010|Grocery & Food,0,0.6137232999317348,0.0394078001845628,[],0
+V7,store_category,sc:STORE_010|Grocery & Food,1,0.4954627000261098,0.03826799988746643,[],0
+V7,store_category,sc:STORE_010|Grocery & Food,2,0.5207508997991681,0.038936000084504485,[],0
+V7,store_category,sc:STORE_010|Grocery & Food,3,0.5875814000610262,0.03846750012598932,[],0
+V7,store_category,sc:STORE_010|Home & Household,0,0.5002745999954641,0.04235610016621649,[],0
+V7,store_category,sc:STORE_010|Home & Household,1,0.5483665000647306,0.0379097000695765,[],0
+V7,store_category,sc:STORE_010|Home & Household,2,0.5510722000617534,0.038285400019958615,[],0
+V7,store_category,sc:STORE_010|Home & Household,3,0.5807944000698626,0.042431100038811564,[],0
+V7,store_category,sc:STORE_010|Toys & Hobbies,0,0.4391113000456244,0.03919399995356798,[],0
+V7,store_category,sc:STORE_010|Toys & Hobbies,1,0.475457499967888,0.03828650014474988,[],0
+V7,store_category,sc:STORE_010|Toys & Hobbies,2,0.5518195999320596,0.03832709998823702,[],0
+V7,store_category,sc:STORE_010|Toys & Hobbies,3,0.4298725000116974,0.04347490007057786,[],0
+V7,total,total,0,0.5413352998439223,0.037547900108620524,[],0
+V7,total,total,1,0.5719881001859903,0.038512300001457334,[],0
+V7,total,total,2,0.6687688999809325,0.03780740010552108,[],0
+V7,total,total,3,0.6347763000521809,0.045847800094634295,[],0
+V8a,category,cat:Grocery & Food,0,0.5647472999989986,0.03686230001039803,[],0
+V8a,category,cat:Grocery & Food,1,0.5222274998668581,0.03793960018083453,[],0
+V8a,category,cat:Grocery & Food,2,0.5724831998813897,0.0368282999843359,[],0
+V8a,category,cat:Grocery & Food,3,0.6676787999458611,0.03664269996806979,[],0
+V8a,category,cat:Home & Household,0,0.5418738999869674,0.03675829991698265,[],0
+V8a,category,cat:Home & Household,1,0.5355539999436587,0.038010000018402934,[],0
+V8a,category,cat:Home & Household,2,0.6104816999286413,0.04734769999049604,[],0
+V8a,category,cat:Home & Household,3,0.49437689990736544,0.038024800131097436,[],0
+V8a,category,cat:Toys & Hobbies,0,0.4475501000415534,0.036983200116083026,[],0
+V8a,category,cat:Toys & Hobbies,1,0.5543780999723822,0.037378499982878566,[],0
+V8a,category,cat:Toys & Hobbies,2,0.5562557999510318,0.04050370003096759,[],0
+V8a,category,cat:Toys & Hobbies,3,0.5579331000335515,0.037658700020983815,[],0
+V8a,store,store:STORE_001,0,0.4078390998765826,0.037256799871101975,[],0
+V8a,store,store:STORE_001,1,0.5843269000761211,0.037193499971181154,[],0
+V8a,store,store:STORE_001,2,0.5095714000053704,0.04009520006366074,[],0
+V8a,store,store:STORE_001,3,0.67019800003618,0.036977200070396066,[],0
+V8a,store,store:STORE_002,0,0.7153789000585675,0.037224299972876906,[],0
+V8a,store,store:STORE_002,1,0.485602900153026,0.0485211000777781,[],0
+V8a,store,store:STORE_002,2,0.4404204001184553,0.04454650008119643,[],0
+V8a,store,store:STORE_002,3,0.5757733997888863,0.03875389997847378,[],0
+V8a,store,store:STORE_003,0,0.46899159997701645,0.04461049987003207,[],0
+V8a,store,store:STORE_003,1,0.49990120017901063,0.05427560000680387,[],0
+V8a,store,store:STORE_003,2,0.5347664998844266,0.07013920019380748,[],0
+V8a,store,store:STORE_003,3,0.4899728999007493,0.0664811001624912,[],0
+V8a,store,store:STORE_004,0,0.4198319998104125,0.03808380011469126,[],0
+V8a,store,store:STORE_004,1,0.4093637999612838,0.03733149985782802,[],0
+V8a,store,store:STORE_004,2,0.41658010007813573,0.03816019999794662,[],0
+V8a,store,store:STORE_004,3,0.5305712001863867,0.03884220006875694,[],0
+V8a,store,store:STORE_005,0,0.44846239988692105,0.03743760008364916,[],0
+V8a,store,store:STORE_005,1,0.5063106000889093,0.03711599996313453,[],0
+V8a,store,store:STORE_005,2,0.466032899916172,0.037221299950033426,[],0
+V8a,store,store:STORE_005,3,0.48463710001669824,0.0381628000177443,[],0
+V8a,store,store:STORE_006,0,0.5882516000419855,0.03748230007477105,[],0
+V8a,store,store:STORE_006,1,0.5574940000660717,0.03837920003570616,[],0
+V8a,store,store:STORE_006,2,0.6244036999996752,0.047902700025588274,[],0
+V8a,store,store:STORE_006,3,0.6777669999282807,0.03691780008375645,[],0
+V8a,store,store:STORE_007,0,0.4285652998369187,0.03865349991247058,[],0
+V8a,store,store:STORE_007,1,0.536724700126797,0.038192200008779764,[],0
+V8a,store,store:STORE_007,2,0.5612906999886036,0.04101109993644059,[],0
+V8a,store,store:STORE_007,3,0.5226217000745237,0.03822360001504421,[],0
+V8a,store,store:STORE_008,0,0.4360860998276621,0.036806900054216385,[],0
+V8a,store,store:STORE_008,1,0.4131705998443067,0.03894549980759621,[],0
+V8a,store,store:STORE_008,2,0.4265650000888854,0.03942120005376637,[],0
+V8a,store,store:STORE_008,3,0.4616489999461919,0.03814339987002313,[],0
+V8a,store,store:STORE_009,0,0.4883030999917537,0.03739150008186698,[],0
+V8a,store,store:STORE_009,1,0.46326120011508465,0.038541399873793125,[],0
+V8a,store,store:STORE_009,2,0.4460605999920517,0.03756289999000728,[],0
+V8a,store,store:STORE_009,3,0.5853763001505286,0.0378521999809891,[],0
+V8a,store,store:STORE_010,0,0.5337724999990314,0.03732800018042326,[],0
+V8a,store,store:STORE_010,1,0.6261593999806792,0.03850809996947646,[],0
+V8a,store,store:STORE_010,2,0.5484875999391079,0.037534100003540516,[],0
+V8a,store,store:STORE_010,3,0.6024335999973118,0.03745800000615418,[],0
+V8a,store_category,sc:STORE_001|Grocery & Food,0,0.38568629999645054,0.03749200003221631,[],0
+V8a,store_category,sc:STORE_001|Grocery & Food,1,0.41173729998990893,0.03822209988720715,[],0
+V8a,store_category,sc:STORE_001|Grocery & Food,2,0.5556232999078929,0.03926249989308417,[],0
+V8a,store_category,sc:STORE_001|Grocery & Food,3,0.46119860000908375,0.0370063001755625,[],0
+V8a,store_category,sc:STORE_001|Home & Household,0,0.4755199998617172,0.037343099946156144,[],0
+V8a,store_category,sc:STORE_001|Home & Household,1,0.5562384999357164,0.03708030004054308,[],0
+V8a,store_category,sc:STORE_001|Home & Household,2,0.49293689988553524,0.03835050016641617,[],0
+V8a,store_category,sc:STORE_001|Home & Household,3,0.47795050009153783,0.037901199888437986,[],0
+V8a,store_category,sc:STORE_001|Toys & Hobbies,0,0.548475099960342,0.039363699965178967,[],0
+V8a,store_category,sc:STORE_001|Toys & Hobbies,1,0.41900909994728863,0.03699249983765185,[],0
+V8a,store_category,sc:STORE_001|Toys & Hobbies,2,0.5172205998096615,0.039515500189736485,[],0
+V8a,store_category,sc:STORE_001|Toys & Hobbies,3,0.4250485999509692,0.03975400002673268,[],0
+V8a,store_category,sc:STORE_002|Grocery & Food,0,0.7026167998556048,0.03686570003628731,[],0
+V8a,store_category,sc:STORE_002|Grocery & Food,1,0.46980939991772175,0.03716029995121062,[],0
+V8a,store_category,sc:STORE_002|Grocery & Food,2,0.48432060005143285,0.03969069989398122,[],0
+V8a,store_category,sc:STORE_002|Grocery & Food,3,0.6250674000475556,0.03753329999744892,[],0
+V8a,store_category,sc:STORE_002|Home & Household,0,0.5479125999845564,0.037870700005441904,[],0
+V8a,store_category,sc:STORE_002|Home & Household,1,0.483261400135234,0.037293899804353714,[],0
+V8a,store_category,sc:STORE_002|Home & Household,2,0.43162130005657673,0.03841989999637008,[],0
+V8a,store_category,sc:STORE_002|Home & Household,3,0.46461280016228557,0.03682439983822405,[],0
+V8a,store_category,sc:STORE_002|Toys & Hobbies,0,0.40815560007467866,0.0371822000015527,[],0
+V8a,store_category,sc:STORE_002|Toys & Hobbies,1,0.45825679996050894,0.03751279995776713,[],0
+V8a,store_category,sc:STORE_002|Toys & Hobbies,2,0.4381134998984635,0.03706840006634593,[],0
+V8a,store_category,sc:STORE_002|Toys & Hobbies,3,0.4623744999989867,0.040900199906900525,[],0
+V8a,store_category,sc:STORE_003|Grocery & Food,0,0.4724222000222653,0.0368049000389874,[],0
+V8a,store_category,sc:STORE_003|Grocery & Food,1,0.4329797001555562,0.03831490012817085,[],0
+V8a,store_category,sc:STORE_003|Grocery & Food,2,0.4624125000555068,0.037271999986842275,[],0
+V8a,store_category,sc:STORE_003|Grocery & Food,3,0.4730378999374807,0.04569020005874336,[],0
+V8a,store_category,sc:STORE_003|Home & Household,0,0.5537418001331389,0.03711649985052645,[],0
+V8a,store_category,sc:STORE_003|Home & Household,1,0.5502510999795049,0.03905749996192753,[],0
+V8a,store_category,sc:STORE_003|Home & Household,2,0.506321300053969,0.037295599933713675,[],0
+V8a,store_category,sc:STORE_003|Home & Household,3,0.6878711001481861,0.04946490004658699,[],0
+V8a,store_category,sc:STORE_003|Toys & Hobbies,0,0.5135343000292778,0.03711270005442202,[],0
+V8a,store_category,sc:STORE_003|Toys & Hobbies,1,0.4080423000268638,0.03770349989645183,[],0
+V8a,store_category,sc:STORE_003|Toys & Hobbies,2,0.48184739984571934,0.03719240007922053,[],0
+V8a,store_category,sc:STORE_003|Toys & Hobbies,3,0.41680789995007217,0.049806099850684404,[],0
+V8a,store_category,sc:STORE_004|Grocery & Food,0,0.44154020003043115,0.04565020021982491,[],0
+V8a,store_category,sc:STORE_004|Grocery & Food,1,0.5036822000984102,0.03838529996573925,[],0
+V8a,store_category,sc:STORE_004|Grocery & Food,2,0.4799903000239283,0.04144329996779561,[],0
+V8a,store_category,sc:STORE_004|Grocery & Food,3,0.5389255001209676,0.04475810006260872,[],0
+V8a,store_category,sc:STORE_004|Home & Household,0,0.5070175000000745,0.038760599913075566,[],0
+V8a,store_category,sc:STORE_004|Home & Household,1,0.41858819988556206,0.039549099979922175,[],0
+V8a,store_category,sc:STORE_004|Home & Household,2,0.5986202000640333,0.037055099848657846,[],0
+V8a,store_category,sc:STORE_004|Home & Household,3,0.5598946001846343,0.039601000025868416,[],0
+V8a,store_category,sc:STORE_004|Toys & Hobbies,0,0.44955150014720857,0.04565189988352358,[],0
+V8a,store_category,sc:STORE_004|Toys & Hobbies,1,0.4564589997753501,0.04746380005963147,[],0
+V8a,store_category,sc:STORE_004|Toys & Hobbies,2,0.6130420998670161,0.03775959997437894,[],0
+V8a,store_category,sc:STORE_004|Toys & Hobbies,3,0.4940859000198543,0.03900739992968738,[],0
+V8a,store_category,sc:STORE_005|Grocery & Food,0,0.5546911000274122,0.03793659992516041,[],0
+V8a,store_category,sc:STORE_005|Grocery & Food,1,0.5255370000377297,0.03751980001106858,[],0
+V8a,store_category,sc:STORE_005|Grocery & Food,2,0.42378300009295344,0.03707369999028742,[],0
+V8a,store_category,sc:STORE_005|Grocery & Food,3,0.5362017001025379,0.03828320000320673,[],0
+V8a,store_category,sc:STORE_005|Home & Household,0,0.49148470000363886,0.042704599909484386,[],0
+V8a,store_category,sc:STORE_005|Home & Household,1,0.48856709990650415,0.04581889999099076,[],0
+V8a,store_category,sc:STORE_005|Home & Household,2,0.472950599854812,0.03729759994894266,[],0
+V8a,store_category,sc:STORE_005|Home & Household,3,0.4460402999538928,0.03802370000630617,[],0
+V8a,store_category,sc:STORE_005|Toys & Hobbies,0,0.39773610001429915,0.04784279991872609,[],0
+V8a,store_category,sc:STORE_005|Toys & Hobbies,1,0.4533486000727862,0.03806830011308193,[],0
+V8a,store_category,sc:STORE_005|Toys & Hobbies,2,0.4004029000643641,0.03783889999613166,[],0
+V8a,store_category,sc:STORE_005|Toys & Hobbies,3,0.4241598998196423,0.03711729985661805,[],0
+V8a,store_category,sc:STORE_006|Grocery & Food,0,0.43201230000704527,0.037838200107216835,[],0
+V8a,store_category,sc:STORE_006|Grocery & Food,1,0.6001450000330806,0.03733780002221465,[],0
+V8a,store_category,sc:STORE_006|Grocery & Food,2,0.49782349984161556,0.03767880005761981,[],0
+V8a,store_category,sc:STORE_006|Grocery & Food,3,0.4496373999863863,0.038118400145322084,[],0
+V8a,store_category,sc:STORE_006|Home & Household,0,0.5070038000121713,0.06994029995985329,[],0
+V8a,store_category,sc:STORE_006|Home & Household,1,0.45755289983935654,0.06734770000912249,[],0
+V8a,store_category,sc:STORE_006|Home & Household,2,0.571033300133422,0.0372789001557976,[],0
+V8a,store_category,sc:STORE_006|Home & Household,3,0.5682600000873208,0.03851009998470545,[],0
+V8a,store_category,sc:STORE_006|Toys & Hobbies,0,0.4319410000462085,0.03754249983467162,[],0
+V8a,store_category,sc:STORE_006|Toys & Hobbies,1,0.4773621999192983,0.037431699922308326,[],0
+V8a,store_category,sc:STORE_006|Toys & Hobbies,2,0.4355166999157518,0.037777400109916925,[],0
+V8a,store_category,sc:STORE_006|Toys & Hobbies,3,0.4804787999019027,0.037248499924317,[],0
+V8a,store_category,sc:STORE_007|Grocery & Food,0,0.4794882999267429,0.03817489999346435,[],0
+V8a,store_category,sc:STORE_007|Grocery & Food,1,0.4630456999875605,0.04941749991849065,[],0
+V8a,store_category,sc:STORE_007|Grocery & Food,2,0.5426330000627786,0.0403972000349313,[],0
+V8a,store_category,sc:STORE_007|Grocery & Food,3,0.45664079999551177,0.04218550003133714,[],0
+V8a,store_category,sc:STORE_007|Home & Household,0,0.4395392001606524,0.04120029998011887,[],0
+V8a,store_category,sc:STORE_007|Home & Household,1,0.4560580998659134,0.03871130011975765,[],0
+V8a,store_category,sc:STORE_007|Home & Household,2,0.4155300999991596,0.038453000131994486,[],0
+V8a,store_category,sc:STORE_007|Home & Household,3,0.4923477000556886,0.0374588998965919,[],0
+V8a,store_category,sc:STORE_007|Toys & Hobbies,0,0.514518299838528,0.03825949993915856,[],0
+V8a,store_category,sc:STORE_007|Toys & Hobbies,1,0.431054700165987,0.045681599993258715,[],0
+V8a,store_category,sc:STORE_007|Toys & Hobbies,2,0.47398809995502234,0.03870519995689392,[],0
+V8a,store_category,sc:STORE_007|Toys & Hobbies,3,0.5208137999288738,0.037347900215536356,[],0
+V8a,store_category,sc:STORE_008|Grocery & Food,0,0.4676147000864148,0.0375832999125123,[],0
+V8a,store_category,sc:STORE_008|Grocery & Food,1,0.4227587999776006,0.037403899943456054,[],0
+V8a,store_category,sc:STORE_008|Grocery & Food,2,0.5360778998583555,0.03939930000342429,[],0
+V8a,store_category,sc:STORE_008|Grocery & Food,3,0.5739263999275863,0.038171099964529276,[],0
+V8a,store_category,sc:STORE_008|Home & Household,0,0.4540232999715954,0.03783389995805919,[],0
+V8a,store_category,sc:STORE_008|Home & Household,1,0.4081121999770403,0.03709220001474023,[],0
+V8a,store_category,sc:STORE_008|Home & Household,2,0.4131837000604719,0.03913909988477826,[],0
+V8a,store_category,sc:STORE_008|Home & Household,3,0.6333669999148697,0.03767050011083484,[],0
+V8a,store_category,sc:STORE_008|Toys & Hobbies,0,0.37337730010040104,0.03728559985756874,[],0
+V8a,store_category,sc:STORE_008|Toys & Hobbies,1,0.4313725000247359,0.03681940003298223,[],0
+V8a,store_category,sc:STORE_008|Toys & Hobbies,2,0.4875783999450505,0.04651180002838373,[],0
+V8a,store_category,sc:STORE_008|Toys & Hobbies,3,0.5182382999919355,0.037851399974897504,[],0
+V8a,store_category,sc:STORE_009|Grocery & Food,0,0.43604360008612275,0.03718969994224608,[],0
+V8a,store_category,sc:STORE_009|Grocery & Food,1,0.45648890011943877,0.0378129999153316,[],0
+V8a,store_category,sc:STORE_009|Grocery & Food,2,0.47761270008049905,0.0369764999486506,[],0
+V8a,store_category,sc:STORE_009|Grocery & Food,3,0.6190583000425249,0.03702839999459684,[],0
+V8a,store_category,sc:STORE_009|Home & Household,0,0.4986102001275867,0.03779089986346662,[],0
+V8a,store_category,sc:STORE_009|Home & Household,1,0.43019980005919933,0.0369874001480639,[],0
+V8a,store_category,sc:STORE_009|Home & Household,2,0.4664076999761164,0.037976999999955297,[],0
+V8a,store_category,sc:STORE_009|Home & Household,3,0.5078514001797885,0.045271300012245774,[],0
+V8a,store_category,sc:STORE_009|Toys & Hobbies,0,0.39119939994998276,0.03795839985832572,[],0
+V8a,store_category,sc:STORE_009|Toys & Hobbies,1,0.4184121999423951,0.037764100125059485,[],0
+V8a,store_category,sc:STORE_009|Toys & Hobbies,2,0.44244279991835356,0.03731170017272234,[],0
+V8a,store_category,sc:STORE_009|Toys & Hobbies,3,0.4794348001014441,0.038344800006598234,[],0
+V8a,store_category,sc:STORE_010|Grocery & Food,0,0.46071809995919466,0.0381207000464201,[],0
+V8a,store_category,sc:STORE_010|Grocery & Food,1,0.5313078998588026,0.037008200073614717,[],0
+V8a,store_category,sc:STORE_010|Grocery & Food,2,0.42150690010748804,0.037198200123384595,[],0
+V8a,store_category,sc:STORE_010|Grocery & Food,3,0.5981829001102597,0.037542200181633234,[],0
+V8a,store_category,sc:STORE_010|Home & Household,0,0.43736290000379086,0.04005399998277426,[],0
+V8a,store_category,sc:STORE_010|Home & Household,1,0.5089811999350786,0.03718550014309585,[],0
+V8a,store_category,sc:STORE_010|Home & Household,2,0.46021050005219877,0.037922099931165576,[],0
+V8a,store_category,sc:STORE_010|Home & Household,3,0.48528330004774034,0.0380231998860836,[],0
+V8a,store_category,sc:STORE_010|Toys & Hobbies,0,0.3832072000950575,0.03714449983090162,[],0
+V8a,store_category,sc:STORE_010|Toys & Hobbies,1,0.40185789996758103,0.03784989984706044,[],0
+V8a,store_category,sc:STORE_010|Toys & Hobbies,2,0.4194362999405712,0.037680699955672026,[],0
+V8a,store_category,sc:STORE_010|Toys & Hobbies,3,0.44070080015808344,0.03921240009367466,[],0
+V8a,total,total,0,0.6311298001091927,0.040392399998381734,[],0
+V8a,total,total,1,0.6116842001210898,0.03743010014295578,[],0
+V8a,total,total,2,0.5822115000337362,0.03892439999617636,[],0
+V8a,total,total,3,0.7477104999125004,0.04035239992663264,[],0
+V8b,category,cat:Grocery & Food,0,0.5771976001560688,0.03907470009289682,[],0
+V8b,category,cat:Grocery & Food,1,0.8061307000461966,0.04003150016069412,[],0
+V8b,category,cat:Grocery & Food,2,0.7438089000061154,0.039808500092476606,[],0
+V8b,category,cat:Grocery & Food,3,0.7734389000106603,0.039192199939861894,[],0
+V8b,category,cat:Home & Household,0,0.6852524999994785,0.03893570019863546,[],0
+V8b,category,cat:Home & Household,1,0.55627779988572,0.04834149987436831,[],0
+V8b,category,cat:Home & Household,2,0.7241227999329567,0.04593400005251169,[],0
+V8b,category,cat:Home & Household,3,0.6299475999549031,0.03882100014016032,[],0
+V8b,category,cat:Toys & Hobbies,0,0.627838599961251,0.03904010006226599,[],0
+V8b,category,cat:Toys & Hobbies,1,0.8384144001174718,0.03881800011731684,[],0
+V8b,category,cat:Toys & Hobbies,2,0.6287426000926644,0.041039600037038326,[],0
+V8b,category,cat:Toys & Hobbies,3,0.6134396998677403,0.040771800093352795,[],0
+V8b,store,store:STORE_001,0,0.5513245000038296,0.039132599951699376,[],0
+V8b,store,store:STORE_001,1,0.5880199000239372,0.03880159999243915,[],0
+V8b,store,store:STORE_001,2,0.7218486999627203,0.03882670006714761,[],0
+V8b,store,store:STORE_001,3,0.6023943999316543,0.04876150004565716,[],0
+V8b,store,store:STORE_002,0,0.5526105999015272,0.04169559990987182,[],0
+V8b,store,store:STORE_002,1,0.8148936000652611,0.03965779999271035,[],0
+V8b,store,store:STORE_002,2,0.7008459998760372,0.03914220002479851,[],0
+V8b,store,store:STORE_002,3,0.6104373000562191,0.03962799999862909,[],0
+V8b,store,store:STORE_003,0,0.5305359000340104,0.03856740007176995,[],0
+V8b,store,store:STORE_003,1,0.5535885998979211,0.04004540015012026,[],0
+V8b,store,store:STORE_003,2,0.6279136000666767,0.04041859996505082,[],0
+V8b,store,store:STORE_003,3,0.5293185000773519,0.04023020016029477,[],0
+V8b,store,store:STORE_004,0,0.6358840998727828,0.03871069988235831,[],0
+V8b,store,store:STORE_004,1,0.5746168999467045,0.03930509998463094,[],0
+V8b,store,store:STORE_004,2,0.5689294000621885,0.05002490011975169,[],0
+V8b,store,store:STORE_004,3,0.5685324999503791,0.04082980006933212,[],0
+V8b,store,store:STORE_005,0,0.5758553999476135,0.03865560004487634,[],0
+V8b,store,store:STORE_005,1,0.5544148997869343,0.039258299861103296,[],0
+V8b,store,store:STORE_005,2,0.5956217001657933,0.04637439991347492,[],0
+V8b,store,store:STORE_005,3,0.6432829999830574,0.038804000010713935,[],0
+V8b,store,store:STORE_006,0,0.5642349000554532,0.03934219991788268,[],0
+V8b,store,store:STORE_006,1,0.7161414998117834,0.07472530007362366,[],0
+V8b,store,store:STORE_006,2,0.6138184999581426,0.04065000009723008,[],0
+V8b,store,store:STORE_006,3,0.6434339000843465,0.0390192000195384,[],0
+V8b,store,store:STORE_007,0,0.5383249998558313,0.07058420008979738,[],0
+V8b,store,store:STORE_007,1,0.5631488000508398,0.040039499988779426,[],0
+V8b,store,store:STORE_007,2,0.6139343997929245,0.03911909996531904,[],0
+V8b,store,store:STORE_007,3,0.5331824000459164,0.03864439995959401,[],0
+V8b,store,store:STORE_008,0,0.48475179984234273,0.03913019993342459,[],0
+V8b,store,store:STORE_008,1,0.5327792000025511,0.03844020003452897,[],0
+V8b,store,store:STORE_008,2,0.615330700064078,0.040449999971315265,[],0
+V8b,store,store:STORE_008,3,0.5055486001074314,0.03860080009326339,[],0
+V8b,store,store:STORE_009,0,0.5933060999959707,0.049209400080144405,[],0
+V8b,store,store:STORE_009,1,0.5605228999629617,0.03876929986290634,[],0
+V8b,store,store:STORE_009,2,0.64204359985888,0.038620200008153915,[],0
+V8b,store,store:STORE_009,3,0.6044286000542343,0.03925889986567199,[],0
+V8b,store,store:STORE_010,0,0.7678259999956936,0.03939309995621443,[],0
+V8b,store,store:STORE_010,1,0.5694639999419451,0.039105100091546774,[],0
+V8b,store,store:STORE_010,2,0.6642493999097496,0.0413158000446856,[],0
+V8b,store,store:STORE_010,3,0.6199461999349296,0.041381899965927005,[],0
+V8b,store_category,sc:STORE_001|Grocery & Food,0,0.671970299910754,0.03992970008403063,[],0
+V8b,store_category,sc:STORE_001|Grocery & Food,1,0.634590300032869,0.03842110000550747,[],0
+V8b,store_category,sc:STORE_001|Grocery & Food,2,0.7934838999062777,0.039993499871343374,[],0
+V8b,store_category,sc:STORE_001|Grocery & Food,3,0.6232461999170482,0.03941219998523593,[],0
+V8b,store_category,sc:STORE_001|Home & Household,0,0.5378264000173658,0.03955969982780516,[],0
+V8b,store_category,sc:STORE_001|Home & Household,1,0.555558199994266,0.038952199975028634,[],0
+V8b,store_category,sc:STORE_001|Home & Household,2,0.6551781999878585,0.03845630004070699,[],0
+V8b,store_category,sc:STORE_001|Home & Household,3,0.6978485998697579,0.03892119997180998,[],0
+V8b,store_category,sc:STORE_001|Toys & Hobbies,0,0.5786849998403341,0.03937210002914071,[],0
+V8b,store_category,sc:STORE_001|Toys & Hobbies,1,0.5294301998801529,0.04092299984768033,[],0
+V8b,store_category,sc:STORE_001|Toys & Hobbies,2,0.5369251000229269,0.0404681998770684,[],0
+V8b,store_category,sc:STORE_001|Toys & Hobbies,3,0.5648632999509573,0.040004099952057004,[],0
+V8b,store_category,sc:STORE_002|Grocery & Food,0,0.589124099817127,0.04134460003115237,[],0
+V8b,store_category,sc:STORE_002|Grocery & Food,1,0.6753817999269813,0.039151899982243776,[],0
+V8b,store_category,sc:STORE_002|Grocery & Food,2,0.6256367999594659,0.040287100011482835,[],0
+V8b,store_category,sc:STORE_002|Grocery & Food,3,0.6006326000206172,0.039399500004947186,[],0
+V8b,store_category,sc:STORE_002|Home & Household,0,0.5387169001623988,0.039378299843519926,[],0
+V8b,store_category,sc:STORE_002|Home & Household,1,0.4976623000111431,0.038921300088986754,[],0
+V8b,store_category,sc:STORE_002|Home & Household,2,0.5585451000370085,0.03900540014728904,[],0
+V8b,store_category,sc:STORE_002|Home & Household,3,0.5196159998886287,0.03933599987067282,[],0
+V8b,store_category,sc:STORE_002|Toys & Hobbies,0,0.4691504999063909,0.03855069982819259,[],0
+V8b,store_category,sc:STORE_002|Toys & Hobbies,1,0.512727800058201,0.03916289983317256,[],0
+V8b,store_category,sc:STORE_002|Toys & Hobbies,2,0.5010290998034179,0.039085600059479475,[],0
+V8b,store_category,sc:STORE_002|Toys & Hobbies,3,0.5781199999619275,0.04107289994135499,[],0
+V8b,store_category,sc:STORE_003|Grocery & Food,0,0.7827365000266582,0.04007129999808967,[],0
+V8b,store_category,sc:STORE_003|Grocery & Food,1,0.5798130000475794,0.041637100046500564,[],0
+V8b,store_category,sc:STORE_003|Grocery & Food,2,0.542604299960658,0.03947109985165298,[],0
+V8b,store_category,sc:STORE_003|Grocery & Food,3,0.7108920000027865,0.04044619994238019,[],0
+V8b,store_category,sc:STORE_003|Home & Household,0,0.7354886999819428,0.038829300086945295,[],0
+V8b,store_category,sc:STORE_003|Home & Household,1,0.6234897000249475,0.0392578998580575,[],0
+V8b,store_category,sc:STORE_003|Home & Household,2,0.7290721000172198,0.039408199954777956,[],0
+V8b,store_category,sc:STORE_003|Home & Household,3,0.7120101000182331,0.03866749978624284,[],0
+V8b,store_category,sc:STORE_003|Toys & Hobbies,0,0.5272000001277775,0.03916089981794357,[],0
+V8b,store_category,sc:STORE_003|Toys & Hobbies,1,0.5278588000219315,0.03898720000870526,[],0
+V8b,store_category,sc:STORE_003|Toys & Hobbies,2,0.6588304999750108,0.04368599993176758,[],0
+V8b,store_category,sc:STORE_003|Toys & Hobbies,3,0.5827645999379456,0.04177529993467033,[],0
+V8b,store_category,sc:STORE_004|Grocery & Food,0,0.4996623999904841,0.042624899884685874,[],0
+V8b,store_category,sc:STORE_004|Grocery & Food,1,0.5851090000942349,0.04820870002731681,[],0
+V8b,store_category,sc:STORE_004|Grocery & Food,2,0.5541493999771774,0.039608800085261464,[],0
+V8b,store_category,sc:STORE_004|Grocery & Food,3,0.57344950013794,0.039344099815934896,[],0
+V8b,store_category,sc:STORE_004|Home & Household,0,0.46821910003200173,0.0387744999025017,[],0
+V8b,store_category,sc:STORE_004|Home & Household,1,0.5029426000546664,0.049913000082597136,[],0
+V8b,store_category,sc:STORE_004|Home & Household,2,0.5176884999964386,0.03853100002743304,[],0
+V8b,store_category,sc:STORE_004|Home & Household,3,0.611200800165534,0.03947149985469878,[],0
+V8b,store_category,sc:STORE_004|Toys & Hobbies,0,0.49040220002643764,0.0385644999332726,[],0
+V8b,store_category,sc:STORE_004|Toys & Hobbies,1,0.48790210019797087,0.04029939998872578,[],0
+V8b,store_category,sc:STORE_004|Toys & Hobbies,2,0.49737430014647543,0.03895179997198284,[],0
+V8b,store_category,sc:STORE_004|Toys & Hobbies,3,0.5171328000724316,0.039566699881106615,[],0
+V8b,store_category,sc:STORE_005|Grocery & Food,0,0.5454245000146329,0.038987499894574285,[],0
+V8b,store_category,sc:STORE_005|Grocery & Food,1,0.5529866998549551,0.038843899965286255,[],0
+V8b,store_category,sc:STORE_005|Grocery & Food,2,0.5457045999355614,0.03920729993842542,[],0
+V8b,store_category,sc:STORE_005|Grocery & Food,3,0.5612957999110222,0.0386809001211077,[],0
+V8b,store_category,sc:STORE_005|Home & Household,0,0.5073853998910636,0.03867750009521842,[],0
+V8b,store_category,sc:STORE_005|Home & Household,1,0.5101280999369919,0.03910870011895895,[],0
+V8b,store_category,sc:STORE_005|Home & Household,2,0.6408146999310702,0.040362800005823374,[],0
+V8b,store_category,sc:STORE_005|Home & Household,3,0.5500089998822659,0.03814659989438951,[],0
+V8b,store_category,sc:STORE_005|Toys & Hobbies,0,0.4561540000140667,0.038544700015336275,[],0
+V8b,store_category,sc:STORE_005|Toys & Hobbies,1,0.4547442998737097,0.039882299955934286,[],0
+V8b,store_category,sc:STORE_005|Toys & Hobbies,2,0.549762099981308,0.04035289981402457,[],0
+V8b,store_category,sc:STORE_005|Toys & Hobbies,3,0.4939765001181513,0.03895209985785186,[],0
+V8b,store_category,sc:STORE_006|Grocery & Food,0,0.5004368000663817,0.04779149987734854,[],0
+V8b,store_category,sc:STORE_006|Grocery & Food,1,0.5619075999129564,0.046913000056520104,[],0
+V8b,store_category,sc:STORE_006|Grocery & Food,2,0.5937040001153946,0.03919790009967983,[],0
+V8b,store_category,sc:STORE_006|Grocery & Food,3,0.5226429998874664,0.041149700060486794,[],0
+V8b,store_category,sc:STORE_006|Home & Household,0,0.6081817999947816,0.03941149986349046,[],0
+V8b,store_category,sc:STORE_006|Home & Household,1,0.5807172998320311,0.03917009988799691,[],0
+V8b,store_category,sc:STORE_006|Home & Household,2,0.6394811999052763,0.040157000068575144,[],0
+V8b,store_category,sc:STORE_006|Home & Household,3,0.7323472001589835,0.038339899852871895,[],0
+V8b,store_category,sc:STORE_006|Toys & Hobbies,0,0.5118462999816984,0.03972360002808273,[],0
+V8b,store_category,sc:STORE_006|Toys & Hobbies,1,0.5454639999661595,0.04012759984470904,[],0
+V8b,store_category,sc:STORE_006|Toys & Hobbies,2,0.4960058000870049,0.03891310002654791,[],0
+V8b,store_category,sc:STORE_006|Toys & Hobbies,3,0.5716977000702173,0.03982669999822974,[],0
+V8b,store_category,sc:STORE_007|Grocery & Food,0,0.6099280999042094,0.04664440010674298,[],0
+V8b,store_category,sc:STORE_007|Grocery & Food,1,0.586135599995032,0.03932440001517534,[],0
+V8b,store_category,sc:STORE_007|Grocery & Food,2,0.5910177000332624,0.039006299804896116,[],0
+V8b,store_category,sc:STORE_007|Grocery & Food,3,0.5727152000181377,0.040331700118258595,[],0
+V8b,store_category,sc:STORE_007|Home & Household,0,0.5251746999565512,0.03925889986567199,[],0
+V8b,store_category,sc:STORE_007|Home & Household,1,0.4971322000492364,0.038603599881753325,[],0
+V8b,store_category,sc:STORE_007|Home & Household,2,0.5191661000717431,0.038523799972608685,[],0
+V8b,store_category,sc:STORE_007|Home & Household,3,0.5695714000612497,0.04439769987948239,[],0
+V8b,store_category,sc:STORE_007|Toys & Hobbies,0,0.5920645999722183,0.040013100020587444,[],0
+V8b,store_category,sc:STORE_007|Toys & Hobbies,1,0.5278734001331031,0.03898310009390116,[],0
+V8b,store_category,sc:STORE_007|Toys & Hobbies,2,0.48714100010693073,0.04038839996792376,[],0
+V8b,store_category,sc:STORE_007|Toys & Hobbies,3,0.577418299857527,0.04692079988308251,[],0
+V8b,store_category,sc:STORE_008|Grocery & Food,0,0.5035691000521183,0.03870629984885454,[],0
+V8b,store_category,sc:STORE_008|Grocery & Food,1,0.5555326999165118,0.040315900230780244,[],0
+V8b,store_category,sc:STORE_008|Grocery & Food,2,0.6911216999869794,0.04123930004425347,[],0
+V8b,store_category,sc:STORE_008|Grocery & Food,3,0.5622171000577509,0.038608700037002563,[],0
+V8b,store_category,sc:STORE_008|Home & Household,0,0.5272253998555243,0.039159399922937155,[],0
+V8b,store_category,sc:STORE_008|Home & Household,1,0.6669958999846131,0.03961819992400706,[],0
+V8b,store_category,sc:STORE_008|Home & Household,2,0.5392736999783665,0.039887099992483854,[],0
+V8b,store_category,sc:STORE_008|Home & Household,3,0.5491035999730229,0.0405886999797076,[],0
+V8b,store_category,sc:STORE_008|Toys & Hobbies,0,0.44868979998864233,0.04002519999630749,[],0
+V8b,store_category,sc:STORE_008|Toys & Hobbies,1,0.4749940000474453,0.039174900157377124,[],0
+V8b,store_category,sc:STORE_008|Toys & Hobbies,2,0.5141525999642909,0.04059410002082586,[],0
+V8b,store_category,sc:STORE_008|Toys & Hobbies,3,0.556346100056544,0.03896040003746748,[],0
+V8b,store_category,sc:STORE_009|Grocery & Food,0,0.5651795000303537,0.03902109991759062,[],0
+V8b,store_category,sc:STORE_009|Grocery & Food,1,0.6646023001521826,0.04083309997804463,[],0
+V8b,store_category,sc:STORE_009|Grocery & Food,2,0.6796402998734266,0.039867499843239784,[],0
+V8b,store_category,sc:STORE_009|Grocery & Food,3,0.6035136999562383,0.04084030003286898,[],0
+V8b,store_category,sc:STORE_009|Home & Household,0,0.5260008000768721,0.03908279980532825,[],0
+V8b,store_category,sc:STORE_009|Home & Household,1,0.6641243000049144,0.039744900073856115,[],0
+V8b,store_category,sc:STORE_009|Home & Household,2,0.5332259000279009,0.03944359999150038,[],0
+V8b,store_category,sc:STORE_009|Home & Household,3,0.736797499936074,0.041047099977731705,[],0
+V8b,store_category,sc:STORE_009|Toys & Hobbies,0,0.4972053999081254,0.03906179987825453,[],0
+V8b,store_category,sc:STORE_009|Toys & Hobbies,1,0.47366120014339685,0.03911709995009005,[],0
+V8b,store_category,sc:STORE_009|Toys & Hobbies,2,0.498731599887833,0.038817400112748146,[],0
+V8b,store_category,sc:STORE_009|Toys & Hobbies,3,0.48790059983730316,0.03980659996159375,[],0
+V8b,store_category,sc:STORE_010|Grocery & Food,0,0.6094106999225914,0.056313399923965335,[],0
+V8b,store_category,sc:STORE_010|Grocery & Food,1,0.5766440997831523,0.03850959986448288,[],0
+V8b,store_category,sc:STORE_010|Grocery & Food,2,0.7766085998155177,0.03886259999126196,[],0
+V8b,store_category,sc:STORE_010|Grocery & Food,3,0.6755109999794513,0.0392106999643147,[],0
+V8b,store_category,sc:STORE_010|Home & Household,0,0.4797517000697553,0.0465875999070704,[],0
+V8b,store_category,sc:STORE_010|Home & Household,1,0.5690180999226868,0.039463300025090575,[],0
+V8b,store_category,sc:STORE_010|Home & Household,2,0.6401657999958843,0.03912139986641705,[],0
+V8b,store_category,sc:STORE_010|Home & Household,3,0.6015811997931451,0.042634000070393085,[],0
+V8b,store_category,sc:STORE_010|Toys & Hobbies,0,0.5052976000588387,0.03819760004989803,[],0
+V8b,store_category,sc:STORE_010|Toys & Hobbies,1,0.4941578998696059,0.03946699993684888,[],0
+V8b,store_category,sc:STORE_010|Toys & Hobbies,2,0.4555303000379354,0.03885959996841848,[],0
+V8b,store_category,sc:STORE_010|Toys & Hobbies,3,0.4807943000923842,0.04268370009958744,[],0
+V8b,total,total,0,0.6228340999223292,0.03915480012074113,[],0
+V8b,total,total,1,0.7496302002109587,0.05099039990454912,[],0
+V8b,total,total,2,0.6856154999695718,0.0481283999979496,[],0
+V8b,total,total,3,0.7779155001044273,0.039656899869441986,[],0

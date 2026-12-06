@@ -1,0 +1,121 @@
+level,unique_id,holiday,min_effect,max_effect
+total,total,Ashura,0.0,0.0
+total,total,Christmas,-977.8927283999999,340.09560396
+total,total,New Year,-197.147209446,0.0
+total,total,Pongal,-84.37907646000001,285.92916462
+total,total,Republic Day,0.0,132.150329388
+total,total,Milad-un-Nabi,0.0,62.095084758
+total,total,Maha Shivaratri,0.0,105.067689138
+total,total,Holi,-14.309272803599999,278.57676438000004
+total,total,Ram Navami,0.0,11.8958256666
+total,total,Dr. B. R. Ambedkar's Jayanti,0.0,40.719267972
+total,total,Mahavir Jayanti,0.0,55.570356018
+total,total,Good Friday,0.0,154.711825308
+total,total,Buddha Purnima,0.0,32.246149572
+total,total,Independence Day,0.0,123.515147214
+total,total,Janmashtami (Vaishnava),0.0,29.05373718
+total,total,Eid,-57.012526404,137.89182015
+total,total,Ganesh Chaturthi,-28.310960700000003,322.35967764000003
+total,total,Onam,0.0,335.99370996
+total,total,Gandhi Jayanti,0.0,23.589355032
+total,total,Dussehra,0.0,304.41512016
+total,total,Diwali,-67.85097110999999,277.59980232000004
+total,total,Eid al-Adha,0.0,206.00616762
+total,total,Guru Nanak's Jayanti,-24.398123454,0.0
+total,total,Muharram,0.0,20.124539316
+category,cat:Grocery & Food,Ashura,0.0,0.0
+category,cat:Grocery & Food,Christmas,-553.17926048,198.50954368
+category,cat:Grocery & Food,New Year,-123.00689072,0.0
+category,cat:Grocery & Food,Pongal,-41.423730992,221.6655672
+category,cat:Grocery & Food,Republic Day,0.0,53.341587544
+category,cat:Grocery & Food,Milad-un-Nabi,0.0,93.782847536
+category,cat:Grocery & Food,Maha Shivaratri,0.0,74.12613381599999
+category,cat:Grocery & Food,Holi,-3.8511940712,142.39552432
+category,cat:Grocery & Food,Ram Navami,0.0,10.5721601048
+category,cat:Grocery & Food,Dr. B. R. Ambedkar's Jayanti,0.0,14.260131256000001
+category,cat:Grocery & Food,Mahavir Jayanti,0.0,33.503689519999995
+category,cat:Grocery & Food,Good Friday,0.0,103.72949299999999
+category,cat:Grocery & Food,Buddha Purnima,0.0,20.49294856
+category,cat:Grocery & Food,Independence Day,0.0,68.911021872
+category,cat:Grocery & Food,Janmashtami (Vaishnava),0.0,3.4868836632
+category,cat:Grocery & Food,Eid,-43.799162064,87.27694824800001
+category,cat:Grocery & Food,Ganesh Chaturthi,-12.256629896,189.84254016
+category,cat:Grocery & Food,Onam,0.0,208.11919799999998
+category,cat:Grocery & Food,Gandhi Jayanti,0.0,1.3363295232
+category,cat:Grocery & Food,Dussehra,0.0,186.45453008
+category,cat:Grocery & Food,Diwali,-43.984569384000004,168.36931776
+category,cat:Grocery & Food,Eid al-Adha,0.0,136.77830656
+category,cat:Grocery & Food,Guru Nanak's Jayanti,-14.709508464,0.0
+category,cat:Grocery & Food,Muharram,-2.4941477231999998,0.0
+store,store:STORE_001,Ashura,0.0,0.0
+store,store:STORE_001,Christmas,-113.8181572,65.97590934
+store,store:STORE_001,New Year,-30.39701581,0.0
+store,store:STORE_001,Pongal,-5.281371847,43.48198523
+store,store:STORE_001,Republic Day,0.0,33.18960306
+store,store:STORE_001,Milad-un-Nabi,0.0,16.905959394
+store,store:STORE_001,Maha Shivaratri,0.0,16.075450626
+store,store:STORE_001,Holi,-9.654725403,33.601019
+store,store:STORE_001,Ram Navami,-6.303570297,0.0
+store,store:STORE_001,Dr. B. R. Ambedkar's Jayanti,0.0,0.11879814534
+store,store:STORE_001,Mahavir Jayanti,0.0,9.708648711999999
+store,store:STORE_001,Good Friday,0.0,13.551806486
+store,store:STORE_001,Buddha Purnima,0.0,11.968153217
+store,store:STORE_001,Independence Day,0.0,14.627818490000001
+store,store:STORE_001,Janmashtami (Vaishnava),-11.304524893999998,0.0
+store,store:STORE_001,Eid,-0.650869643,26.717682956
+store,store:STORE_001,Ganesh Chaturthi,0.0,31.63390859
+store,store:STORE_001,Onam,-8.077924098,45.919134299999996
+store,store:STORE_001,Gandhi Jayanti,0.0,5.733418004
+store,store:STORE_001,Dussehra,0.0,44.39012249
+store,store:STORE_001,Diwali,-0.7366177557,44.35590061
+store,store:STORE_001,Eid al-Adha,0.0,21.963570335
+store,store:STORE_001,Guru Nanak's Jayanti,-2.866909271,0.0
+store,store:STORE_001,Muharram,0.0,2.8817847320000003
+store_category,sc:STORE_001|Grocery & Food,Ashura,0.0,0.0
+store_category,sc:STORE_001|Grocery & Food,Christmas,-58.59815808,40.719577359999995
+store_category,sc:STORE_001|Grocery & Food,New Year,-11.240113962,0.0
+store_category,sc:STORE_001|Grocery & Food,Pongal,-5.821808300000001,28.88431546
+store_category,sc:STORE_001|Grocery & Food,Republic Day,0.0,16.913291779999998
+store_category,sc:STORE_001|Grocery & Food,Milad-un-Nabi,0.0,13.459159252
+store_category,sc:STORE_001|Grocery & Food,Maha Shivaratri,0.0,9.854743205999998
+store_category,sc:STORE_001|Grocery & Food,Holi,-6.875537592000001,21.22260294
+store_category,sc:STORE_001|Grocery & Food,Ram Navami,-6.432657000000001,0.0
+store_category,sc:STORE_001|Grocery & Food,Dr. B. R. Ambedkar's Jayanti,-5.401393074,0.0
+store_category,sc:STORE_001|Grocery & Food,Mahavir Jayanti,-3.81663513,0.0
+store_category,sc:STORE_001|Grocery & Food,Good Friday,0.0,14.221971455999999
+store_category,sc:STORE_001|Grocery & Food,Buddha Purnima,0.0,8.310367450000001
+store_category,sc:STORE_001|Grocery & Food,Independence Day,-0.6233139682,0.0
+store_category,sc:STORE_001|Grocery & Food,Janmashtami (Vaishnava),-2.317186102,0.0
+store_category,sc:STORE_001|Grocery & Food,Eid,-1.0539424434,11.848426744
+store_category,sc:STORE_001|Grocery & Food,Ganesh Chaturthi,-4.451405574,17.08347718
+store_category,sc:STORE_001|Grocery & Food,Onam,-3.4928428919999996,24.91493312
+store_category,sc:STORE_001|Grocery & Food,Gandhi Jayanti,0.0,11.126142412
+store_category,sc:STORE_001|Grocery & Food,Dussehra,0.0,29.53045788
+store_category,sc:STORE_001|Grocery & Food,Diwali,-4.9191904300000004,23.04608768
+store_category,sc:STORE_001|Grocery & Food,Eid al-Adha,0.0,14.172181254
+store_category,sc:STORE_001|Grocery & Food,Guru Nanak's Jayanti,0.0,2.245854842
+store_category,sc:STORE_001|Grocery & Food,Muharram,-4.375216076,0.0
+series,STORE_001|PROD_0019,Ashura,0.0,0.0
+series,STORE_001|PROD_0019,Christmas,-2.33762112,1.651329198
+series,STORE_001|PROD_0019,New Year,-1.683366876,0.0
+series,STORE_001|PROD_0019,Pongal,-1.4465912939999999,3.6668165399999997
+series,STORE_001|PROD_0019,Republic Day,-0.38367477,0.0
+series,STORE_001|PROD_0019,Milad-un-Nabi,0.0,0.492292782
+series,STORE_001|PROD_0019,Maha Shivaratri,0.0,2.3486094
+series,STORE_001|PROD_0019,Holi,-2.76528744,2.4483276000000003
+series,STORE_001|PROD_0019,Ram Navami,-0.40624137,0.0
+series,STORE_001|PROD_0019,Dr. B. R. Ambedkar's Jayanti,-1.252423206,0.0
+series,STORE_001|PROD_0019,Mahavir Jayanti,-0.55034505,0.0
+series,STORE_001|PROD_0019,Good Friday,-0.460245114,0.0
+series,STORE_001|PROD_0019,Buddha Purnima,0.0,1.246545594
+series,STORE_001|PROD_0019,Independence Day,-1.338429042,0.0
+series,STORE_001|PROD_0019,Janmashtami (Vaishnava),0.0,0.675506574
+series,STORE_001|PROD_0019,Eid,-2.6084304,2.0838798
+series,STORE_001|PROD_0019,Ganesh Chaturthi,-2.0994037199999998,2.7149436
+series,STORE_001|PROD_0019,Onam,-1.529975286,2.574261
+series,STORE_001|PROD_0019,Gandhi Jayanti,0.0,0.738194724
+series,STORE_001|PROD_0019,Dussehra,-1.104923988,4.118858100000001
+series,STORE_001|PROD_0019,Diwali,-1.436190084,2.34806976
+series,STORE_001|PROD_0019,Eid al-Adha,0.0,1.522011024
+series,STORE_001|PROD_0019,Guru Nanak's Jayanti,-0.204236604,0.0
+series,STORE_001|PROD_0019,Muharram,0.0,0.0822942594

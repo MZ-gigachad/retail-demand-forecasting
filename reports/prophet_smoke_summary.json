@@ -1,0 +1,19 @@
+{
+  "status": "smoke_completed",
+  "protocol": "fixed_origin_no_refit",
+  "origin": "2015-05-21",
+  "aggregate_series": 44,
+  "individual_series": 40,
+  "attempted_fits": 84,
+  "successful_prophet_forecasts": 84,
+  "fallback_series": 0,
+  "fallback_share": 0.0,
+  "forecast_rows": 10080,
+  "workers": 2,
+  "wall_seconds": 27.1861390999984,
+  "estimated_336_fit_serial_seconds": 202.89742680080235,
+  "estimated_336_fit_parallel_seconds": 108.7445563999936,
+  "future_regressors": [],
+  "test_targets_loaded": false,
+  "production_model": false
+}

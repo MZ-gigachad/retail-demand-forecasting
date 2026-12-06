@@ -1,0 +1,337 @@
+variant,unique_id,level,block,fit_seconds,predict_seconds,yearly_seasonality
+regularized_grid_winner,cat:Grocery & Food,category,0,0.5334927001968026,0.11257060011848807,15
+regularized_grid_winner,cat:Home & Household,category,0,0.5682021998800337,0.08349179988726974,15
+regularized_grid_winner,cat:Toys & Hobbies,category,0,0.49087950005196035,0.08253069990314543,15
+regularized_grid_winner,STORE_001|PROD_0019,series,0,0.41157039999961853,0.08004140015691519,5
+regularized_grid_winner,STORE_001|PROD_0036,series,0,0.4028955998364836,0.0898560001514852,5
+regularized_grid_winner,STORE_001|PROD_0100,series,0,0.2674103998579085,0.08103170013055205,5
+regularized_grid_winner,STORE_002|PROD_0031,series,0,0.3936448998283595,0.0760105000808835,5
+regularized_grid_winner,STORE_002|PROD_0062,series,0,0.3826081999577582,0.07683510007336736,5
+regularized_grid_winner,STORE_002|PROD_0080,series,0,0.3373368000611663,0.08674170006997883,5
+regularized_grid_winner,STORE_002|PROD_0108,series,0,0.407733199885115,0.08664310001768172,5
+regularized_grid_winner,STORE_003|PROD_0010,series,0,0.32870039995759726,0.07861940003931522,5
+regularized_grid_winner,STORE_003|PROD_0011,series,0,0.45113439997658134,0.07748400000855327,5
+regularized_grid_winner,STORE_003|PROD_0077,series,0,0.3948238999582827,0.07639469997957349,5
+regularized_grid_winner,STORE_003|PROD_0097,series,0,0.2634064999874681,0.07620809995569289,5
+regularized_grid_winner,STORE_004|PROD_0046,series,0,0.4390014000236988,0.08299810020253062,5
+regularized_grid_winner,STORE_004|PROD_0077,series,0,0.4042885999660939,0.07688380009494722,5
+regularized_grid_winner,STORE_004|PROD_0081,series,0,0.3726944997906685,0.0767520999070257,5
+regularized_grid_winner,STORE_004|PROD_0092,series,0,0.12995110009796917,0.07418140000663698,False
+regularized_grid_winner,STORE_005|PROD_0012,series,0,0.14439959987066686,0.07687639980576932,False
+regularized_grid_winner,STORE_005|PROD_0015,series,0,0.4189863000065088,0.08382049994543195,5
+regularized_grid_winner,STORE_005|PROD_0049,series,0,0.21429080003872514,0.08355119987390935,False
+regularized_grid_winner,STORE_005|PROD_0050,series,0,0.3610626000445336,0.07543150009587407,5
+regularized_grid_winner,STORE_006|PROD_0008,series,0,0.2779564999509603,0.0766935998108238,5
+regularized_grid_winner,STORE_006|PROD_0012,series,0,0.12426970014348626,0.0725662000477314,False
+regularized_grid_winner,STORE_006|PROD_0020,series,0,0.4374448999296874,0.08999729994684458,5
+regularized_grid_winner,STORE_006|PROD_0035,series,0,0.43742959992960095,0.0746485001873225,5
+regularized_grid_winner,STORE_006|PROD_0068,series,0,0.39486289978958666,0.08415209990926087,5
+regularized_grid_winner,STORE_006|PROD_0081,series,0,0.44140850007534027,0.07550359982997179,5
+regularized_grid_winner,STORE_006|PROD_0108,series,0,0.38975990004837513,0.0867794998921454,5
+regularized_grid_winner,STORE_007|PROD_0020,series,0,0.4866981999948621,0.07590109994634986,5
+regularized_grid_winner,STORE_007|PROD_0085,series,0,0.38658639998175204,0.07857110002078116,5
+regularized_grid_winner,STORE_007|PROD_0095,series,0,0.18239609990268946,0.07361200009472668,False
+regularized_grid_winner,STORE_008|PROD_0046,series,0,0.37642730004154146,0.08001010003499687,5
+regularized_grid_winner,STORE_008|PROD_0074,series,0,0.2165171999949962,0.07592589990235865,5
+regularized_grid_winner,STORE_009|PROD_0007,series,0,0.49607750005088747,0.08169310004450381,5
+regularized_grid_winner,STORE_009|PROD_0008,series,0,0.28780029993504286,0.08282299991697073,5
+regularized_grid_winner,STORE_009|PROD_0020,series,0,0.3982669999822974,0.07649150001816452,5
+regularized_grid_winner,STORE_009|PROD_0022,series,0,0.4654737999662757,0.07666949997656047,5
+regularized_grid_winner,STORE_009|PROD_0049,series,0,0.1913587001617998,0.07506730011664331,False
+regularized_grid_winner,STORE_009|PROD_0074,series,0,0.2513615998905152,0.08472859999164939,5
+regularized_grid_winner,STORE_010|PROD_0011,series,0,0.4219813998788595,0.07562780007719994,5
+regularized_grid_winner,STORE_010|PROD_0040,series,0,0.31585279991850257,0.0770541001111269,5
+regularized_grid_winner,STORE_010|PROD_0081,series,0,0.43847279995679855,0.07728499989025295,5
+regularized_grid_winner,store:STORE_001,store,0,0.5668313000351191,0.0873773000203073,15
+regularized_grid_winner,store:STORE_002,store,0,0.49797500018030405,0.07930460013449192,15
+regularized_grid_winner,store:STORE_003,store,0,0.5752342999912798,0.07886989996768534,15
+regularized_grid_winner,store:STORE_004,store,0,0.4734507999382913,0.07917959988117218,15
+regularized_grid_winner,store:STORE_005,store,0,0.4916492998600006,0.07947140000760555,15
+regularized_grid_winner,store:STORE_006,store,0,0.5689801999833435,0.078440299956128,15
+regularized_grid_winner,store:STORE_007,store,0,0.434661699924618,0.0789848999120295,15
+regularized_grid_winner,store:STORE_008,store,0,0.5307709998451173,0.0830674001481384,15
+regularized_grid_winner,store:STORE_009,store,0,0.5362716999370605,0.07881260011345148,15
+regularized_grid_winner,store:STORE_010,store,0,0.5688567999750376,0.08044259995222092,15
+regularized_grid_winner,sc:STORE_001|Grocery & Food,store_category,0,0.5019631998147815,0.10913509991951287,15
+regularized_grid_winner,sc:STORE_001|Home & Household,store_category,0,0.5009685999248177,0.08699649991467595,15
+regularized_grid_winner,sc:STORE_001|Toys & Hobbies,store_category,0,0.5463638000655919,0.07840120000764728,15
+regularized_grid_winner,sc:STORE_002|Grocery & Food,store_category,0,0.458211500197649,0.07886620005592704,15
+regularized_grid_winner,sc:STORE_002|Home & Household,store_category,0,0.5801531998440623,0.09036269993521273,15
+regularized_grid_winner,sc:STORE_002|Toys & Hobbies,store_category,0,0.46426849998533726,0.0857088000047952,15
+regularized_grid_winner,sc:STORE_003|Grocery & Food,store_category,0,0.5660806999076158,0.07992430008016527,15
+regularized_grid_winner,sc:STORE_003|Home & Household,store_category,0,0.45796089991927147,0.0885069000069052,15
+regularized_grid_winner,sc:STORE_003|Toys & Hobbies,store_category,0,0.4979558999184519,0.09656540001742542,15
+regularized_grid_winner,sc:STORE_004|Grocery & Food,store_category,0,0.5368957999162376,0.07898969994857907,15
+regularized_grid_winner,sc:STORE_004|Home & Household,store_category,0,0.517663799924776,0.07859749998897314,15
+regularized_grid_winner,sc:STORE_004|Toys & Hobbies,store_category,0,0.5054428998846561,0.07936070021241903,15
+regularized_grid_winner,sc:STORE_005|Grocery & Food,store_category,0,0.5138403000310063,0.07943859999068081,15
+regularized_grid_winner,sc:STORE_005|Home & Household,store_category,0,0.5532485998701304,0.07942339987494051,15
+regularized_grid_winner,sc:STORE_005|Toys & Hobbies,store_category,0,0.4801584000233561,0.08059230004437268,15
+regularized_grid_winner,sc:STORE_006|Grocery & Food,store_category,0,0.47719780006445944,0.08127159997820854,15
+regularized_grid_winner,sc:STORE_006|Home & Household,store_category,0,0.49316619988530874,0.07919279998168349,15
+regularized_grid_winner,sc:STORE_006|Toys & Hobbies,store_category,0,0.593715300085023,0.08020840003155172,15
+regularized_grid_winner,sc:STORE_007|Grocery & Food,store_category,0,0.49261690001003444,0.08018339984118938,15
+regularized_grid_winner,sc:STORE_007|Home & Household,store_category,0,0.46752130007371306,0.08916960004717112,15
+regularized_grid_winner,sc:STORE_007|Toys & Hobbies,store_category,0,0.4814209998585284,0.07932940009050071,15
+regularized_grid_winner,sc:STORE_008|Grocery & Food,store_category,0,0.48684340016916394,0.07890409999527037,15
+regularized_grid_winner,sc:STORE_008|Home & Household,store_category,0,0.46608659997582436,0.0793930001091212,15
+regularized_grid_winner,sc:STORE_008|Toys & Hobbies,store_category,0,0.49973720009438694,0.08132349979132414,15
+regularized_grid_winner,sc:STORE_009|Grocery & Food,store_category,0,0.5101087000221014,0.07923360005952418,15
+regularized_grid_winner,sc:STORE_009|Home & Household,store_category,0,0.4856487000361085,0.07860319991596043,15
+regularized_grid_winner,sc:STORE_009|Toys & Hobbies,store_category,0,0.46621010010130703,0.0796074999962002,15
+regularized_grid_winner,sc:STORE_010|Grocery & Food,store_category,0,0.4855915999505669,0.089457499794662,15
+regularized_grid_winner,sc:STORE_010|Home & Household,store_category,0,0.4577570999972522,0.07991349999792874,15
+regularized_grid_winner,sc:STORE_010|Toys & Hobbies,store_category,0,0.46865190006792545,0.07884240010753274,15
+regularized_grid_winner,total,total,0,0.5668160000350326,0.09826849983073771,15
+regularized_grid_winner,cat:Grocery & Food,category,1,0.55916259996593,0.09008080000057817,15
+regularized_grid_winner,cat:Home & Household,category,1,0.586834599962458,0.07984180003404617,15
+regularized_grid_winner,cat:Toys & Hobbies,category,1,0.4967118001077324,0.08146839984692633,15
+regularized_grid_winner,STORE_001|PROD_0019,series,1,0.3902906000148505,0.09090649988502264,5
+regularized_grid_winner,STORE_001|PROD_0036,series,1,0.3970953000243753,0.08267329982481897,5
+regularized_grid_winner,STORE_001|PROD_0100,series,1,0.2612991000059992,0.07558940001763403,5
+regularized_grid_winner,STORE_002|PROD_0031,series,1,0.35059090005233884,0.07574940007179976,5
+regularized_grid_winner,STORE_002|PROD_0062,series,1,0.41542540001682937,0.075248499866575,5
+regularized_grid_winner,STORE_002|PROD_0080,series,1,0.32652069977484643,0.08816420007497072,5
+regularized_grid_winner,STORE_002|PROD_0108,series,1,0.44275239994749427,0.07568280003033578,5
+regularized_grid_winner,STORE_003|PROD_0010,series,1,0.30256829992868006,0.0805163998156786,5
+regularized_grid_winner,STORE_003|PROD_0011,series,1,0.39269730006344616,0.07592700002714992,5
+regularized_grid_winner,STORE_003|PROD_0077,series,1,0.39347310015000403,0.07677450007759035,5
+regularized_grid_winner,STORE_003|PROD_0097,series,1,0.26245340006425977,0.1069192998111248,5
+regularized_grid_winner,STORE_004|PROD_0046,series,1,0.5159346000291407,0.07418410014361143,5
+regularized_grid_winner,STORE_004|PROD_0077,series,1,0.36798950005322695,0.0766225999686867,5
+regularized_grid_winner,STORE_004|PROD_0081,series,1,0.5060457000508904,0.07493590004742146,5
+regularized_grid_winner,STORE_004|PROD_0092,series,1,0.14175860001705587,0.07281720009632409,False
+regularized_grid_winner,STORE_005|PROD_0012,series,1,0.14337820000946522,0.08874549996107817,False
+regularized_grid_winner,STORE_005|PROD_0015,series,1,0.5252412999980152,0.07709400006569922,5
+regularized_grid_winner,STORE_005|PROD_0049,series,1,0.20663669984787703,0.07308600004762411,False
+regularized_grid_winner,STORE_005|PROD_0050,series,1,0.40430599986575544,0.07623360003344715,5
+regularized_grid_winner,STORE_006|PROD_0008,series,1,0.29949759994633496,0.07680850010365248,5
+regularized_grid_winner,STORE_006|PROD_0012,series,1,0.1986537000630051,0.07568280003033578,False
+regularized_grid_winner,STORE_006|PROD_0020,series,1,0.43937429995276034,0.07645699987187982,5
+regularized_grid_winner,STORE_006|PROD_0035,series,1,0.40196520020253956,0.07493830006569624,5
+regularized_grid_winner,STORE_006|PROD_0068,series,1,0.43890740000642836,0.07616389985196292,5
+regularized_grid_winner,STORE_006|PROD_0081,series,1,0.38169829989783466,0.08493490004912019,5
+regularized_grid_winner,STORE_006|PROD_0108,series,1,0.41034280019812286,0.07892300002276897,5
+regularized_grid_winner,STORE_007|PROD_0020,series,1,0.3785566999576986,0.07633549999445677,5
+regularized_grid_winner,STORE_007|PROD_0085,series,1,0.38495049998164177,0.07818989991210401,5
+regularized_grid_winner,STORE_007|PROD_0095,series,1,0.16522369999438524,0.07295430009253323,False
+regularized_grid_winner,STORE_008|PROD_0046,series,1,0.4780910999979824,0.10770280007272959,5
+regularized_grid_winner,STORE_008|PROD_0074,series,1,0.21314960019662976,0.08729550009593368,5
+regularized_grid_winner,STORE_009|PROD_0007,series,1,0.40023860009387136,0.07600310002453625,5
+regularized_grid_winner,STORE_009|PROD_0008,series,1,0.2764304999727756,0.0772738999221474,5
+regularized_grid_winner,STORE_009|PROD_0020,series,1,0.46928739990107715,0.08495639986358583,5
+regularized_grid_winner,STORE_009|PROD_0022,series,1,0.42936090007424355,0.09044239996001124,5
+regularized_grid_winner,STORE_009|PROD_0049,series,1,0.18665889999829233,0.08183749997988343,False
+regularized_grid_winner,STORE_009|PROD_0074,series,1,0.26093999994918704,0.07626269990578294,5
+regularized_grid_winner,STORE_010|PROD_0011,series,1,0.38284269999712706,0.07554270001128316,5
+regularized_grid_winner,STORE_010|PROD_0040,series,1,0.35911570000462234,0.07629089988768101,5
+regularized_grid_winner,STORE_010|PROD_0081,series,1,0.5626034999731928,0.07550789997912943,5
+regularized_grid_winner,store:STORE_001,store,1,0.5607058999594301,0.07976759993471205,15
+regularized_grid_winner,store:STORE_002,store,1,0.5092279000673443,0.08087889989838004,15
+regularized_grid_winner,store:STORE_003,store,1,0.520201199920848,0.08041950012557209,15
+regularized_grid_winner,store:STORE_004,store,1,0.4716251001227647,0.07956149987876415,15
+regularized_grid_winner,store:STORE_005,store,1,0.5426797999534756,0.07879619998857379,15
+regularized_grid_winner,store:STORE_006,store,1,0.48738500010222197,0.07971090008504689,15
+regularized_grid_winner,store:STORE_007,store,1,0.44861950003542006,0.08584770001471043,15
+regularized_grid_winner,store:STORE_008,store,1,0.4978690999560058,0.08006140007637441,15
+regularized_grid_winner,store:STORE_009,store,1,0.4885358999017626,0.07939999992959201,15
+regularized_grid_winner,store:STORE_010,store,1,0.617932700086385,0.09486870002001524,15
+regularized_grid_winner,sc:STORE_001|Grocery & Food,store_category,1,0.5970179999712855,0.08019520016387105,15
+regularized_grid_winner,sc:STORE_001|Home & Household,store_category,1,0.4949086999986321,0.07873909990303218,15
+regularized_grid_winner,sc:STORE_001|Toys & Hobbies,store_category,1,0.5766083998605609,0.07887910003773868,15
+regularized_grid_winner,sc:STORE_002|Grocery & Food,store_category,1,0.5188373001292348,0.08315849979408085,15
+regularized_grid_winner,sc:STORE_002|Home & Household,store_category,1,0.5849488000385463,0.07797779981046915,15
+regularized_grid_winner,sc:STORE_002|Toys & Hobbies,store_category,1,0.5612270999699831,0.07949589984491467,15
+regularized_grid_winner,sc:STORE_003|Grocery & Food,store_category,1,0.5782443000935018,0.07950480002909899,15
+regularized_grid_winner,sc:STORE_003|Home & Household,store_category,1,0.4915642000269145,0.09126970008946955,15
+regularized_grid_winner,sc:STORE_003|Toys & Hobbies,store_category,1,0.457524900091812,0.07827479997649789,15
+regularized_grid_winner,sc:STORE_004|Grocery & Food,store_category,1,0.5712479001376778,0.07991099986247718,15
+regularized_grid_winner,sc:STORE_004|Home & Household,store_category,1,0.5190407999325544,0.08739309990778565,15
+regularized_grid_winner,sc:STORE_004|Toys & Hobbies,store_category,1,0.5164475999772549,0.0801528999581933,15
+regularized_grid_winner,sc:STORE_005|Grocery & Food,store_category,1,0.5111667001619935,0.0789379000198096,15
+regularized_grid_winner,sc:STORE_005|Home & Household,store_category,1,0.5377072000410408,0.0782650001347065,15
+regularized_grid_winner,sc:STORE_005|Toys & Hobbies,store_category,1,0.4994537001475692,0.0918359998613596,15
+regularized_grid_winner,sc:STORE_006|Grocery & Food,store_category,1,0.5002731999848038,0.07993189990520477,15
+regularized_grid_winner,sc:STORE_006|Home & Household,store_category,1,0.5234341998584569,0.07926500006578863,15
+regularized_grid_winner,sc:STORE_006|Toys & Hobbies,store_category,1,0.5160037998575717,0.0883826999925077,15
+regularized_grid_winner,sc:STORE_007|Grocery & Food,store_category,1,0.47178410016931593,0.08166370005346835,15
+regularized_grid_winner,sc:STORE_007|Home & Household,store_category,1,0.4804424000903964,0.079053700203076,15
+regularized_grid_winner,sc:STORE_007|Toys & Hobbies,store_category,1,0.49857429997064173,0.07886569993570447,15
+regularized_grid_winner,sc:STORE_008|Grocery & Food,store_category,1,0.5865698999259621,0.0887372000142932,15
+regularized_grid_winner,sc:STORE_008|Home & Household,store_category,1,0.6836790000088513,0.08696389989927411,15
+regularized_grid_winner,sc:STORE_008|Toys & Hobbies,store_category,1,0.503882999997586,0.0807322000619024,15
+regularized_grid_winner,sc:STORE_009|Grocery & Food,store_category,1,0.5126354000531137,0.0772763998247683,15
+regularized_grid_winner,sc:STORE_009|Home & Household,store_category,1,0.5500332999508828,0.08588889986276627,15
+regularized_grid_winner,sc:STORE_009|Toys & Hobbies,store_category,1,0.5550964998546988,0.0780975001398474,15
+regularized_grid_winner,sc:STORE_010|Grocery & Food,store_category,1,0.5837452998384833,0.08110759989358485,15
+regularized_grid_winner,sc:STORE_010|Home & Household,store_category,1,0.4987498000264168,0.08637909987010062,15
+regularized_grid_winner,sc:STORE_010|Toys & Hobbies,store_category,1,0.47957820002920926,0.08258730010129511,15
+regularized_grid_winner,total,total,1,0.6648966001812369,0.08165679988451302,15
+regularized_grid_winner,cat:Grocery & Food,category,2,0.6042057999875396,0.08196890004910529,15
+regularized_grid_winner,cat:Home & Household,category,2,0.5148273999802768,0.09387710015289485,15
+regularized_grid_winner,cat:Toys & Hobbies,category,2,0.562485900009051,0.09022320015355945,15
+regularized_grid_winner,STORE_001|PROD_0019,series,2,0.49115170002914965,0.07609349978156388,5
+regularized_grid_winner,STORE_001|PROD_0036,series,2,0.3730339000467211,0.09398939996026456,5
+regularized_grid_winner,STORE_001|PROD_0100,series,2,0.2370956998784095,0.09555540001019835,5
+regularized_grid_winner,STORE_002|PROD_0031,series,2,0.5037326000165194,0.07607439998537302,5
+regularized_grid_winner,STORE_002|PROD_0062,series,2,0.4511786999646574,0.07556839985772967,5
+regularized_grid_winner,STORE_002|PROD_0080,series,2,0.32399920001626015,0.07630079984664917,5
+regularized_grid_winner,STORE_002|PROD_0108,series,2,0.38070770003832877,0.09348439984023571,5
+regularized_grid_winner,STORE_003|PROD_0010,series,2,0.34137600008398294,0.07630219985730946,5
+regularized_grid_winner,STORE_003|PROD_0011,series,2,0.4284405999351293,0.07733400003053248,5
+regularized_grid_winner,STORE_003|PROD_0077,series,2,0.3662134001497179,0.07600710005499423,5
+regularized_grid_winner,STORE_003|PROD_0097,series,2,0.26848419988527894,0.07717809989117086,5
+regularized_grid_winner,STORE_004|PROD_0046,series,2,0.4426367001142353,0.08651049993932247,5
+regularized_grid_winner,STORE_004|PROD_0077,series,2,0.40759700001217425,0.07832069997675717,5
+regularized_grid_winner,STORE_004|PROD_0081,series,2,0.38526799995452166,0.07653209986165166,5
+regularized_grid_winner,STORE_004|PROD_0092,series,2,0.16328139998950064,0.07289579999633133,False
+regularized_grid_winner,STORE_005|PROD_0012,series,2,0.1401099998038262,0.07720070006325841,False
+regularized_grid_winner,STORE_005|PROD_0015,series,2,0.5388001999817789,0.0843060000333935,5
+regularized_grid_winner,STORE_005|PROD_0049,series,2,0.21723639988340437,0.08843030012212694,5
+regularized_grid_winner,STORE_005|PROD_0050,series,2,0.41435950016602874,0.0769370999187231,5
+regularized_grid_winner,STORE_006|PROD_0008,series,2,0.3175751999951899,0.07659170008264482,5
+regularized_grid_winner,STORE_006|PROD_0012,series,2,0.14266310003586113,0.07583350013010204,False
+regularized_grid_winner,STORE_006|PROD_0020,series,2,0.4394692999776453,0.07816999987699091,5
+regularized_grid_winner,STORE_006|PROD_0035,series,2,0.5411380999721587,0.08405070006847382,5
+regularized_grid_winner,STORE_006|PROD_0068,series,2,0.4621468000113964,0.08169810008257627,5
+regularized_grid_winner,STORE_006|PROD_0081,series,2,0.4106779000721872,0.07850669999606907,5
+regularized_grid_winner,STORE_006|PROD_0108,series,2,0.49646249995566905,0.08543329988606274,5
+regularized_grid_winner,STORE_007|PROD_0020,series,2,0.4369775999803096,0.08102379995398223,5
+regularized_grid_winner,STORE_007|PROD_0085,series,2,0.39625640003941953,0.08022719994187355,5
+regularized_grid_winner,STORE_007|PROD_0095,series,2,0.2155833002179861,0.07685469998978078,5
+regularized_grid_winner,STORE_008|PROD_0046,series,2,0.48480769991874695,0.08048249990679324,5
+regularized_grid_winner,STORE_008|PROD_0074,series,2,0.22194830002263188,0.07524620019830763,5
+regularized_grid_winner,STORE_009|PROD_0007,series,2,0.4432825001422316,0.07749229995533824,5
+regularized_grid_winner,STORE_009|PROD_0008,series,2,0.2997707000467926,0.0788614999037236,5
+regularized_grid_winner,STORE_009|PROD_0020,series,2,0.4506592000834644,0.07813800009898841,5
+regularized_grid_winner,STORE_009|PROD_0022,series,2,0.49449579999782145,0.09188339998945594,5
+regularized_grid_winner,STORE_009|PROD_0049,series,2,0.2699682000093162,0.08883200003765523,5
+regularized_grid_winner,STORE_009|PROD_0074,series,2,0.27431439980864525,0.08036860008724034,5
+regularized_grid_winner,STORE_010|PROD_0011,series,2,0.5377815999090672,0.07715619984082878,5
+regularized_grid_winner,STORE_010|PROD_0040,series,2,0.36122510000132024,0.07913989992812276,5
+regularized_grid_winner,STORE_010|PROD_0081,series,2,0.4453867000993341,0.07669349992647767,5
+regularized_grid_winner,store:STORE_001,store,2,0.5748892999254167,0.08064589998684824,15
+regularized_grid_winner,store:STORE_002,store,2,0.5034338000696152,0.08065500017255545,15
+regularized_grid_winner,store:STORE_003,store,2,0.5146881998516619,0.08328999998047948,15
+regularized_grid_winner,store:STORE_004,store,2,0.5446961000561714,0.08092479989863932,15
+regularized_grid_winner,store:STORE_005,store,2,0.5094320001080632,0.0809348002076149,15
+regularized_grid_winner,store:STORE_006,store,2,0.5906216001603752,0.09309120010584593,15
+regularized_grid_winner,store:STORE_007,store,2,0.4733188000973314,0.10461260005831718,15
+regularized_grid_winner,store:STORE_008,store,2,0.5889554999303073,0.08249039994552732,15
+regularized_grid_winner,store:STORE_009,store,2,0.5335342001635581,0.08206859999336302,15
+regularized_grid_winner,store:STORE_010,store,2,0.5539791998453438,0.0885926999617368,15
+regularized_grid_winner,sc:STORE_001|Grocery & Food,store_category,2,0.5280572001356632,0.0878989000339061,15
+regularized_grid_winner,sc:STORE_001|Home & Household,store_category,2,0.4792276998050511,0.07930339989252388,15
+regularized_grid_winner,sc:STORE_001|Toys & Hobbies,store_category,2,0.45154220005497336,0.07807189994491637,15
+regularized_grid_winner,sc:STORE_002|Grocery & Food,store_category,2,0.49798159999772906,0.09336100006476045,15
+regularized_grid_winner,sc:STORE_002|Home & Household,store_category,2,0.4637339999899268,0.0953414998948574,15
+regularized_grid_winner,sc:STORE_002|Toys & Hobbies,store_category,2,0.5988302999176085,0.07882219995371997,15
+regularized_grid_winner,sc:STORE_003|Grocery & Food,store_category,2,0.5696461999323219,0.07895500003360212,15
+regularized_grid_winner,sc:STORE_003|Home & Household,store_category,2,0.5908198000397533,0.07971690013073385,15
+regularized_grid_winner,sc:STORE_003|Toys & Hobbies,store_category,2,0.4764138001482934,0.08859980013221502,15
+regularized_grid_winner,sc:STORE_004|Grocery & Food,store_category,2,0.5392595999874175,0.07898989995010197,15
+regularized_grid_winner,sc:STORE_004|Home & Household,store_category,2,0.4820194998756051,0.08104479988105595,15
+regularized_grid_winner,sc:STORE_004|Toys & Hobbies,store_category,2,0.5474132001399994,0.11456470005214214,15
+regularized_grid_winner,sc:STORE_005|Grocery & Food,store_category,2,0.6454930000472814,0.0782067000400275,15
+regularized_grid_winner,sc:STORE_005|Home & Household,store_category,2,0.5044710000511259,0.0951481000520289,15
+regularized_grid_winner,sc:STORE_005|Toys & Hobbies,store_category,2,0.49172269995324314,0.08206019992940128,15
+regularized_grid_winner,sc:STORE_006|Grocery & Food,store_category,2,0.5281363998074085,0.09109749994240701,15
+regularized_grid_winner,sc:STORE_006|Home & Household,store_category,2,0.47831970010884106,0.09173580002970994,15
+regularized_grid_winner,sc:STORE_006|Toys & Hobbies,store_category,2,0.6583723998628557,0.0823206000495702,15
+regularized_grid_winner,sc:STORE_007|Grocery & Food,store_category,2,0.5744636999443173,0.0787523000035435,15
+regularized_grid_winner,sc:STORE_007|Home & Household,store_category,2,0.44440419995225966,0.08292629988864064,15
+regularized_grid_winner,sc:STORE_007|Toys & Hobbies,store_category,2,0.569981100037694,0.07801020005717874,15
+regularized_grid_winner,sc:STORE_008|Grocery & Food,store_category,2,0.5958296998869628,0.07940520020201802,15
+regularized_grid_winner,sc:STORE_008|Home & Household,store_category,2,0.5228017999324948,0.07864379999227822,15
+regularized_grid_winner,sc:STORE_008|Toys & Hobbies,store_category,2,0.4519348000176251,0.08077000011689961,15
+regularized_grid_winner,sc:STORE_009|Grocery & Food,store_category,2,0.5009236000478268,0.07927670003846288,15
+regularized_grid_winner,sc:STORE_009|Home & Household,store_category,2,0.47018459998071194,0.0788604998961091,15
+regularized_grid_winner,sc:STORE_009|Toys & Hobbies,store_category,2,0.5347331999801099,0.08164490014314651,15
+regularized_grid_winner,sc:STORE_010|Grocery & Food,store_category,2,0.509074600180611,0.07964000012725592,15
+regularized_grid_winner,sc:STORE_010|Home & Household,store_category,2,0.5232378002256155,0.08211760013364255,15
+regularized_grid_winner,sc:STORE_010|Toys & Hobbies,store_category,2,0.5008921001572162,0.07918619993142784,15
+regularized_grid_winner,total,total,2,0.6182000001426786,0.0784400999546051,15
+regularized_grid_winner,cat:Grocery & Food,category,3,0.5014445001725107,0.0967164000030607,15
+regularized_grid_winner,cat:Home & Household,category,3,0.5768685000948608,0.07853850000537932,15
+regularized_grid_winner,cat:Toys & Hobbies,category,3,0.5681570000015199,0.07808650005608797,15
+regularized_grid_winner,STORE_001|PROD_0019,series,3,0.36907300003804266,0.07680659997276962,5
+regularized_grid_winner,STORE_001|PROD_0036,series,3,0.366371399955824,0.08676249999552965,5
+regularized_grid_winner,STORE_001|PROD_0100,series,3,0.2706471998244524,0.08836230007000268,5
+regularized_grid_winner,STORE_002|PROD_0031,series,3,0.39573489991016686,0.07592369988560677,5
+regularized_grid_winner,STORE_002|PROD_0062,series,3,0.42801920021884143,0.07906530005857348,5
+regularized_grid_winner,STORE_002|PROD_0080,series,3,0.34991780016571283,0.07556309993378818,5
+regularized_grid_winner,STORE_002|PROD_0108,series,3,0.43029700010083616,0.09064660011790693,5
+regularized_grid_winner,STORE_003|PROD_0010,series,3,0.3334516000468284,0.07519540004432201,5
+regularized_grid_winner,STORE_003|PROD_0011,series,3,0.42169500002637506,0.0757222999818623,5
+regularized_grid_winner,STORE_003|PROD_0077,series,3,0.4092029999010265,0.07807289995253086,5
+regularized_grid_winner,STORE_003|PROD_0097,series,3,0.23989750002510846,0.07999469991773367,5
+regularized_grid_winner,STORE_004|PROD_0046,series,3,0.4582129998598248,0.084450300084427,5
+regularized_grid_winner,STORE_004|PROD_0077,series,3,0.4212932998780161,0.07761919987387955,5
+regularized_grid_winner,STORE_004|PROD_0081,series,3,0.3968734999652952,0.07598159997723997,5
+regularized_grid_winner,STORE_004|PROD_0092,series,3,0.15049839997664094,0.07363070012070239,False
+regularized_grid_winner,STORE_005|PROD_0012,series,3,0.1431950000114739,0.07491190009750426,False
+regularized_grid_winner,STORE_005|PROD_0015,series,3,0.46004500007256866,0.08540159999392927,5
+regularized_grid_winner,STORE_005|PROD_0049,series,3,0.23087110021151602,0.07889920007437468,5
+regularized_grid_winner,STORE_005|PROD_0050,series,3,0.38080409984104335,0.08091369993053377,5
+regularized_grid_winner,STORE_006|PROD_0008,series,3,0.2963684001006186,0.07632269989699125,5
+regularized_grid_winner,STORE_006|PROD_0012,series,3,0.1481523998081684,0.07242259988561273,False
+regularized_grid_winner,STORE_006|PROD_0020,series,3,0.44840159988962114,0.09527940000407398,5
+regularized_grid_winner,STORE_006|PROD_0035,series,3,0.48410619981586933,0.07684300001710653,5
+regularized_grid_winner,STORE_006|PROD_0068,series,3,0.4463311000727117,0.07566030020825565,5
+regularized_grid_winner,STORE_006|PROD_0081,series,3,0.46036379993893206,0.07614090014249086,5
+regularized_grid_winner,STORE_006|PROD_0108,series,3,0.41111369989812374,0.0839957999996841,5
+regularized_grid_winner,STORE_007|PROD_0020,series,3,0.3985220000613481,0.07556720008142292,5
+regularized_grid_winner,STORE_007|PROD_0085,series,3,0.41434919997118413,0.07883549993857741,5
+regularized_grid_winner,STORE_007|PROD_0095,series,3,0.2593281001318246,0.07691970001906157,5
+regularized_grid_winner,STORE_008|PROD_0046,series,3,0.41762339998967946,0.07565460004843771,5
+regularized_grid_winner,STORE_008|PROD_0074,series,3,0.2499497001990676,0.07485330011695623,5
+regularized_grid_winner,STORE_009|PROD_0007,series,3,0.38818070013076067,0.07606210000813007,5
+regularized_grid_winner,STORE_009|PROD_0008,series,3,0.31737210019491613,0.07724380004219711,5
+regularized_grid_winner,STORE_009|PROD_0020,series,3,0.4455663999542594,0.07744679995812476,5
+regularized_grid_winner,STORE_009|PROD_0022,series,3,0.5343158000614494,0.07458659983240068,5
+regularized_grid_winner,STORE_009|PROD_0049,series,3,0.2392019999679178,0.07724959985353053,5
+regularized_grid_winner,STORE_009|PROD_0074,series,3,0.2960050997789949,0.07639970001764596,5
+regularized_grid_winner,STORE_010|PROD_0011,series,3,0.5119662000797689,0.07646210002712905,5
+regularized_grid_winner,STORE_010|PROD_0040,series,3,0.3758960999548435,0.07808610005304217,5
+regularized_grid_winner,STORE_010|PROD_0081,series,3,0.6073734001256526,0.07755279983393848,5
+regularized_grid_winner,store:STORE_001,store,3,0.5086030999664217,0.08598750014789402,15
+regularized_grid_winner,store:STORE_002,store,3,0.523274099919945,0.08010330004617572,15
+regularized_grid_winner,store:STORE_003,store,3,0.5814892000053078,0.08591950009576976,15
+regularized_grid_winner,store:STORE_004,store,3,0.5606261000502855,0.08544830000028014,15
+regularized_grid_winner,store:STORE_005,store,3,0.5654247000347823,0.08185419999063015,15
+regularized_grid_winner,store:STORE_006,store,3,0.6626569000072777,0.0869998000562191,15
+regularized_grid_winner,store:STORE_007,store,3,0.4915877999737859,0.08437629998661578,15
+regularized_grid_winner,store:STORE_008,store,3,0.5616735999938101,0.08103940007276833,15
+regularized_grid_winner,store:STORE_009,store,3,0.5336855999194086,0.07981099979951978,15
+regularized_grid_winner,store:STORE_010,store,3,0.5705953999422491,0.07838539988733828,15
+regularized_grid_winner,sc:STORE_001|Grocery & Food,store_category,3,0.623021800071001,0.0797184999100864,15
+regularized_grid_winner,sc:STORE_001|Home & Household,store_category,3,0.5595609999727458,0.07758210017345846,15
+regularized_grid_winner,sc:STORE_001|Toys & Hobbies,store_category,3,0.4720215001143515,0.07836909987963736,15
+regularized_grid_winner,sc:STORE_002|Grocery & Food,store_category,3,0.5433809999376535,0.07706340006552637,15
+regularized_grid_winner,sc:STORE_002|Home & Household,store_category,3,0.541409800061956,0.07771109999157488,15
+regularized_grid_winner,sc:STORE_002|Toys & Hobbies,store_category,3,0.4813658001367003,0.0810686000622809,15
+regularized_grid_winner,sc:STORE_003|Grocery & Food,store_category,3,0.5319479999598116,0.08210129989311099,15
+regularized_grid_winner,sc:STORE_003|Home & Household,store_category,3,0.5218603999819607,0.07820100011304021,15
+regularized_grid_winner,sc:STORE_003|Toys & Hobbies,store_category,3,0.4751450000330806,0.07716790004633367,15
+regularized_grid_winner,sc:STORE_004|Grocery & Food,store_category,3,0.5794600998051465,0.08187709981575608,15
+regularized_grid_winner,sc:STORE_004|Home & Household,store_category,3,0.4649048999417573,0.0785451999399811,15
+regularized_grid_winner,sc:STORE_004|Toys & Hobbies,store_category,3,0.5359867999795824,0.07928299997001886,15
+regularized_grid_winner,sc:STORE_005|Grocery & Food,store_category,3,0.5802092000376433,0.08007300016470253,15
+regularized_grid_winner,sc:STORE_005|Home & Household,store_category,3,0.5347324998583645,0.08582370006479323,15
+regularized_grid_winner,sc:STORE_005|Toys & Hobbies,store_category,3,0.4833679001312703,0.07945969980210066,15
+regularized_grid_winner,sc:STORE_006|Grocery & Food,store_category,3,0.5228007999248803,0.08141390001401305,15
+regularized_grid_winner,sc:STORE_006|Home & Household,store_category,3,0.5473821999039501,0.07878239988349378,15
+regularized_grid_winner,sc:STORE_006|Toys & Hobbies,store_category,3,0.5271270000375807,0.09301389986649156,15
+regularized_grid_winner,sc:STORE_007|Grocery & Food,store_category,3,0.616096300072968,0.08037200011312962,15
+regularized_grid_winner,sc:STORE_007|Home & Household,store_category,3,0.4545305999927223,0.08176299999468029,15
+regularized_grid_winner,sc:STORE_007|Toys & Hobbies,store_category,3,0.5009980001486838,0.08187560015358031,15
+regularized_grid_winner,sc:STORE_008|Grocery & Food,store_category,3,0.5290761000942439,0.09375230013392866,15
+regularized_grid_winner,sc:STORE_008|Home & Household,store_category,3,0.5841667000204325,0.0842789001762867,15
+regularized_grid_winner,sc:STORE_008|Toys & Hobbies,store_category,3,0.5634003998711705,0.08122030016966164,15
+regularized_grid_winner,sc:STORE_009|Grocery & Food,store_category,3,0.5193999998737127,0.09486710000783205,15
+regularized_grid_winner,sc:STORE_009|Home & Household,store_category,3,0.513499400112778,0.07987809996120632,15
+regularized_grid_winner,sc:STORE_009|Toys & Hobbies,store_category,3,0.5055788999889046,0.07749029994010925,15
+regularized_grid_winner,sc:STORE_010|Grocery & Food,store_category,3,0.49393370002508163,0.08116389997303486,15
+regularized_grid_winner,sc:STORE_010|Home & Household,store_category,3,0.6109360000118613,0.08504220005124807,15
+regularized_grid_winner,sc:STORE_010|Toys & Hobbies,store_category,3,0.5115930000320077,0.07815630012191832,15
+regularized_grid_winner,total,total,3,0.5978041000198573,0.08147770003415644,15

@@ -1,0 +1,52 @@
+{
+  "model": "prophet",
+  "variant": "initial_calendar_only",
+  "split": "val",
+  "block": 0,
+  "origin": "2015-05-21",
+  "forecast_start": "2015-05-22",
+  "forecast_end": "2015-06-20",
+  "training_rows": 1574,
+  "forecast_rows": 30,
+  "cohort_series": 1068,
+  "parameters": {
+    "growth": "linear",
+    "weekly_seasonality": true,
+    "yearly_seasonality": 10,
+    "daily_seasonality": false,
+    "seasonality_mode": "additive",
+    "changepoint_prior_scale": 0.05,
+    "changepoint_range": 0.8,
+    "seasonality_prior_scale": 10.0,
+    "holidays_prior_scale": 10.0,
+    "interval_width": 0.8,
+    "uncertainty_samples": 500
+  },
+  "raw_metrics": {
+    "MAE": 84.52573117098419,
+    "RMSE": 107.30708829989858,
+    "WMAPE": 0.08303117010902179,
+    "MAPE_nonzero": 8.301922984283202,
+    "Bias": -61.48351401914883,
+    "n": 30,
+    "zero_share": 0.0
+  },
+  "clean_metrics": {
+    "MAE": 80.06102172975434,
+    "RMSE": 100.48990694701106,
+    "WMAPE": 0.07945189056872742,
+    "MAPE_nonzero": 7.960768554795834,
+    "Bias": -51.15018068581549,
+    "n": 30,
+    "zero_share": 0.0
+  },
+  "interval_coverage": 0.7666666666666667,
+  "skill_vs_best_baseline": -0.20564456680353072,
+  "train_seconds": 0.699215300148353,
+  "predict_seconds": 0.10844510002061725,
+  "negative_predictions_clipped": 0,
+  "interval_adjustments": 0,
+  "future_regressors": [],
+  "test_targets_loaded": false,
+  "production_model": false
+}

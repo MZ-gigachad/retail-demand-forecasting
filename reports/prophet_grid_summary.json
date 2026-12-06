@@ -1,0 +1,44 @@
+{
+  "status": "mini_grid_completed",
+  "structural_variant": "V8b",
+  "configurations": 16,
+  "model_fits": 256,
+  "forecast_rows": 7680,
+  "experiment_records": 32,
+  "raw_best_variant": "cps0.05_sps1_hps10",
+  "selected_variant": "cps0.01_sps1_hps1",
+  "selected_settings": {
+    "params": {
+      "yearly_seasonality": 15,
+      "changepoint_prior_scale": 0.01,
+      "seasonality_prior_scale": 1,
+      "holidays_prior_scale": 1
+    },
+    "regressors": [],
+    "holidays": true,
+    "conditional": false
+  },
+  "selected_full_params": {
+    "growth": "linear",
+    "weekly_seasonality": true,
+    "yearly_seasonality": 15,
+    "daily_seasonality": false,
+    "seasonality_mode": "additive",
+    "changepoint_prior_scale": 0.01,
+    "changepoint_range": 0.8,
+    "seasonality_prior_scale": 1,
+    "holidays_prior_scale": 1,
+    "interval_width": 0.9,
+    "uncertainty_samples": 0
+  },
+  "reference_variant": "cps0.05_sps10_hps10",
+  "reference_selection_score": 0.10811652992391146,
+  "selected_selection_score": 0.10860345597847333,
+  "relative_improvement_pct": -0.45037151571969414,
+  "selection_metric": "mean_total_category_WMAPE",
+  "regularization_tolerance": 0.01,
+  "wall_seconds": 120.84306740015745,
+  "test_targets_loaded": false,
+  "all_levels_confirmation_pending": true,
+  "configuration_frozen": false
+}

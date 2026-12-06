@@ -1,0 +1,26 @@
+{
+  "status": "structural_comparison_completed",
+  "configurations": 9,
+  "aggregate_series": 44,
+  "model_fits": 1584,
+  "forecast_rows": 47520,
+  "experiment_records": 36,
+  "primary_winner": "V8b",
+  "winner_settings": {
+    "params": {
+      "yearly_seasonality": 15
+    },
+    "regressors": [],
+    "holidays": true,
+    "conditional": false
+  },
+  "selection_metric": "equal_weight_mean_level_WMAPE",
+  "baseline_relative_tolerance": 0.01,
+  "conditional_variants": [
+    "V1",
+    "V2"
+  ],
+  "wall_seconds": 483.3429643998388,
+  "test_targets_loaded": false,
+  "configuration_frozen": false
+}
