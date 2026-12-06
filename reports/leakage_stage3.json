@@ -5,43 +5,43 @@
       "check": "Independent scaler provenance",
       "status": "PASS",
       "detail": "1,076 series scalers independently verified from 1,273,575 training rows",
-      "seconds": 0.56
+      "seconds": 0.74
     },
     {
       "check": "Training-only climatology provenance",
       "status": "PASS",
       "detail": "3,294 climatology rows recomputed from training-only observations",
-      "seconds": 0.51
+      "seconds": 0.57
     },
     {
       "check": "Numeric horizon-shift audit",
       "status": "PASS",
       "detail": "15 numerical lag checks; all history features marked horizon-shifted",
-      "seconds": 2.71
+      "seconds": 3.31
     },
     {
       "check": "Sampled artifact reproducibility",
       "status": "PASS",
       "detail": "Three sampled feature exports reproduced byte-for-byte; 24 pipeline files checked",
-      "seconds": 5.63
+      "seconds": 6.96
     },
     {
       "check": "Evaluation row ledger reconciliation",
       "status": "PASS",
       "detail": "1,669,875 input rows reconciled; 357,092 initial evaluation rows; 276,130 shared evaluation rows",
-      "seconds": 16.56
+      "seconds": 20.82
     },
     {
       "check": "Prophet shared evaluation scope",
       "status": "PASS",
       "detail": "All 40 Prophet series covered; 10,240 comparable evaluation keys",
-      "seconds": 0.22
+      "seconds": 0.28
     },
     {
       "check": "All CatBoost targets and duplicate keys",
       "status": "PASS",
       "detail": "12 CatBoost datasets checked for duplicate keys and invalid targets",
-      "seconds": 0.46
+      "seconds": 0.55
     }
   ],
   "passed": 7,
@@ -399,5 +399,5 @@
       }
     ]
   },
-  "seconds": 28.48
+  "seconds": 35.61
 }

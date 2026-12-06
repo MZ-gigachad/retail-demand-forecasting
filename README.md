@@ -329,3 +329,53 @@ Recorded sales are not unconstrained demand.
 Forecasting model performance is not yet established.
 
 <!-- WEEK1_STATUS_END -->
+
+<!-- WEEK2_PROPHET_START -->
+## Models - Prophet baseline
+
+**Development status:** Validation baseline completed;
+configuration frozen.
+
+Prophet provides interpretable demand forecasts
+across total, category, store and store-category levels.
+
+| Component | Status |
+|---|---|
+| Evaluation harness | Implemented |
+| Direct forecasting | 84 series |
+| Rolling validation | 4 blocks |
+| Hyperparameter tuning | Completed |
+| Frozen configuration | Available |
+| Aggregate model serialization | 44 models |
+| Top-down product coverage | 1,068 series |
+| Executed notebook | Available |
+| LSTM and CatBoost comparison | Pending |
+| Independent test evaluation | Pending |
+| Production deployment | Pending |
+
+### Validation results
+
+| level | refit_WMAPE_pct | norefit_WMAPE_pct | baseline_WMAPE_pct |
+| --- | --- | --- | --- |
+| category | 13.262 | 13.3439 | 13.2734 |
+| series | 73.727 | 74.931 | 69.9237 |
+| store | 16.7143 | 17.8891 | 17.0349 |
+| store_category | 26.3275 | 27.1307 | 26.1046 |
+| total | 8.2948 | 8.2053 | 9.6941 |
+
+Lower WMAPE is better. These are validation results,
+not independent test results.
+
+Prophet performs strongly at the total-demand level,
+while individual demand remains challenging.
+
+### Resources
+
+- [Prophet model notes](docs/model_notes_prophet.md)
+- [Prophet notebook](notebooks/03_prophet.ipynb)
+- [Technical specification](docs/tech_spec.md)
+- [Experiment tracking](reports/experiments.csv)
+- [Frozen configuration](config.yaml)
+
+Generated datasets and serialized models remain local.
+<!-- WEEK2_PROPHET_END -->

@@ -1,0 +1,20 @@
+{
+  "status": "interval_analysis_completed",
+  "series_count": 84,
+  "model_fits": 84,
+  "prediction_runs": 336,
+  "forecast_rows": 10080,
+  "configurations": 4,
+  "metric_rows": 20,
+  "stable_comparisons": 7,
+  "total_stability_comparisons": 10,
+  "width_stability_threshold": 0.05,
+  "coverage_stability_threshold": 0.02,
+  "negative_predictions": 240,
+  "interval_adjustments": 0,
+  "wall_seconds": 38.67821880010888,
+  "shared_fit_seconds": 37.59307439997792,
+  "point_predictions_invariant": true,
+  "test_targets_loaded": false,
+  "production_intervals_calibrated": false
+}

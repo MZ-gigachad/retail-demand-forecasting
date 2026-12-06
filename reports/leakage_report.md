@@ -6,25 +6,25 @@
 
 | Check | Status | Details | Seconds |
 |---|---|---|---:|
-| Chronological split separation | PASS | Chronological boundaries and unique keys verified | 0.08 |
-| CatBoost split and origin separation | PASS | 9 CatBoost datasets verified | 2.15 |
-| LSTM target-window separation | PASS | 495,053 windows verified | 0.14 |
-| Prophet split separation | PASS | 151,676 Prophet rows verified | 0.07 |
-| Target integrity | PASS | Valid raw targets; no repaired evaluation rows | 1.17 |
-| Common evaluation index | PASS | 276,130 shared keys verified | 2.77 |
+| Chronological split separation | PASS | Chronological boundaries and unique keys verified | 0.1 |
+| CatBoost split and origin separation | PASS | 9 CatBoost datasets verified | 2.79 |
+| LSTM target-window separation | PASS | 495,053 windows verified | 0.18 |
+| Prophet split separation | PASS | 151,676 Prophet rows verified | 0.1 |
+| Target integrity | PASS | Valid raw targets; no repaired evaluation rows | 1.45 |
+| Common evaluation index | PASS | 276,130 shared keys verified | 3.56 |
 | Forbidden feature and fit-cutoff audit | PASS | 576 feature-list entries checked | 0.0 |
-| Baseline prediction integrity | PASS | All baseline predictions finite and nonnegative | 1.42 |
-| Future poisoning and fit isolation | PASS | H7/H14/H30 fitted objects and training features unchanged after future poisoning | 13.02 |
-| Feature perturbation and horizon shifts | PASS | H1/H7/H14/H30 protected periods verified; positive response after allowed date | 8.75 |
-| Batch versus serving parity | PASS | 9 serving parity comparisons passed using persisted development pipelines | 8.92 |
-| Deliberate leakage negative control | PASS | Deliberately leaky future feature detected | 0.12 |
-| Independent scaler provenance | PASS | 1,076 series scalers independently verified from 1,273,575 training rows | 0.56 |
-| Training-only climatology provenance | PASS | 3,294 climatology rows recomputed from training-only observations | 0.51 |
-| Numeric horizon-shift audit | PASS | 15 numerical lag checks; all history features marked horizon-shifted | 2.71 |
-| Sampled artifact reproducibility | PASS | Three sampled feature exports reproduced byte-for-byte; 24 pipeline files checked | 5.63 |
-| Evaluation row ledger reconciliation | PASS | 1,669,875 input rows reconciled; 357,092 initial evaluation rows; 276,130 shared evaluation rows | 16.56 |
-| Prophet shared evaluation scope | PASS | All 40 Prophet series covered; 10,240 comparable evaluation keys | 0.22 |
-| All CatBoost targets and duplicate keys | PASS | 12 CatBoost datasets checked for duplicate keys and invalid targets | 0.46 |
+| Baseline prediction integrity | PASS | All baseline predictions finite and nonnegative | 1.83 |
+| Future poisoning and fit isolation | PASS | H7/H14/H30 fitted objects and training features unchanged after future poisoning | 15.96 |
+| Feature perturbation and horizon shifts | PASS | H1/H7/H14/H30 protected periods verified; positive response after allowed date | 10.92 |
+| Batch versus serving parity | PASS | 9 serving parity comparisons passed using persisted development pipelines | 11.25 |
+| Deliberate leakage negative control | PASS | Deliberately leaky future feature detected | 0.15 |
+| Independent scaler provenance | PASS | 1,076 series scalers independently verified from 1,273,575 training rows | 0.74 |
+| Training-only climatology provenance | PASS | 3,294 climatology rows recomputed from training-only observations | 0.57 |
+| Numeric horizon-shift audit | PASS | 15 numerical lag checks; all history features marked horizon-shifted | 3.31 |
+| Sampled artifact reproducibility | PASS | Three sampled feature exports reproduced byte-for-byte; 24 pipeline files checked | 6.96 |
+| Evaluation row ledger reconciliation | PASS | 1,669,875 input rows reconciled; 357,092 initial evaluation rows; 276,130 shared evaluation rows | 20.82 |
+| Prophet shared evaluation scope | PASS | All 40 Prophet series covered; 10,240 comparable evaluation keys | 0.28 |
+| All CatBoost targets and duplicate keys | PASS | 12 CatBoost datasets checked for duplicate keys and invalid targets | 0.55 |
 
 ## Issues found and fixed
 

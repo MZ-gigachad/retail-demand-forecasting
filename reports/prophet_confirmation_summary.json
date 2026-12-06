@@ -1,0 +1,26 @@
+{
+  "status": "confirmation_completed",
+  "candidates": 3,
+  "series": 84,
+  "model_fits": 1008,
+  "forecast_rows": 30240,
+  "experiment_records": 15,
+  "aggregate_raw_winner": "raw_grid_winner",
+  "aggregate_winner_params": {
+    "changepoint_prior_scale": 0.05,
+    "seasonality_prior_scale": 1,
+    "holidays_prior_scale": 10
+  },
+  "series_raw_winner": "regularized_grid_winner",
+  "series_winner_params": {
+    "changepoint_prior_scale": 0.01,
+    "seasonality_prior_scale": 1,
+    "holidays_prior_scale": 1
+  },
+  "interval_width": 0.9,
+  "uncertainty_samples": 300,
+  "fallback_rows": 0,
+  "test_targets_loaded": false,
+  "configuration_frozen": false,
+  "wall_seconds": 323.3184795000125
+}

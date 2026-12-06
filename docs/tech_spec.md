@@ -547,3 +547,199 @@ remain future implementation work.
 
 This final implementation record supersedes earlier
 exploratory split dates and provisional dataset settings.
+
+<!-- WEEK2_MACHINE_START -->
+## Week 2 Machine and Compute Environment
+
+Recorded: 2026-12-06T14:24:59
+
+### Hardware
+
+| Component | Specification |
+|---|---|
+| Manufacturer | ASUSTeK COMPUTER INC. |
+| Machine model | ASUS TUF Gaming F15 FX507ZC4_FX507ZC4 |
+| Processor | 12th Gen Intel(R) Core(TM) i5-12500H |
+| Physical CPU cores | 12 |
+| Logical processors | 16 |
+| Physical RAM | 15.63 GiB |
+| Graphics hardware | NVIDIA GeForce RTX 3050 Laptop GPU, Intel(R) Iris(R) Xe Graphics |
+
+### Software environment
+
+| Component | Version |
+|---|---|
+| Operating system | Windows-10-10.0.26200-SP0 |
+| Python | 3.11.0 |
+| Architecture | AMD64 |
+| numpy | 2.4.6 |
+| pandas | 2.3.3 |
+| scikit-learn | 1.9.1 |
+| pyarrow | 25.0.1 |
+| prophet | 1.5.0 |
+| cmdstanpy | 1.3.0 |
+| tensorflow | Not installed |
+| keras | 3.15.1 |
+| catboost | 1.2.10 |
+| joblib | 1.6.0 |
+| optuna | Not installed |
+
+### Compute policy
+
+- Prophet: CPU-based CmdStan backend.
+- LSTM: CPU training in the current native Windows environment.
+- CatBoost: CPU training initially; acceleration evaluated separately.
+- Start with two parallel Prophet workers.
+- Start LSTM experiments with batch size 64.
+- Use memory-mapped arrays and bounded experiment budgets.
+- Record actual training and inference times for every experiment.
+- Hardware detection does not establish GPU training availability.
+
+### Day 8 prerequisite verification
+
+- Week 1 release: v0.1-week1.
+- Automated tests: 190 passed.
+- Leakage audit: 19 of 19 checks passed.
+- Prophet backend synthetic fit and prediction: passed.
+- Synthetic smoke-test runtime: 0.20 seconds.
+- No new retail model test scoring performed.
+
+<!-- WEEK2_MACHINE_END -->
+
+<!-- WEEK2_EVALUATION_START -->
+## Week 2 Shared Evaluation Harness
+
+### Evaluation protocol
+
+- Four non-overlapping 30-day validation blocks.
+- Eight non-overlapping 30-day test blocks.
+- Forecast lead times range from 1 to 30 days.
+- Direct horizon buckets: 1-7, 8-14, and 15-30.
+- Raw recorded sales are the primary evaluation target.
+- Cleaned sales are a secondary diagnostic target.
+- WMAPE is stored as a fraction and displayed as a percentage.
+- Positive bias indicates over-forecasting.
+
+### Rolling-origin validation population
+
+- Candidate evaluation rows: 128,670.
+- Complete series-blocks: 4,289.
+- Partial series-blocks: zero.
+- All 120 validation dates represented.
+- Minimum history at forecast origin: 90 days.
+- Complete LSTM validation windows verified.
+- CatBoost and Prophet coverage remains to be verified.
+- Week 1 evaluation indices remain unchanged.
+
+### Validation baseline benchmarks
+
+| Model | WMAPE (%) |
+|---|---:|
+| Trailing Mean 28 | 87.6280 |
+| Same DOW Mean 4W | 90.8768 |
+| Seasonal Naive | 104.8324 |
+
+These benchmarks apply to the rolling-origin candidate population.
+Model comparisons must use identical evaluation rows.
+
+### Evaluation safeguards
+
+- Duplicate and missing forecast keys are rejected.
+- Supplied block metadata is checked against the calendar.
+- Supplied forecast information cutoffs cannot exceed block origins.
+- Forecasts cannot override truth-owned diagnostic columns.
+- Non-finite and negative predictions are rejected.
+- Prediction intervals must contain the point forecast.
+- Thirty-day totals include complete series-blocks only.
+- Hierarchical scoring uses matched evaluation populations.
+- Future price and promotion values are not assumed known.
+- Test scoring requires explicit dual authorization.
+- Test access and experiment metadata are logged.
+
+### Limitations and remaining integration
+
+- The rolling evaluation index remains a candidate.
+- Aggregate Prophet forecasts require separate population alignment.
+- Legacy fixed-horizon baselines use different information cutoffs.
+- Legacy and rolling metrics are not directly comparable.
+- The test guard protects harness access, not arbitrary file reads.
+- Week 1 already included test baseline scoring and leakage audits.
+- No new held-out test scoring was performed in Day 8 Task 1.
+- Experiment logging assumes one controlling writer.
+- Individual baseline runtimes were not separately measured.
+- Forecast provenance still depends on correct model integration.
+- Test index construction will be finalized before Day 14.
+
+### Implementation files
+
+- src/evaluation/backtest.py
+- src/evaluation/tracking.py
+- src/evaluation/rolling_baselines.py
+- tests/test_backtest.py
+- tests/test_evaluation_tracking.py
+- tests/test_rolling_baselines.py
+
+### Reports
+
+- reports/baseline_metrics_blocks.md
+- reports/baseline_metrics_blocks.csv
+- reports/baseline_segments_blocks.csv
+- reports/experiments.csv
+- reports/test_access_log.csv
+
+<!-- WEEK2_EVALUATION_END -->
+
+<!-- WEEK2_PROPHET_START -->
+## Week 2 - Prophet forecasting baseline
+
+### Forecasting architecture
+
+The Prophet module supports linear trend, additive
+seasonality, normalized holiday inputs, nonnegative
+point forecasts and prediction intervals.
+
+The frozen configuration is stored in config.yaml.
+
+### Evaluation population
+
+- 1,068 fixed-cohort product-store series.
+- 44 aggregate series and 40 selected individual series.
+- Four validation origins and 30-day forecast blocks.
+- Complete rolling fixed-cohort aggregate basis.
+- Raw observed demand used for primary scoring.
+- Cleaned demand used for model training.
+
+### Final validation performance
+
+| level | best_norefit | best_refit | refit_WMAPE_pct | norefit_WMAPE_pct | refit_improvement_pct | best_baseline | baseline_WMAPE | baseline_WMAPE_pct | refit_skill_pct | norefit_skill_pct |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| category | 0.1334 | 0.1326 | 13.262 | 13.3439 | 0.614 | same_dow_mean_4w | 0.1327 | 13.2734 | 0.0861 | -0.5312 |
+| series | 0.7493 | 0.7373 | 73.727 | 74.931 | 1.6068 | trailing_mean_28 | 0.6992 | 69.9237 | -5.4392 | -7.1612 |
+| store | 0.1789 | 0.1671 | 16.7143 | 17.8891 | 6.5672 | same_dow_mean_4w | 0.1703 | 17.0349 | 1.8821 | -5.0143 |
+| store_category | 0.2713 | 0.2633 | 26.3275 | 27.1307 | 2.9606 | same_dow_mean_4w | 0.261 | 26.1046 | -0.854 | -3.931 |
+| total | 0.0821 | 0.0829 | 8.2948 | 8.2053 | -1.0898 | same_dow_mean_4w | 0.0969 | 9.6941 | 14.4345 | 15.357 |
+
+### Deployment boundaries
+
+The 44 serialized aggregate models are development
+artifacts fitted through 2015-08-19.
+
+Production training, cross-model alignment, interval
+calibration and independent test scoring remain pending.
+
+The 28-day top-down variant provides a candidate
+product-level fallback for the fixed cohort.
+
+### Computing environment
+
+Prophet experiments use CPU execution with two
+parallel workers for the main backtests.
+
+The detailed machine record is maintained in the
+existing Week 2 machine section of this specification.
+
+### Documentation
+
+See model_notes_prophet.md and the executed
+notebooks/03_prophet.ipynb for complete results.
+<!-- WEEK2_PROPHET_END -->

@@ -1,0 +1,17 @@
+{
+  "status": "serialization_completed",
+  "models_saved": 44,
+  "training_end": "2015-08-19",
+  "models_by_level": {
+    "store_category": 30,
+    "store": 10,
+    "category": 3,
+    "total": 1
+  },
+  "serialization_verified": true,
+  "reference_reproduced": true,
+  "test_targets_loaded": false,
+  "production_models": false,
+  "total_model_bytes": 14972508,
+  "wall_seconds": 44.039568699896336
+}

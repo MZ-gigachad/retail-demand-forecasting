@@ -1,0 +1,24 @@
+{
+  "status": "top_down_completed",
+  "population_series": 1068,
+  "validation_blocks": 4,
+  "windows": [
+    28,
+    56
+  ],
+  "rows_per_variant": 128160,
+  "total_forecast_rows": 256320,
+  "share_rows": 8544,
+  "best_top_down": "top_down_28",
+  "best_top_down_WMAPE_pct": 87.82959436165828,
+  "best_baseline": "trailing_mean_28",
+  "best_baseline_WMAPE_pct": 87.59497752669033,
+  "skill_pct": -0.2678427937223393,
+  "excluded_noncohort_eval_rows": 510,
+  "reconciliation_passed": true,
+  "matched_evaluation_rows": true,
+  "additional_model_fits": 0,
+  "test_targets_loaded": false,
+  "intervals_provided": false,
+  "wall_seconds": 6.277236199937761
+}

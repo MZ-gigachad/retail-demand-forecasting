@@ -149,3 +149,51 @@ cleaning:
     revenue_abs: 0.01
   fit_cutoff_date: "2015-05-21"
 
+prophet:
+  status: frozen_validation_configuration
+  frozen_date: '2026-12-06'
+  seed: 42
+  primary_variant: calendar_only
+  regressors: []
+  use_holidays: true
+  common:
+    growth: linear
+    weekly_seasonality: true
+    daily_seasonality: false
+    seasonality_mode: additive
+    changepoint_range: 0.8
+    interval_width: 0.9
+    uncertainty_samples: 1000
+  aggregate:
+    candidate: raw_grid_winner
+    yearly_seasonality: 15
+    changepoint_prior_scale: 0.05
+    seasonality_prior_scale: 1
+    holidays_prior_scale: 10
+  series:
+    candidate: regularized_grid_winner
+    yearly_seasonality: 5
+    min_history_days_for_yearly: 730
+    changepoint_prior_scale: 0.01
+    seasonality_prior_scale: 1
+    holidays_prior_scale: 1
+  evaluation:
+    selection_split: val
+    validation_blocks: 4
+    block_days: 30
+    variants:
+    - best_refit
+    - best_norefit
+    test_scoring_enabled: false
+    intervals_calibrated: false
+    evidence_experiment_ids:
+    - 11dd42c5d4a74299a2c25f541a391f25
+    - 7df262984bd64ee8a5a33e75bc5f4c16
+    - 6ffe087680e74179b8b73c92dc43b308
+    - 2a732d9568054bf9b884b7786f714b9d
+    - 4a4c2703df6342ca9e1ac693b7bee8cc
+    - 2995c5b4c06844a98381200f2fa788d8
+    - 122c5fd7fce74b54be7b770cad249f62
+    - 78809bf0c8f84934b5ef0c865ca2d84d
+    - 2af87e8367c645c5a387664337ba29ea
+    - 74724ed73d7246b78d1b2d65b4d0376d
